@@ -7,6 +7,323 @@
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
     <item>
+      <title>Swabbie 2.1.0</title>
+      <pubDate>Thu, 03 Dec 2026 16:32:01 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en"><![CDATA[
+<h3>New</h3>
+<ul>
+<li><b>Widgets update every 30 seconds</b> while Swabbie is running, and right away when the status changes. Prefer less often? Choose 1, 5 or 15 minutes in Settings.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Swabbie 2.0.0 could quit right after launch. It now starts normally.</li>
+<li>Widgets no longer freeze after Swabbie updates itself.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>小组件每 30 秒更新一次</b>（Swabbie 运行时），状态变化时立即更新。想要更低频率？可在“设置”中选择 1、5 或 15 分钟。</li>
+</ul>
+<h3>修复</h3>
+<ul>
+<li>Swabbie 2.0.0 可能在启动后立即退出，现已能正常启动。</li>
+<li>Swabbie 自动更新后，小组件不再停止更新。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="hi"><![CDATA[
+<h3>नया क्या है</h3>
+<ul>
+<li><b>विजेट हर 30 सेकंड में अपडेट होते हैं</b>, जब तक Swabbie चालू है, और स्थिति बदलते ही तुरंत। कम बार चाहिए? सेटिंग्स में 1, 5 या 15 मिनट चुनें।</li>
+</ul>
+<h3>सुधार</h3>
+<ul>
+<li>Swabbie 2.0.0 खुलते ही बंद हो सकता था। अब यह सामान्य रूप से शुरू होता है।</li>
+<li>Swabbie के अपडेट होने के बाद विजेट अब नहीं रुकते।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="es"><![CDATA[
+<h3>Novedades</h3>
+<ul>
+<li><b>Los widgets se actualizan cada 30 segundos</b> mientras Swabbie está abierta, y al instante si cambia el estado. ¿Prefieres menos a menudo? Elige 1, 5 o 15 minutos en Ajustes.</li>
+</ul>
+<h3>Correcciones</h3>
+<ul>
+<li>Swabbie 2.0.0 podía cerrarse justo después de abrirse. Ahora se inicia con normalidad.</li>
+<li>Los widgets ya no se quedan congelados después de que Swabbie se actualice.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fr"><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li><b>Les widgets s’actualisent toutes les 30 secondes</b> tant que Swabbie est ouverte, et immédiatement si l’état change. Vous préférez moins souvent ? Choisissez 1, 5 ou 15 minutes dans les Réglages.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Swabbie 2.0.0 pouvait se fermer juste après son ouverture. Elle démarre désormais normalement.</li>
+<li>Les widgets ne se figent plus après une mise à jour de Swabbie.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="bn"><![CDATA[
+<h3>নতুন কী</h3>
+<ul>
+<li><b>Swabbie চালু থাকলে উইজেট প্রতি 30 সেকেন্ডে হালনাগাদ হয়</b>, আর অবস্থা বদলালে সঙ্গে সঙ্গে। কম ঘন ঘন চান? সেটিংসে 1, 5 বা 15 মিনিট বেছে নিন।</li>
+</ul>
+<h3>সংশোধন</h3>
+<ul>
+<li>Swabbie 2.0.0 চালু হওয়ার পরপরই বন্ধ হয়ে যেতে পারত। এখন এটি স্বাভাবিকভাবে চালু হয়।</li>
+<li>Swabbie হালনাগাদ হওয়ার পর উইজেট আর আটকে থাকে না।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+<h3>Novidades</h3>
+<ul>
+<li><b>Os widgets são atualizados a cada 30 segundos</b> enquanto o Swabbie estiver aberto, e na hora quando o estado muda. Prefere com menos frequência? Escolha 1, 5 ou 15 minutos nos Ajustes.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+<li>O Swabbie 2.0.0 podia fechar logo depois de abrir. Agora ele inicia normalmente.</li>
+<li>Os widgets não ficam mais congelados depois que o Swabbie se atualiza.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<h3>Новое</h3>
+<ul>
+<li><b>Виджеты обновляются каждые 30 секунд</b>, пока Swabbie запущена, а при смене статуса — сразу. Хотите реже? Выберите 1, 5 или 15 минут в Настройках.</li>
+</ul>
+<h3>Исправления</h3>
+<ul>
+<li>Swabbie 2.0.0 могла закрываться сразу после запуска. Теперь запускается как положено.</li>
+<li>Виджеты больше не замирают после обновления Swabbie.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="id"><![CDATA[
+<h3>Yang baru</h3>
+<ul>
+<li><b>Widget diperbarui setiap 30 detik</b> selama Swabbie berjalan, dan langsung saat status berubah. Ingin lebih jarang? Pilih 1, 5, atau 15 menit di Pengaturan.</li>
+</ul>
+<h3>Perbaikan</h3>
+<ul>
+<li>Swabbie 2.0.0 bisa langsung tertutup setelah dibuka. Kini Swabbie terbuka dengan normal.</li>
+<li>Widget tidak lagi berhenti diperbarui setelah Swabbie memperbarui dirinya.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="de"><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li><b>Widgets aktualisieren sich alle 30 Sekunden</b>, solange Swabbie läuft – und sofort, wenn sich der Status ändert. Lieber seltener? Wähle in den Einstellungen 1, 5 oder 15 Minuten.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+<li>Swabbie 2.0.0 konnte sich direkt nach dem Start beenden. Jetzt startet die App normal.</li>
+<li>Widgets bleiben nach einem Update von Swabbie nicht mehr stehen.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ja"><![CDATA[
+<h3>新機能</h3>
+<ul>
+<li><b>Swabbieの起動中、ウィジェットは30秒ごとに更新</b>され、状態が変わったときはすぐに更新されます。頻度を下げたい場合は、設定で1分・5分・15分から選べます。</li>
+</ul>
+<h3>修正</h3>
+<ul>
+<li>Swabbie 2.0.0が起動直後に終了することがある問題を修正しました。</li>
+<li>Swabbieのアップデート後にウィジェットの更新が止まる問題を修正しました。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="mr"><![CDATA[
+<h3>नवीन काय</h3>
+<ul>
+<li><b>Swabbie चालू असताना विजेट्स दर 30 सेकंदांनी अपडेट होतात</b>, आणि स्थिती बदलल्यावर लगेच. कमी वेळा हवे? सेटिंग्जमध्ये 1, 5 किंवा 15 मिनिटे निवडा.</li>
+</ul>
+<h3>दुरुस्त्या</h3>
+<ul>
+<li>Swabbie 2.0.0 सुरू होताच बंद होऊ शकत होते. आता ते नेहमीप्रमाणे सुरू होते.</li>
+<li>Swabbie अपडेट झाल्यानंतर विजेट्स आता थांबत नाहीत.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="vi"><![CDATA[
+<h3>Có gì mới</h3>
+<ul>
+<li><b>Tiện ích cập nhật mỗi 30 giây</b> khi Swabbie đang chạy, và ngay lập tức khi trạng thái thay đổi. Muốn thưa hơn? Chọn 1, 5 hoặc 15 phút trong Cài đặt.</li>
+</ul>
+<h3>Sửa lỗi</h3>
+<ul>
+<li>Swabbie 2.0.0 có thể thoát ngay sau khi mở. Giờ ứng dụng khởi động bình thường.</li>
+<li>Tiện ích không còn bị đứng sau khi Swabbie tự cập nhật.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="te"><![CDATA[
+<h3>కొత్తవి</h3>
+<ul>
+<li><b>Swabbie నడుస్తున్నంతసేపు విడ్జెట్‌లు ప్రతి 30 సెకన్లకు నవీకరించబడతాయి</b>, స్థితి మారితే వెంటనే. తక్కువసార్లు కావాలా? సెట్టింగ్స్‌లో 1, 5 లేదా 15 నిమిషాలు ఎంచుకోండి.</li>
+</ul>
+<h3>సవరణలు</h3>
+<ul>
+<li>Swabbie 2.0.0 ప్రారంభమైన వెంటనే మూసుకుపోయేది. ఇప్పుడు సాధారణంగా ప్రారంభమవుతుంది.</li>
+<li>Swabbie నవీకరణ తర్వాత విడ్జెట్‌లు ఇక ఆగిపోవు.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="tr"><![CDATA[
+<h3>Yenilikler</h3>
+<ul>
+<li><b>Swabbie çalışırken widget’lar 30 saniyede bir güncellenir</b>, durum değiştiğinde ise hemen. Daha seyrek mi olsun? Ayarlar’da 1, 5 veya 15 dakikayı seçin.</li>
+</ul>
+<h3>Düzeltmeler</h3>
+<ul>
+<li>Swabbie 2.0.0 açılır açılmaz kapanabiliyordu. Artık normal şekilde başlıyor.</li>
+<li>Swabbie kendini güncelledikten sonra widget’lar artık donmuyor.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ta"><![CDATA[
+<h3>புதியவை</h3>
+<ul>
+<li><b>Swabbie இயங்கும்போது விட்ஜெட்கள் ஒவ்வொரு 30 வினாடிக்கும் புதுப்பிக்கப்படுகின்றன</b>; நிலை மாறினால் உடனே. குறைவாக வேண்டுமா? அமைப்புகளில் 1, 5 அல்லது 15 நிமிடங்களைத் தேர்ந்தெடுக்கவும்.</li>
+</ul>
+<h3>திருத்தங்கள்</h3>
+<ul>
+<li>Swabbie 2.0.0 தொடங்கியவுடன் மூடப்படக்கூடும். இப்போது வழக்கம்போல் தொடங்குகிறது.</li>
+<li>Swabbie புதுப்பிக்கப்பட்ட பிறகு விட்ஜெட்கள் இனி உறைவதில்லை.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>小工具每 30 秒更新一次</b>（Swabbie 執行時），狀態改變時則立即更新。想降低頻率？可在「設定」中選擇 1、5 或 15 分鐘。</li>
+</ul>
+<h3>修正</h3>
+<ul>
+<li>Swabbie 2.0.0 可能在開啟後立即結束，現在已能正常啟動。</li>
+<li>Swabbie 自動更新後，小工具不再停止更新。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ko"><![CDATA[
+<h3>새로운 기능</h3>
+<ul>
+<li><b>Swabbie가 실행 중이면 위젯이 30초마다 업데이트</b>되고, 상태가 바뀌면 즉시 업데이트됩니다. 더 드물게 원하시나요? 설정에서 1분, 5분 또는 15분을 선택하세요.</li>
+</ul>
+<h3>수정 사항</h3>
+<ul>
+<li>Swabbie 2.0.0이 실행 직후 종료될 수 있던 문제를 수정했습니다.</li>
+<li>Swabbie가 업데이트된 후 위젯이 멈추던 문제를 수정했습니다.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="it"><![CDATA[
+<h3>Novità</h3>
+<ul>
+<li><b>I widget si aggiornano ogni 30 secondi</b> mentre Swabbie è in esecuzione, e subito quando cambia lo stato. Preferisci meno spesso? Scegli 1, 5 o 15 minuti nelle Impostazioni.</li>
+</ul>
+<h3>Correzioni</h3>
+<ul>
+<li>Swabbie 2.0.0 poteva chiudersi subito dopo l’avvio. Ora si avvia normalmente.</li>
+<li>I widget non si bloccano più dopo che Swabbie si è aggiornata.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="th"><![CDATA[
+<h3>มีอะไรใหม่</h3>
+<ul>
+<li><b>วิดเจ็ตอัปเดตทุก 30 วินาที</b> ขณะที่ Swabbie ทำงานอยู่ และทันทีเมื่อสถานะเปลี่ยน อยากให้อัปเดตน้อยลง? เลือก 1, 5 หรือ 15 นาทีในการตั้งค่า</li>
+</ul>
+<h3>การแก้ไข</h3>
+<ul>
+<li>Swabbie 2.0.0 อาจปิดตัวทันทีหลังเปิด ตอนนี้เปิดใช้งานได้ตามปกติแล้ว</li>
+<li>วิดเจ็ตไม่ค้างอีกต่อไปหลังจาก Swabbie อัปเดตตัวเอง</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pl"><![CDATA[
+<h3>Nowości</h3>
+<ul>
+<li><b>Widżety odświeżają się co 30 sekund</b>, gdy Swabbie działa, a przy zmianie stanu – od razu. Wolisz rzadziej? Wybierz 1, 5 lub 15 minut w Ustawieniach.</li>
+</ul>
+<h3>Poprawki</h3>
+<ul>
+<li>Swabbie 2.0.0 mogła zamykać się zaraz po uruchomieniu. Teraz uruchamia się normalnie.</li>
+<li>Widżety nie zatrzymują się już po aktualizacji Swabbie.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="uk"><![CDATA[
+<h3>Нове</h3>
+<ul>
+<li><b>Віджети оновлюються кожні 30 секунд</b>, поки Swabbie запущена, а при зміні статусу — одразу. Хочете рідше? Виберіть 1, 5 або 15 хвилин у Налаштуваннях.</li>
+</ul>
+<h3>Виправлення</h3>
+<ul>
+<li>Swabbie 2.0.0 могла закриватися одразу після запуску. Тепер запускається як слід.</li>
+<li>Віджети більше не завмирають після оновлення Swabbie.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nl"><![CDATA[
+<h3>Nieuw</h3>
+<ul>
+<li><b>Widgets worden elke 30 seconden bijgewerkt</b> zolang Swabbie draait, en meteen als de status verandert. Liever minder vaak? Kies 1, 5 of 15 minuten in Instellingen.</li>
+</ul>
+<h3>Oplossingen</h3>
+<ul>
+<li>Swabbie 2.0.0 kon direct na het openen stoppen. De app start nu normaal.</li>
+<li>Widgets blijven niet meer hangen nadat Swabbie zichzelf heeft bijgewerkt.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="sv"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Widgetarna uppdateras var 30:e sekund</b> medan Swabbie körs – och direkt när statusen ändras. Vill du ha det mer sällan? Välj 1, 5 eller 15 minuter i Inställningar.</li>
+</ul>
+<h3>Rättningar</h3>
+<ul>
+<li>Swabbie 2.0.0 kunde avslutas direkt efter start. Nu startar appen som vanligt.</li>
+<li>Widgetarna fryser inte längre efter att Swabbie har uppdaterats.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="cs"><![CDATA[
+<h3>Novinky</h3>
+<ul>
+<li><b>Widgety se aktualizují každých 30 sekund</b>, dokud Swabbie běží, a při změně stavu hned. Chcete méně často? V Nastavení zvolte 1, 5 nebo 15 minut.</li>
+</ul>
+<h3>Opravy</h3>
+<ul>
+<li>Swabbie 2.0.0 se mohla ukončit hned po spuštění. Teď se spouští normálně.</li>
+<li>Widgety po aktualizaci Swabbie už nezamrzají.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="da"><![CDATA[
+<h3>Nyt</h3>
+<ul>
+<li><b>Widgets opdateres hvert 30. sekund</b>, mens Swabbie kører – og med det samme, når status ændrer sig. Vil du hellere have sjældnere? Vælg 1, 5 eller 15 minutter i Indstillinger.</li>
+</ul>
+<h3>Rettelser</h3>
+<ul>
+<li>Swabbie 2.0.0 kunne lukke lige efter start. Nu starter den normalt.</li>
+<li>Widgets fryser ikke længere, efter at Swabbie har opdateret sig selv.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fi"><![CDATA[
+<h3>Uutta</h3>
+<ul>
+<li><b>Widgetit päivittyvät 30 sekunnin välein</b>, kun Swabbie on käynnissä, ja heti, kun tila muuttuu. Haluatko harvemmin? Valitse asetuksista 1, 5 tai 15 minuuttia.</li>
+</ul>
+<h3>Korjaukset</h3>
+<ul>
+<li>Swabbie 2.0.0 saattoi sulkeutua heti käynnistyksen jälkeen. Nyt se käynnistyy normaalisti.</li>
+<li>Widgetit eivät enää jähmety, kun Swabbie on päivittänyt itsensä.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nb"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Widgetene oppdateres hvert 30. sekund</b> mens Swabbie kjører – og med en gang når statusen endres. Vil du ha det sjeldnere? Velg 1, 5 eller 15 minutter i Innstillinger.</li>
+</ul>
+<h3>Rettelser</h3>
+<ul>
+<li>Swabbie 2.0.0 kunne avslutte rett etter oppstart. Nå starter den som normalt.</li>
+<li>Widgetene fryser ikke lenger etter at Swabbie har oppdatert seg selv.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.1.0/Swabbie-2.1.0.zip" length="6621145" type="application/octet-stream"
+                 sparkle:edSignature="Cj8Nf8hmrTzgXepxpYtTDvoend0FgBwyxezV7HRA3rzSSk4Ex33NWJmCUkqT3w/iU5UD0raT+7hEePNcQIrPCA=="/>
+    </item>
+    <item>
       <title>Swabbie 2.0.0</title>
       <pubDate>Thu, 03 Dec 2026 16:06:27 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
