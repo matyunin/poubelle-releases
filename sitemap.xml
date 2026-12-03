@@ -1,13 +1,871 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://matyunin.github.io/poubelle-releases/en/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matyunin.github.io/poubelle-releases/en/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://matyunin.github.io/poubelle-releases/ru/"/>
+    <loc>https://swabbie.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
   </url>
   <url>
-    <loc>https://matyunin.github.io/poubelle-releases/ru/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matyunin.github.io/poubelle-releases/en/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://matyunin.github.io/poubelle-releases/ru/"/>
+    <loc>https://swabbie.app/zh-Hans/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/bn/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/pt-BR/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/mr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/te/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/ta/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/zh-Hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/th/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/sv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/cs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/da/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/fi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
+  </url>
+  <url>
+    <loc>https://swabbie.app/nb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swabbie.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://swabbie.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://swabbie.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swabbie.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://swabbie.app/te/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://swabbie.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://swabbie.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://swabbie.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/"/>
   </url>
 </urlset>

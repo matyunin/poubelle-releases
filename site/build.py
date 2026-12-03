@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Сборка сайта Poubelle из текстов site/content.<язык>.json и вёрстки site/template.html.
+"""Сборка сайта Swabbie из текстов site/content.<язык>.json и вёрстки site/template.html.
 Только стандартная библиотека Python. Контракт для авторов текстов — site/AGENTS.md.
 
   python3 site/build.py           — проверить все тексты и собрать сайт: /<язык>/index.html, /index.html, /sitemap.xml
@@ -12,7 +12,7 @@ import html, json, pathlib, re, struct, sys
 
 SITE = pathlib.Path(__file__).resolve().parent
 ROOT = SITE.parent
-BASE_URL = "https://matyunin.github.io/poubelle-releases/"
+BASE_URL = "https://swabbie.app/"
 
 # Языки — тот же список и порядок (по числу носителей), что AppLanguage.all в приложении и LANGUAGES в
 # scripts/l10n.py основного репозитория; release.sh сверяет их. Самоназвание и локаль для og:locale.
@@ -257,7 +257,7 @@ def redirect_page(built):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Poubelle</title>
+<title>Swabbie</title>
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="assets/favicon.png">
 {alternates}
@@ -267,7 +267,7 @@ def redirect_page(built):
   const langs = {json.dumps(built)};
   {PICK_JS}
   let saved = null;
-  try {{ saved = localStorage.getItem("poubelle.lang"); }} catch (e) {{}}
+  try {{ saved = localStorage.getItem("swabbie.lang"); }} catch (e) {{}}
   const lang = langs.includes(saved) ? saved : pick(navigator.languages || [navigator.language], langs) || "{SOURCE}";
   location.replace(lang + "/" + location.search + location.hash);
 }})();

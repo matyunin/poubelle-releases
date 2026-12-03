@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "pl",
+  "meta": {
+    "title": "Swabbie – wolne miejsce na Macu pod kontrolą",
+    "description": "Swabbie działa na pasku menu macOS: pilnuje wolnego miejsca na dysku i pamięci wymiany, ostrzega w porę i pomaga zwolnić gigabajty.",
+    "share_description": "Pilnuje dysku i pamięci wymiany, ostrzega z wyprzedzeniem i pomaga zwolnić miejsce. Dla macOS 14 i nowszych.",
+    "feed_title": "Swabbie dla macOS – wersje"
+  },
+  "nav": {
+    "features": "Funkcje",
+    "install": "Instalacja",
+    "changelog": "Co nowego",
+    "download": "Pobierz",
+    "language": "Język"
+  },
+  "hero": {
+    "pill": "Dla macOS 14 Sonoma i nowszych",
+    "title": "Wolne miejsce na Macu",
+    "title_highlight": "pod czujnym okiem",
+    "lead": "Swabbie działa na pasku menu i pilnuje dysku systemowego oraz pamięci wymiany. Ostrzeże, póki jeszcze jest miejsce, pokaże, która aplikacja zjada pamięć, i pomoże zwolnić gigabajty.",
+    "download": "Pobierz dla macOS",
+    "more": "Zobacz, co potrafi",
+    "badges": {
+      "notarized": "Sprawdzone przez Apple",
+      "universal": "Apple silicon i Intel",
+      "private": "Bez kont i śledzenia"
+    }
+  },
+  "stage": {
+    "caption": "Kończy się miejsce? Swabbie pokaże okno i zaproponuje zakończenie najcięższej aplikacji."
+  },
+  "screenshots": {
+    "warning": { "alt": "Okno ostrzeżenia Swabbie: na dysku systemowym kończy się miejsce, obok propozycja zakończenia najcięższej aplikacji" },
+    "panel": { "alt": "Swabbie rozwinięty z paska menu: wolne miejsce, pamięć wymiany i aplikacje zużywające najwięcej pamięci" },
+    "dashboard": { "alt": "Panel Swabbie: dysk systemowy, pamięć wymiany, pamięć operacyjna i wykres z ostatniej godziny" },
+    "widgets": { "alt": "Widżety Swabbie: przegląd, dysk, pamięć i wykres z ostatniej godziny" }
+  },
+  "why": {
+    "eyebrow": "Dlaczego to ważne",
+    "title": "Mac zwalnia nie z powodu wieku,\nale z braku miejsca",
+    "lead": "Gdy brakuje pamięci operacyjnej, macOS przenosi jej część na dysk systemowy – do pamięci wymiany. Jeśli dysk jest prawie pełny, system zwalnia, a potem prosi o zakończenie aplikacji.",
+    "facts": [
+      { "title": "Miejsce znika po cichu", "text": "Pamięć podręczna przeglądarek, komunikatorów i edytorów wideo rośnie latami, a Finder jej nie pokazuje." },
+      { "title": "Pamięć wymiany rośnie, gdy pracujesz", "text": "Kilkanaście kart, Telegram i Photoshop – i gigabajty pamięci już leżą na dysku." },
+      { "title": "Ostrzeżenie macOS przychodzi za późno", "text": "Swabbie zauważa problem wcześniej i podpowiada, co zrobić, póki wszystko jeszcze działa." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funkcje",
+    "title": "Wszystko, co ważne, w jednej ikonie",
+    "lead": "Nie przeszkadza, gdy wszystko jest w porządku. Odzywa się, gdy trzeba działać.",
+    "overview": {
+      "title": "Dysk, pamięć wymiany i pamięć na pierwszy rzut oka",
+      "text": "Ikona na pasku menu zmienia kolor, gdy kończy się miejsce albo pamięć wymiany za bardzo rośnie. Panel pokazuje szczegóły i wykres z ostatniej godziny."
+    },
+    "cleanup": {
+      "title": "Zwalnia miejsce – bezpiecznie",
+      "text": "Znajduje to, co można usunąć bez strat: pamięć podręczną, którą aplikacje odtworzą, zapomniane instalatory, stare pobrane pliki. Zawsze pyta przed usunięciem.",
+      "chips": ["Przeglądarki", "Komunikatory", "Microsoft Office", "Adobe Premiere i After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "Instalatory macOS", "Pobrane rzeczy", "Kosz", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Można bezpiecznie zwolnić",
+        "total": "5,3 GB",
+        "button": "Wyczyść",
+        "rows": [
+          { "label": "Pamięć podręczna przeglądarek", "size": "1,3 GB" },
+          { "label": "Komunikatory", "size": "860 MB" },
+          { "label": "Instalatory w folderze Pobrane rzeczy", "size": "2,4 GB" },
+          { "label": "Kosz", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Pokazuje, co zjada pamięć",
+      "text": "Rzeczywiste zużycie każdej aplikacji – razem ze wszystkimi jej procesami i pamięcią skompresowaną. Ciężką aplikację zakończysz prosto z menu."
+    },
+    "widgets": {
+      "title": "Widżety na biurko",
+      "text": "Wolne miejsce, pamięć wymiany i pamięć na biurku lub w Centrum powiadomień. Prawie nie zużywają zasobów."
+    },
+    "updates": {
+      "title": "Uaktualnia się sam",
+      "text": "„Sprawdź uaktualnienia” jest od razu w menu. Nowa wersja instaluje się w kilka kliknięć i tylko za Twoją zgodą."
+    },
+    "privacy": {
+      "title": "Wszystko zostaje na Twoim Macu",
+      "text": "Bez rejestracji, reklam i zbierania danych."
+    }
+  },
+  "install": {
+    "eyebrow": "Instalacja",
+    "title": "Gotowe w minutę",
+    "steps": [
+      { "title": "Pobierz", "text": "Pobierz archiwum aplikacji przyciskiem „Pobierz”. Otwórz je dwukrotnym kliknięciem." },
+      { "title": "Przeciągnij do Aplikacji", "text": "Przenieś Swabbie.app do folderu Aplikacje – wtedy zadziała otwieranie podczas logowania i uaktualnienia." },
+      { "title": "Otwórz", "text": "Po prawej stronie paska menu pojawi się ikona dysku. Kliknij ją – i wszystko masz pod kontrolą." }
+    ],
+    "note": "Aplikacja jest podpisana i poświadczona przez Apple, więc otwiera się bez ostrzeżeń. Wymaga macOS 14 Sonoma lub nowszego."
+  },
+  "changelog": {
+    "eyebrow": "Co nowego",
+    "title": "Historia wersji",
+    "empty": "Pierwsza wersja wkrótce się tu pojawi."
+  },
+  "final": {
+    "title": "Zrób miejsce na swoją pracę",
+    "text": "Swabbie to po angielsku majtek, który szoruje pokład. Twoim pokładem jest dysk.",
+    "download": "Pobierz dla macOS"
+  },
+  "footer": {
+    "all_versions": "Wszystkie wersje",
+    "feed": "Kanał RSS uaktualnień"
+  },
+  "script": {
+    "version": "Wersja {version}",
+    "latest": "Najnowsza",
+    "all_versions": "Wszystkie wersje",
+    "released": "Jest już wersja {version}",
+    "released_more": "zobacz, co nowego",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} KB"
+  }
+}

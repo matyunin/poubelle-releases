@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<!-- Вёрстка сайта Swabbie. Тексты — в site/content.<язык>.json, сборка — python3 site/build.py, правила — site/AGENTS.md.
+     Подстановки в двойных фигурных скобках — текст из файла языка, в тройных — готовый HTML от build.py,
+     #each и #if — блоки; синтаксис описан в build.py. -->
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swabbie — trông chừng dung lượng trống trên máy Mac</title>
+<meta name="description" content="Swabbie nằm trên thanh menu macOS: theo dõi dung lượng trống của ổ đĩa và bộ nhớ hoán đổi (swap), cảnh báo kịp thời và giúp bạn giải phóng hàng gigabyte.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0b12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f6fb" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://swabbie.app/vi/">
+<link rel="alternate" hreflang="en" href="https://swabbie.app/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/">
+<link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/">
+<link rel="alternate" hreflang="es" href="https://swabbie.app/es/">
+<link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/">
+<link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/">
+<link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/">
+<link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/">
+<link rel="alternate" hreflang="id" href="https://swabbie.app/id/">
+<link rel="alternate" hreflang="de" href="https://swabbie.app/de/">
+<link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/">
+<link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/">
+<link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/">
+<link rel="alternate" hreflang="te" href="https://swabbie.app/te/">
+<link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/">
+<link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/">
+<link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/">
+<link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/">
+<link rel="alternate" hreflang="it" href="https://swabbie.app/it/">
+<link rel="alternate" hreflang="th" href="https://swabbie.app/th/">
+<link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/">
+<link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/">
+<link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/">
+<link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/">
+<link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/">
+<link rel="alternate" hreflang="da" href="https://swabbie.app/da/">
+<link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/">
+<link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/">
+<link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
+<meta property="og:title" content="Swabbie — trông chừng dung lượng trống trên máy Mac">
+<meta property="og:description" content="Theo dõi ổ đĩa và bộ nhớ hoán đổi, cảnh báo sớm và giúp giải phóng dung lượng. Dành cho macOS 14 trở lên.">
+<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swabbie.app/vi/">
+<meta property="og:locale" content="vi_VN">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Swabbie cho macOS — các phiên bản" href="../macos/feed.xml">
+<style>
+:root {
+  --bg: #0b0b12;
+  --bg-2: #11111b;
+  --text: #f3f3f8;
+  --muted: #a3a3b8;
+  --faint: #6e6e85;
+  --card: rgba(255,255,255,.035);
+  --card-hover: rgba(255,255,255,.06);
+  --line: rgba(255,255,255,.08);
+  --violet: #7b61ff;
+  --blue: #3b82f6;
+  --cyan: #22c3ee;
+  --grad: linear-gradient(120deg, #9b87ff 0%, #5b8cff 45%, #3fd0f2 100%);
+  --btn-text: #fff;
+  --shadow: 0 30px 80px -20px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.06);
+  --glow-a: rgba(123,97,255,.35);
+  --glow-b: rgba(34,195,238,.22);
+  --radius: 22px;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f6fb;
+    --bg-2: #ffffff;
+    --text: #12121c;
+    --muted: #55556a;
+    --faint: #8a8aa0;
+    --card: rgba(255,255,255,.7);
+    --card-hover: #ffffff;
+    --line: rgba(18,18,40,.09);
+    --grad: linear-gradient(120deg, #6b4dff 0%, #3c6cf6 45%, #0ea5d8 100%);
+    --shadow: 0 30px 70px -25px rgba(40,40,90,.35), 0 0 0 1px rgba(18,18,40,.07);
+    --glow-a: rgba(123,97,255,.22);
+    --glow-b: rgba(34,195,238,.16);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+
+/* Фон: мягкое «северное сияние» в цветах иконки */
+.aurora { position: absolute; inset: 0 0 auto 0; height: 1100px; pointer-events: none; overflow: hidden; z-index: 0; }
+.aurora::before, .aurora::after {
+  content: ""; position: absolute; border-radius: 50%; filter: blur(90px);
+}
+.aurora::before { width: 780px; height: 520px; left: 50%; top: -160px; transform: translateX(-75%); background: var(--glow-a); animation: drift 18s ease-in-out infinite alternate; }
+.aurora::after { width: 680px; height: 460px; left: 50%; top: -60px; transform: translateX(-10%); background: var(--glow-b); animation: drift 22s ease-in-out infinite alternate-reverse; }
+@keyframes drift { to { translate: 60px 40px; } }
+.grid-bg {
+  position: absolute; inset: 0 0 auto 0; height: 900px; pointer-events: none; z-index: 0;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 75%);
+  opacity: .55;
+}
+
+/* Навигация */
+nav {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: saturate(180%) blur(18px); -webkit-backdrop-filter: saturate(180%) blur(18px);
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+  border-bottom: 1px solid transparent;
+  transition: border-color .25s;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+nav .wrap { display: flex; align-items: center; gap: 28px; height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: -.01em; }
+.brand img { width: 30px; height: 30px; }
+nav .links { display: flex; gap: 24px; margin-left: auto; font-size: 15px; }
+nav .links a { color: var(--muted); text-decoration: none; transition: color .2s; }
+nav .links a:hover { color: var(--text); }
+@media (max-width: 720px) { nav .links { display: none; } nav .wrap { justify-content: space-between; } }
+
+/* Кнопки */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 14px 24px; border-radius: 14px;
+  font: 600 16px/1 var(--font); text-decoration: none; cursor: pointer; border: 0;
+  transition: transform .15s ease, box-shadow .25s ease, background .25s;
+}
+.btn:active { transform: scale(.98); }
+.btn-primary {
+  color: var(--btn-text);
+  background: linear-gradient(135deg, #7b61ff, #3b82f6 60%, #22b8e8);
+  box-shadow: 0 10px 30px -8px rgba(91,110,255,.65), inset 0 1px 0 rgba(255,255,255,.25);
+}
+.btn-primary:hover { box-shadow: 0 16px 40px -8px rgba(91,110,255,.8), inset 0 1px 0 rgba(255,255,255,.3); transform: translateY(-1px); }
+.btn-ghost { color: var(--text); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.btn-ghost:hover { background: var(--card-hover); }
+.btn-sm { padding: 9px 16px; font-size: 14px; border-radius: 11px; }
+.btn small { font-weight: 500; opacity: .8; font-size: 13px; }
+
+/* Первый экран */
+header.hero { position: relative; z-index: 1; padding: 84px 0 40px; text-align: center; }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px 6px 8px; border-radius: 999px;
+  background: var(--card); box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 14px; color: var(--muted); text-decoration: none;
+}
+.pill b { color: var(--text); font-weight: 600; }
+.pill .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; color: #fff; font-size: 12px; }
+h1 {
+  margin: 26px auto 18px; max-width: 900px;
+  font-size: clamp(40px, 7vw, 78px); line-height: 1.02; letter-spacing: -.035em; font-weight: 800;
+}
+.grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lead { max-width: 680px; margin: 0 auto; font-size: clamp(17px, 2.1vw, 20px); color: var(--muted); }
+.cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
+.meta { margin-top: 18px; display: flex; gap: 8px 18px; justify-content: center; flex-wrap: wrap; font-size: 14px; color: var(--faint); }
+.meta span { display: inline-flex; align-items: center; gap: 6px; }
+.meta svg { width: 15px; height: 15px; }
+
+/* Сцена: строка меню и открытая панель */
+.stage { position: relative; z-index: 1; margin: 64px auto 0; max-width: 1060px; }
+.desk {
+  position: relative; border-radius: 26px; overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 15% 10%, rgba(123,97,255,.55), transparent 60%),
+    radial-gradient(90% 80% at 90% 30%, rgba(34,195,238,.45), transparent 60%),
+    linear-gradient(160deg, #1b1745, #0e2a4a 60%, #0b3a50);
+  box-shadow: var(--shadow);
+  min-height: 510px;
+}
+.menubar {
+  height: 34px; display: flex; align-items: center; justify-content: flex-end; gap: 18px; padding: 0 18px;
+  background: rgba(20,20,35,.35); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  color: rgba(255,255,255,.92); font-size: 13.5px; font-weight: 500;
+}
+.menubar svg { width: 17px; height: 17px; opacity: .92; }
+.menubar .ours { display: grid; place-items: center; width: 30px; height: 24px; border-radius: 6px; background: rgba(255,255,255,.22); }
+.menubar .ours::after { content: ""; position: absolute; }
+.panel-shot, .warn-shot { display: block; }
+.panel-shot {
+  position: absolute; right: 70px; top: 42px; width: 340px;
+  border-radius: 14px; overflow: hidden;
+  box-shadow: 0 30px 60px -12px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.12);
+  animation: drop .9s cubic-bezier(.2,.8,.2,1) both .2s;
+}
+@keyframes drop { from { opacity: 0; transform: translateY(-14px) scale(.98); } }
+.warn-shot {
+  position: absolute; left: 70px; top: 150px; width: 430px;
+  border-radius: 20px; overflow: hidden;
+  box-shadow: 0 40px 80px -16px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.1);
+  animation: rise 1s cubic-bezier(.2,.8,.2,1) both .5s;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+.desk-caption { position: absolute; left: 70px; top: 82px; color: rgba(255,255,255,.75); font-size: 14px; max-width: 420px; }
+@media (max-width: 900px) {
+  .desk { min-height: 0; padding-bottom: 28px; }
+  .panel-shot, .warn-shot, .desk-caption { position: relative; inset: auto; margin: 24px auto 0; animation: none; }
+  .panel-shot { width: min(320px, 82%); margin-top: 22px; }
+  .warn-shot { width: min(430px, 88%); }
+  .hide-sm { display: none; }
+  .desk-caption { text-align: center; padding: 0 20px; }
+}
+
+/* Секции */
+section { position: relative; z-index: 1; padding: 110px 0 0; }
+.eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); }
+@media (prefers-color-scheme: dark) { .eyebrow { color: #8ea6ff; } }
+h2 { margin: 12px 0 14px; font-size: clamp(30px, 4.4vw, 50px); line-height: 1.06; letter-spacing: -.03em; font-weight: 800; }
+.section-lead { max-width: 640px; color: var(--muted); font-size: 18px; margin: 0; }
+.center { text-align: center; }
+.center .section-lead { margin: 0 auto; }
+
+/* Проблема */
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+.fact { padding: 26px; border-radius: var(--radius); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.fact .n { font-size: 15px; font-weight: 700; color: var(--faint); font-variant-numeric: tabular-nums; }
+.fact h3 { margin: 10px 0 6px; font-size: 20px; letter-spacing: -.01em; }
+.fact p { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 860px) { .facts { grid-template-columns: 1fr; } }
+
+/* Бенто-сетка возможностей */
+.bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; margin-top: 48px; }
+.tile {
+  position: relative; overflow: hidden;
+  border-radius: var(--radius); padding: 30px;
+  background: var(--card); box-shadow: inset 0 0 0 1px var(--line);
+  transition: background .25s, transform .25s;
+}
+.tile:hover { background: var(--card-hover); }
+.tile h3 { margin: 16px 0 8px; font-size: 22px; letter-spacing: -.015em; }
+.tile p { margin: 0; color: var(--muted); font-size: 16px; }
+.icon {
+  width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 8px 20px -8px currentColor;
+}
+.icon svg { width: 24px; height: 24px; }
+.i-blue { background: linear-gradient(140deg, #5b8cff, #2563eb); }
+.i-teal { background: linear-gradient(140deg, #3fd0f2, #0891b2); }
+.i-violet { background: linear-gradient(140deg, #a78bfa, #7c3aed); }
+.i-orange { background: linear-gradient(140deg, #fdba74, #f97316); }
+.i-pink { background: linear-gradient(140deg, #f9a8d4, #db2777); }
+.i-green { background: linear-gradient(140deg, #86efac, #16a34a); }
+.span-6 { grid-column: span 6; }
+.span-4 { grid-column: span 4; }
+.span-3 { grid-column: span 3; }
+.span-2 { grid-column: span 2; }
+.tile .shot { margin-top: 26px; border-radius: 14px; overflow: hidden; box-shadow: 0 20px 50px -20px rgba(0,0,0,.5), 0 0 0 1px var(--line); }
+.tile.wide { display: grid; grid-template-columns: 1fr 1.7fr; gap: 34px; align-items: center; }
+.tile.wide .shot { margin-top: 0; }
+@media (max-width: 960px) {
+  .bento { grid-template-columns: 1fr; }
+  .span-6, .span-4, .span-3, .span-2 { grid-column: auto; }
+  .tile.wide { grid-template-columns: 1fr; }
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.mini { margin-top: 26px; border-radius: 16px; padding: 16px 18px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
+.mini-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; color: var(--muted); padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.mini-head b { font-size: 24px; letter-spacing: -.02em; }
+.mini-row { display: flex; align-items: center; gap: 12px; padding: 10px 0 0; font-size: 15px; }
+.mini-row i { width: 26px; height: 26px; border-radius: 8px; flex: none; }
+.mini-row span { flex: 1; }
+.mini-row em { font-style: normal; color: var(--muted); font-variant-numeric: tabular-nums; }
+.mini-head b, .mini-row em { white-space: nowrap; }
+.mini-head span { margin-right: 12px; }
+@media (max-width: 520px) { .mini-row button { display: none; } .mini { padding: 14px; } }
+.mini-row button { font: 600 12px/1 var(--font); color: var(--text); background: var(--card-hover); border: 0; box-shadow: inset 0 0 0 1px var(--line); padding: 7px 11px; border-radius: 8px; }
+.chip { padding: 7px 13px; border-radius: 999px; font-size: 14px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); color: var(--muted); }
+
+/* Установка */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; counter-reset: step; }
+.step { padding: 28px; border-radius: var(--radius); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.step::before {
+  counter-increment: step; content: counter(step);
+  display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--grad); color: #fff; font-weight: 700;
+}
+.step h3 { margin: 18px 0 6px; font-size: 19px; }
+.step p { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+.note { margin-top: 22px; color: var(--faint); font-size: 15px; text-align: center; }
+
+/* Что нового */
+.releases { margin-top: 40px; display: grid; gap: 14px; max-width: 820px; }
+.rel { padding: 24px 28px; border-radius: var(--radius); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.rel header { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.rel h3 { margin: 0; font-size: 20px; }
+.rel time { color: var(--faint); font-size: 14px; }
+.rel .latest { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--grad); color: #fff; }
+.rel .body { color: var(--muted); font-size: 16px; }
+.rel .body h3, .rel .body h4 { font-size: 15px; color: var(--text); margin: 14px 0 4px; }
+.rel .body ul { margin: 8px 0 0; padding-left: 20px; }
+.rel .body li { margin: 3px 0; }
+.rel .body p { margin: 8px 0 0; }
+.empty { color: var(--faint); }
+
+/* Финальный призыв */
+.final {
+  margin-top: 110px; padding: 70px 30px; border-radius: 30px; text-align: center; position: relative; overflow: hidden;
+  background:
+    radial-gradient(80% 120% at 20% 0%, rgba(123,97,255,.35), transparent 60%),
+    radial-gradient(70% 120% at 85% 100%, rgba(34,195,238,.3), transparent 60%),
+    var(--card);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.final img { width: 96px; height: 96px; margin: 0 auto 10px; }
+.final h2 { margin-top: 6px; }
+
+footer { padding: 60px 0 50px; color: var(--faint); font-size: 14px; }
+footer .wrap { display: flex; gap: 16px 28px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 28px; }
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--text); }
+footer .links { display: flex; gap: 22px; }
+
+/* Появление при прокрутке */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* Переключатель языка */
+nav .wrap { gap: 20px; }
+.lang { position: relative; }
+.lang summary {
+  display: flex; align-items: center; gap: 6px; padding: 7px 10px; border-radius: 10px;
+  list-style: none; cursor: pointer; color: var(--muted); font-size: 14px; white-space: nowrap;
+  transition: color .2s, background .2s;
+}
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:hover, .lang[open] summary { color: var(--text); background: var(--card); }
+.lang summary svg { width: 17px; height: 17px; flex: none; }
+.lang summary .chev { width: 13px; height: 13px; opacity: .7; }
+.lang-menu {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 60;
+  width: 320px; max-height: min(70vh, 540px); overflow: auto; margin: 0; padding: 6px; list-style: none;
+  background: var(--bg-2); border-radius: 14px; box-shadow: var(--shadow);
+}
+.lang-menu a {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  padding: 8px 12px; border-radius: 8px; text-decoration: none; font-size: 15px;
+}
+.lang-menu a:hover { background: rgba(18,18,40,.05); }
+@media (prefers-color-scheme: dark) { .lang-menu a:hover { background: rgba(255,255,255,.07); } }
+.lang-menu a[aria-current] { font-weight: 600; }
+.lang-menu a[aria-current]::after { content: "✓"; color: var(--blue); }
+.lang-menu small { color: var(--faint); font-size: 13px; text-align: right; margin-left: auto; }
+.lang-menu small:empty { display: none; }
+.lang-menu .lang-sep { border-bottom: 1px solid var(--line); margin-bottom: 4px; padding-bottom: 4px; }
+@media (max-width: 720px) {
+  .lang { margin-left: auto; }
+  .lang .lang-current, .lang .chev { display: none; }
+  .lang-menu { position: fixed; left: 12px; right: 12px; top: 64px; width: auto; }
+}
+footer .lang-list { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 6px 0 0; padding: 0; list-style: none; font-size: 13px; }
+footer .lang-list a[aria-current] { color: var(--text); }
+
+/* Номера фактов и цвета строк в примере очистки */
+.facts { counter-reset: fact; }
+.fact .n::before { counter-increment: fact; content: counter(fact, decimal-leading-zero); }
+.mini-row:nth-child(2) i { background: linear-gradient(140deg, #5b8cff, #2563eb); }
+.mini-row:nth-child(3) i { background: linear-gradient(140deg, #3fd0f2, #0891b2); }
+.mini-row:nth-child(4) i { background: linear-gradient(140deg, #fdba74, #f97316); }
+.mini-row:nth-child(5) i { background: linear-gradient(140deg, #a78bfa, #7c3aed); }
+.tile .shot-narrow { display: block; max-width: 320px; margin-left: auto; margin-right: auto; }
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="../assets/icon.png" alt="">Swabbie</a>
+    <div class="links">
+      <a href="#features">Tính năng</a>
+      <a href="#install">Cài đặt</a>
+      <a href="#changelog">Có gì mới</a>
+    </div>
+    <details class="lang js-lang">
+      <summary aria-label="Ngôn ngữ" title="Ngôn ngữ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+        <span class="lang-current">Tiếng Việt</span>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <ul class="lang-menu">
+        <li><a href="../en/" hreflang="en" lang="en" data-lang="en"><span>English</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans"><span>简体中文</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi"><span>हिन्दी</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../es/" hreflang="es" lang="es" data-lang="es"><span>Español</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr"><span>Français</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../bn/" hreflang="bn" lang="bn" data-lang="bn"><span>বাংলা</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR"><span>Português (Brasil)</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru"><span>Русский</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../id/" hreflang="id" lang="id" data-lang="id"><span>Bahasa Indonesia</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../de/" hreflang="de" lang="de" data-lang="de"><span>Deutsch</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja"><span>日本語</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../mr/" hreflang="mr" lang="mr" data-lang="mr"><span>मराठी</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi" aria-current="page"><span>Tiếng Việt</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../te/" hreflang="te" lang="te" data-lang="te"><span>తెలుగు</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr"><span>Türkçe</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../ta/" hreflang="ta" lang="ta" data-lang="ta"><span>தமிழ்</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant"><span>繁體中文</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko"><span>한국어</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../it/" hreflang="it" lang="it" data-lang="it"><span>Italiano</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../th/" hreflang="th" lang="th" data-lang="th"><span>ไทย</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl"><span>Polski</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../uk/" hreflang="uk" lang="uk" data-lang="uk"><span>Українська</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl"><span>Nederlands</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv"><span>Svenska</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../cs/" hreflang="cs" lang="cs" data-lang="cs"><span>Čeština</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../da/" hreflang="da" lang="da" data-lang="da"><span>Dansk</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi"><span>Suomi</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../nb/" hreflang="nb" lang="nb" data-lang="nb"><span>Norsk bokmål</span><small class="js-lang-local"></small></a></li>
+        
+      </ul>
+    </details>
+    <a class="btn btn-primary btn-sm js-download" href="https://github.com/matyunin/poubelle-releases/releases">Tải về</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <a class="pill" href="#changelog"><span class="dot">↓</span><span class="js-pill">Dành cho macOS 14 Sonoma trở lên</span></a>
+    <h1>Dung lượng trống trên máy Mac,<br><span class="grad">luôn được trông chừng</span></h1>
+    <p class="lead">Swabbie nằm trên thanh menu và theo dõi ổ đĩa hệ thống cùng bộ nhớ hoán đổi. Swabbie cảnh báo khi vẫn còn chỗ, cho biết ứng dụng nào đang ngốn bộ nhớ và giúp bạn giải phóng hàng gigabyte.</p>
+    <div class="cta">
+      <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
+        Tải về cho macOS <small class="js-size"></small>
+      </a>
+      <a class="btn btn-ghost" href="#features">Xem Swabbie làm được gì</a>
+    </div>
+    <div class="meta">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>Được Apple công chứng</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Apple silicon và Intel</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Không tài khoản, không theo dõi</span>
+    </div>
+  </div>
+
+  <div class="stage wrap">
+    <div class="desk">
+      <div class="menubar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="18" height="10" rx="3"/><rect x="4.5" y="9.5" width="10" height="5" rx="1" fill="currentColor" stroke="none"/><path d="M22 11v2" stroke-linecap="round"/></svg>
+        <span class="ours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5.5 5h13l3 8v4a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2v-4l3-8Z"/><path d="M2.5 13h19"/><circle cx="17.5" cy="16" r=".9" fill="currentColor"/></svg></span>
+        <span class="js-clock">9:41</span>
+      </div>
+      <p class="desk-caption">Sắp hết dung lượng? Swabbie hiển thị cửa sổ và đề nghị thoát ứng dụng nặng nhất.</p>
+      <picture class="warn-shot">
+        <source srcset="../assets/vi/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="../assets/vi/warning-light.png" width="820" height="604" alt="Cửa sổ cảnh báo của Swabbie: ổ đĩa hệ thống sắp hết dung lượng, kèm đề nghị thoát ứng dụng nặng nhất">
+      </picture>
+      <picture class="panel-shot">
+        <source srcset="../assets/vi/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="../assets/vi/panel-light.png" width="640" height="780" alt="Bảng Swabbie trên thanh menu: dung lượng trống, bộ nhớ hoán đổi và các ứng dụng dùng nhiều bộ nhớ nhất">
+      </picture>
+    </div>
+  </div>
+</header>
+
+<section id="why">
+  <div class="wrap">
+    <div class="center reveal">
+      <div class="eyebrow">Vì sao điều này quan trọng</div>
+      <h2>Mac chậm đi không phải vì tuổi tác,<br>mà vì thiếu dung lượng</h2>
+      <p class="section-lead">Khi bộ nhớ không đủ, macOS chuyển một phần sang ổ đĩa hệ thống — vào bộ nhớ hoán đổi (swap). Nếu ổ đĩa gần đầy, hệ thống chậm lại rồi yêu cầu bạn thoát ứng dụng.</p>
+    </div>
+    <div class="facts">
+      <div class="fact reveal"><div class="n" aria-hidden="true"></div><h3>Dung lượng mất đi lặng lẽ</h3><p>Bộ nhớ đệm của trình duyệt, ứng dụng nhắn tin và phần mềm dựng video phình to qua nhiều năm, và Finder không hiển thị chúng.</p></div>
+      <div class="fact reveal"><div class="n" aria-hidden="true"></div><h3>Bộ nhớ hoán đổi tăng khi bạn làm việc</h3><p>Chục tab, Telegram và Photoshop — thế là hàng gigabyte bộ nhớ đã nằm trên ổ đĩa.</p></div>
+      <div class="fact reveal"><div class="n" aria-hidden="true"></div><h3>Cảnh báo của macOS đến quá muộn</h3><p>Swabbie phát hiện vấn đề sớm hơn và cho bạn biết cần làm gì khi mọi thứ vẫn còn chạy tốt.</p></div>
+      
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="center reveal">
+      <div class="eyebrow">Tính năng</div>
+      <h2>Mọi điều quan trọng trong một biểu tượng</h2>
+      <p class="section-lead">Không làm phiền khi mọi thứ ổn. Lên tiếng khi đến lúc cần hành động.</p>
+    </div>
+
+    <div class="bento">
+      <div class="tile span-6 wide reveal">
+        <div>
+          <div class="icon i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5.5 5h13l3 8v4a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2v-4l3-8Z"/><path d="M2.5 13h19"/></svg></div>
+          <h3>Ổ đĩa, hoán đổi và bộ nhớ trong nháy mắt</h3>
+          <p>Biểu tượng trên thanh menu đổi màu khi dung lượng sắp hết hoặc bộ nhớ hoán đổi tăng quá lớn. Bảng điều khiển có thông tin chi tiết và biểu đồ trong giờ vừa qua.</p>
+        </div>
+        <picture class="shot">
+          <source srcset="../assets/vi/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="../assets/vi/dashboard-light.png" width="2160" height="1020" alt="Bảng điều khiển Swabbie: ổ đĩa hệ thống, bộ nhớ hoán đổi, bộ nhớ và biểu đồ trong giờ vừa qua" loading="lazy">
+        </picture>
+      </div>
+
+      <div class="tile span-3 reveal">
+        <div class="icon i-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/><path d="M10 11v5M14 11v5"/></svg></div>
+        <h3>Giải phóng dung lượng — an toàn</h3>
+        <p>Tìm những thứ có thể xóa mà không mất gì: bộ nhớ đệm mà ứng dụng sẽ tự tạo lại, trình cài đặt bị bỏ quên, tệp tải về cũ. Luôn hỏi trước khi xóa.</p>
+        <div class="chips">
+          <span class="chip">Trình duyệt</span><span class="chip">Ứng dụng nhắn tin</span><span class="chip">Microsoft Office</span><span class="chip">Adobe Premiere và After Effects</span><span class="chip">DaVinci Resolve</span><span class="chip">Final Cut Pro</span><span class="chip">Lightroom</span><span class="chip">Trình cài đặt macOS</span><span class="chip">Tải về</span><span class="chip">Thùng rác</span><span class="chip">Xcode, npm, pip, Docker</span>
+        </div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini-head"><span>Có thể giải phóng an toàn</span><b class="grad">5,3 GB</b></div>
+          <div class="mini-row"><i></i><span>Bộ nhớ đệm trình duyệt</span><em>1,3 GB</em><button tabindex="-1">Dọn dẹp</button></div>
+          <div class="mini-row"><i></i><span>Ứng dụng nhắn tin</span><em>860 MB</em><button tabindex="-1">Dọn dẹp</button></div>
+          <div class="mini-row"><i></i><span>Trình cài đặt trong Tải về</span><em>2,4 GB</em><button tabindex="-1">Dọn dẹp</button></div>
+          <div class="mini-row"><i></i><span>Thùng rác</span><em>740 MB</em><button tabindex="-1">Dọn dẹp</button></div>
+          
+        </div>
+      </div>
+
+      <div class="tile span-3 reveal">
+        <div class="icon i-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="6" width="14" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4"/></svg></div>
+        <h3>Cho biết thứ gì đang ngốn bộ nhớ</h3>
+        <p>Mức dùng thực của từng ứng dụng — tính cả mọi quá trình của nó và bộ nhớ đã nén. Thoát ứng dụng nặng ngay từ menu.</p>
+        <picture class="shot shot-narrow">
+          <source srcset="../assets/vi/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="../assets/vi/panel-light.png" width="640" height="780" alt="" loading="lazy">
+        </picture>
+      </div>
+
+      <div class="tile span-4 reveal">
+        <div class="icon i-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></div>
+        <h3>Tiện ích trên màn hình nền</h3>
+        <p>Dung lượng trống, bộ nhớ hoán đổi và bộ nhớ ngay trên màn hình nền hoặc trong Trung tâm thông báo. Hầu như không tốn tài nguyên.</p>
+        <picture class="shot">
+          <source srcset="../assets/vi/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="../assets/vi/widgets-light.png" width="1568" height="880" alt="Tiện ích Swabbie: tổng quan, ổ đĩa, bộ nhớ và biểu đồ một giờ" loading="lazy">
+        </picture>
+      </div>
+
+      <div class="tile span-2 reveal">
+        <div class="icon i-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg></div>
+        <h3>Tự cập nhật</h3>
+        <p>“Kiểm tra bản cập nhật” có ngay trong menu. Phiên bản mới được cài chỉ với vài lần bấm, và chỉ khi bạn đồng ý.</p>
+        <div class="icon i-pink" style="margin-top: 34px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>Mọi thứ ở lại trên máy Mac của bạn</h3>
+        <p>Không đăng ký, không quảng cáo, không thu thập dữ liệu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <div class="center reveal">
+      <div class="eyebrow">Cài đặt</div>
+      <h2>Sẵn sàng trong một phút</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Tải về</h3><p>Tải tệp nén của ứng dụng bằng nút Tải về. Bấm đúp để mở.</p></div>
+      <div class="step reveal"><h3>Kéo vào Ứng dụng</h3><p>Di chuyển Swabbie.app vào thư mục Ứng dụng để tính năng mở khi đăng nhập và cập nhật hoạt động.</p></div>
+      <div class="step reveal"><h3>Mở ứng dụng</h3><p>Biểu tượng ổ đĩa xuất hiện ở bên phải thanh menu. Bấm vào đó — và mọi thứ nằm trong tầm kiểm soát.</p></div>
+      
+    </div>
+    <p class="note reveal">Ứng dụng được Apple ký và công chứng nên mở ra mà không có cảnh báo. Yêu cầu macOS 14 Sonoma trở lên.</p>
+  </div>
+</section>
+
+<section id="changelog">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Có gì mới</div>
+      <h2>Lịch sử phiên bản</h2>
+    </div>
+    <div class="releases js-releases"><p class="empty">Phiên bản đầu tiên sẽ sớm xuất hiện ở đây.</p></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="final reveal">
+    <img src="../assets/icon.png" alt="" width="96" height="96">
+    <h2>Dành chỗ cho công việc của bạn</h2>
+    <p class="section-lead" style="margin: 0 auto">Swabbie là anh thủy thủ giữ cho boong tàu luôn sạch sẽ. Boong tàu của bạn chính là ổ đĩa.</p>
+    <div class="cta">
+      <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases">Tải về cho macOS <small class="js-size"></small></a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span class="js-year">2026</span> Swabbie</span>
+    <div class="links">
+      <a href="https://github.com/matyunin/poubelle-releases/releases">Tất cả phiên bản</a>
+      <a href="../macos/feed.xml">RSS bản cập nhật</a>
+    </div>
+    <ul class="lang-list" aria-label="Ngôn ngữ">
+      <li><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a></li><li><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../bn/" hreflang="bn" lang="bn" data-lang="bn">বাংলা</a></li><li><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../mr/" hreflang="mr" lang="mr" data-lang="mr">मराठी</a></li><li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi" aria-current="page">Tiếng Việt</a></li><li><a href="../te/" hreflang="te" lang="te" data-lang="te">తెలుగు</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../ta/" hreflang="ta" lang="ta" data-lang="ta">தமிழ்</a></li><li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="../nb/" hreflang="nb" lang="nb" data-lang="nb">Norsk bokmål</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script type="application/json" id="strings">{"lang": "vi", "langs": ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"], "source": "en", "version": "Phiên bản {version}", "latest": "Mới nhất", "all_versions": "Tất cả phiên bản", "released": "Đã có phiên bản {version}", "released_more": "xem có gì mới", "size_mb": "{n} MB", "size_kb": "{n} KB"}</script>
+<script>
+(() => {
+  const S = JSON.parse(document.getElementById("strings").textContent);
+  const L = S.lang;
+  const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+  const RELEASES = "https://github.com/matyunin/poubelle-releases/releases";
+  const $$ = (s) => document.querySelectorAll(s);
+  const nav = document.getElementById("nav");
+  addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 8), { passive: true });
+  $$(".js-year").forEach((e) => (e.textContent = new Date().getFullYear()));
+  const num = new Intl.NumberFormat(L);
+
+  // Переключатель языка: язык браузера — первым, остальные — по числу носителей (как в приложении);
+  // рядом с самоназванием — название на языке страницы. Выбор запоминается для корня сайта.
+  const pick = (prefs, langs) => {
+    const has = (c) => langs.includes(c) ? c : null;
+    for (const raw of prefs) {
+      const t = String(raw).toLowerCase(), base = t.split("-")[0];
+      const exact = langs.find((c) => c.toLowerCase() === t);
+      if (exact) return exact;
+      if (base === "zh") { const c = /hant|-tw|-hk|-mo/.test(t) ? "zh-Hant" : "zh-Hans"; if (has(c)) return c; continue; }
+      if (base === "pt") { if (has("pt-BR")) return "pt-BR"; continue; }
+      if (base === "no" || base === "nn" || base === "nb") { if (has("nb")) return "nb"; continue; }
+      const prefix = langs.find((c) => c.toLowerCase().split("-")[0] === base);
+      if (prefix) return prefix;
+    }
+    return null;
+  };
+  const menu = document.querySelector(".lang-menu");
+  const first = pick(navigator.languages || [navigator.language], S.langs);
+  if (first && first !== S.langs[0]) {
+    const li = menu.querySelector(`[data-lang="${first}"]`).parentElement;
+    menu.prepend(li);
+    li.classList.add("lang-sep");
+  } else if (first) {
+    menu.firstElementChild.classList.add("lang-sep");
+  }
+  try {
+    const names = new Intl.DisplayNames([L], { type: "language" });
+    $$(".lang-menu a").forEach((a) => {
+      const own = a.querySelector("span").textContent, local = names.of(a.dataset.lang);
+      if (a.dataset.lang !== L && local && local.toLowerCase() !== own.toLowerCase()) a.querySelector("small").textContent = local;
+    });
+  } catch (e) {}
+  $$("[data-lang]").forEach((a) => a.addEventListener("click", () => {
+    try { localStorage.setItem("swabbie.lang", a.dataset.lang); } catch (e) {}
+  }));
+  const lang = document.querySelector(".js-lang");
+  document.addEventListener("click", (e) => { if (!lang.contains(e.target)) lang.open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lang.open) { lang.open = false; lang.querySelector("summary").focus(); } });
+
+  // Часы в «строке меню» — живые, в формате языка страницы.
+  const clock = document.querySelector(".js-clock");
+  const day = new Intl.DateTimeFormat(L, { weekday: "short", day: "numeric", month: "short" });
+  const time = new Intl.DateTimeFormat(L, { hour: "numeric", minute: "2-digit" });
+  const tick = () => { const d = new Date(); clock.textContent = `${day.format(d)}  ${time.format(d)}`; };
+  tick(); setInterval(tick, 15000);
+
+  // Появление блоков при прокрутке.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), { rootMargin: "0px 0px -8% 0px" });
+  $$(".reveal").forEach((el) => io.observe(el));
+
+  // Последняя версия и история — из той же ленты, по которой обновляется приложение.
+  // Описание — на языке страницы (<description xml:lang>), иначе английское.
+  const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
+  const one = new Intl.NumberFormat(L, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const fmtSize = (b) => b >= 1048576 ? fill(S.size_mb, { n: one.format(b / 1048576) }) : fill(S.size_kb, { n: num.format(Math.round(b / 1024)) });
+  const notesFor = (it) => {
+    const ds = [...it.getElementsByTagName("description")];
+    const langOf = (d) => d.getAttributeNS(XML, "lang") || d.getAttribute("xml:lang") || "";
+    const d = ds.find((d) => langOf(d) === L) || ds.find((d) => langOf(d) === S.source) || ds.find((d) => !langOf(d)) || ds[0];
+    return d ? d.textContent : "";
+  };
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  fetch("../macos/feed.xml", { cache: "no-cache" })
+    .then((r) => r.ok ? r.text() : Promise.reject(r.status))
+    .then((text) => {
+      const xml = new DOMParser().parseFromString(text, "application/xml");
+      const items = [...xml.getElementsByTagName("item")].map((it) => {
+        const enc = it.getElementsByTagName("enclosure")[0];
+        const v = it.getElementsByTagNameNS(SP, "shortVersionString")[0];
+        return {
+          version: v ? v.textContent.trim() : it.getElementsByTagName("title")[0]?.textContent,
+          date: new Date(it.getElementsByTagName("pubDate")[0]?.textContent || ""),
+          url: enc?.getAttribute("url"),
+          size: Number(enc?.getAttribute("length") || 0),
+          notes: notesFor(it),
+        };
+      });
+      if (!items.length) return;
+      const latest = items[0];
+      $$(".js-download").forEach((a) => (a.href = latest.url));
+      $$(".js-size").forEach((s) => (s.textContent = `${latest.version} · ${fmtSize(latest.size)}`));
+      const [before, after] = S.released.split("{version}");
+      document.querySelector(".js-pill").innerHTML =
+        `${esc(before)}<b>${esc(latest.version)}</b>${esc(after)}<span class="hide-sm"> — ${esc(S.released_more)}</span>`;
+      const fmtDate = new Intl.DateTimeFormat(L, { day: "numeric", month: "long", year: "numeric" });
+      const box = document.querySelector(".js-releases");
+      box.innerHTML = "";
+      items.slice(0, 6).forEach((it, i) => {
+        const el = document.createElement("article");
+        el.className = "rel";
+        el.innerHTML = `<header><h3>${esc(fill(S.version, { version: it.version }))}</h3>${i === 0 ? `<span class="latest">${esc(S.latest)}</span>` : ""}
+          <time>${isNaN(it.date) ? "" : fmtDate.format(it.date)}</time></header><div class="body">${it.notes}</div>`;
+        box.appendChild(el);
+      });
+      if (items.length > 6) {
+        const more = document.createElement("a");
+        more.href = RELEASES; more.className = "btn btn-ghost btn-sm"; more.textContent = S.all_versions;
+        box.appendChild(more);
+      }
+    })
+    .catch(() => {});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "es",
+  "meta": {
+    "title": "Swabbie — el espacio libre de tu Mac, bajo control",
+    "description": "Swabbie vive en la barra de menús de macOS: vigila el espacio libre en disco y el swap, te avisa a tiempo y te ayuda a liberar gigabytes.",
+    "share_description": "Vigila el disco y el swap, te avisa con antelación y te ayuda a liberar espacio. Para macOS 14 o posterior.",
+    "feed_title": "Swabbie para macOS — versiones"
+  },
+  "nav": {
+    "features": "Funciones",
+    "install": "Instalación",
+    "changelog": "Novedades",
+    "download": "Descargar",
+    "language": "Idioma"
+  },
+  "hero": {
+    "pill": "Para macOS 14 Sonoma o posterior",
+    "title": "El espacio libre de tu Mac,",
+    "title_highlight": "bajo control",
+    "lead": "Swabbie vive en la barra de menús y vigila el disco del sistema y el swap. Te avisa cuando aún queda sitio, te muestra qué app se está comiendo la memoria y te ayuda a liberar gigabytes.",
+    "download": "Descargar para macOS",
+    "more": "Ver qué hace",
+    "badges": {
+      "notarized": "Notarizada por Apple",
+      "universal": "Apple silicon e Intel",
+      "private": "Sin cuentas ni rastreo"
+    }
+  },
+  "stage": {
+    "caption": "¿Te queda poco espacio? Swabbie muestra una ventana y te ofrece cerrar la app más pesada."
+  },
+  "screenshots": {
+    "warning": { "alt": "Ventana de aviso de Swabbie: queda poco espacio en el disco del sistema y se ofrece cerrar la app más pesada" },
+    "panel": { "alt": "Menú de Swabbie en la barra de menús: espacio libre, swap y las apps que más memoria usan" },
+    "dashboard": { "alt": "Panel de Swabbie: disco del sistema, swap, memoria y un gráfico de la última hora" },
+    "widgets": { "alt": "Widgets de Swabbie: resumen, disco, memoria y un gráfico de una hora" }
+  },
+  "why": {
+    "eyebrow": "Por qué importa",
+    "title": "Tu Mac no va lento por la edad,\nsino por falta de espacio",
+    "lead": "Cuando la memoria no alcanza, macOS pasa una parte al disco del sistema, al swap. Si el disco está casi lleno, el sistema se ralentiza y luego te pide que cierres apps.",
+    "facts": [
+      { "title": "El espacio desaparece sin avisar", "text": "Las cachés de navegadores, apps de mensajería y editores de vídeo crecen durante años, y el Finder no las muestra." },
+      { "title": "El swap crece mientras trabajas", "text": "Una docena de pestañas, Telegram y Photoshop, y ya tienes gigabytes de memoria en el disco." },
+      { "title": "El aviso de macOS llega demasiado tarde", "text": "Swabbie detecta el problema antes y te dice qué hacer mientras todo sigue funcionando." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funciones",
+    "title": "Todo lo importante, en un icono",
+    "lead": "No molesta mientras todo va bien. Te avisa cuando toca actuar.",
+    "overview": {
+      "title": "Disco, swap y memoria de un vistazo",
+      "text": "El icono de la barra de menús cambia de color cuando queda poco espacio o el swap crece demasiado. En el panel tienes los detalles y un gráfico de la última hora."
+    },
+    "cleanup": {
+      "title": "Libera espacio sin riesgo",
+      "text": "Encuentra lo que se puede borrar sin perder nada: cachés que las apps volverán a crear, instaladores olvidados, descargas antiguas. Siempre pregunta antes de eliminar.",
+      "chips": ["Navegadores", "Mensajería", "Microsoft Office", "Adobe Premiere y After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "Instaladores de macOS", "Descargas", "Papelera", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Se puede liberar sin riesgo",
+        "total": "5,3 GB",
+        "button": "Limpiar",
+        "rows": [
+          { "label": "Cachés de navegadores", "size": "1,3 GB" },
+          { "label": "Mensajería", "size": "860 MB" },
+          { "label": "Instaladores en Descargas", "size": "2,4 GB" },
+          { "label": "Papelera", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Muestra qué se come la memoria",
+      "text": "El consumo real de cada app, con todos sus procesos y la memoria comprimida. Cierra una app pesada directamente desde el menú."
+    },
+    "widgets": {
+      "title": "Widgets para el escritorio",
+      "text": "Espacio libre, swap y memoria en el escritorio o en el Centro de notificaciones. Apenas consumen recursos."
+    },
+    "updates": {
+      "title": "Se actualiza sola",
+      "text": "«Buscar actualizaciones» está en el propio menú. La nueva versión se instala en un par de clics, y solo si tú quieres."
+    },
+    "privacy": {
+      "title": "Todo se queda en tu Mac",
+      "text": "Sin registro, sin anuncios, sin recogida de datos."
+    }
+  },
+  "install": {
+    "eyebrow": "Instalación",
+    "title": "Lista en un minuto",
+    "steps": [
+      { "title": "Descárgala", "text": "Descarga el archivo comprimido con el botón Descargar. Ábrelo con un doble clic." },
+      { "title": "Arrástrala a Aplicaciones", "text": "Mueve Swabbie.app a la carpeta Aplicaciones para que funcionen el inicio automático y las actualizaciones." },
+      { "title": "Ábrela", "text": "Aparecerá un icono de disco a la derecha de la barra de menús. Haz clic en él y todo estará bajo control." }
+    ],
+    "note": "La app está firmada y notarizada por Apple, así que se abre sin avisos. Requiere macOS 14 Sonoma o posterior."
+  },
+  "changelog": {
+    "eyebrow": "Novedades",
+    "title": "Historial de versiones",
+    "empty": "La primera versión aparecerá aquí muy pronto."
+  },
+  "final": {
+    "title": "Haz sitio para tu trabajo",
+    "text": "En inglés, un swabbie es el marinero que friega la cubierta. Tu cubierta es el disco.",
+    "download": "Descargar para macOS"
+  },
+  "footer": {
+    "all_versions": "Todas las versiones",
+    "feed": "RSS de actualizaciones"
+  },
+  "script": {
+    "version": "Versión {version}",
+    "latest": "Última",
+    "all_versions": "Todas las versiones",
+    "released": "Ya está aquí la versión {version}",
+    "released_more": "mira las novedades",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} KB"
+  }
+}

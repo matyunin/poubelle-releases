@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "pt-BR",
+  "meta": {
+    "title": "Swabbie — o espaço livre do seu Mac sob controle",
+    "description": "O Swabbie fica na barra de menus do macOS: monitora o espaço livre em disco e o swap, avisa a tempo e ajuda a liberar gigabytes.",
+    "share_description": "Monitora o disco e o swap, avisa com antecedência e ajuda a liberar espaço. Para macOS 14 ou posterior.",
+    "feed_title": "Swabbie para macOS — versões"
+  },
+  "nav": {
+    "features": "Recursos",
+    "install": "Instalação",
+    "changelog": "Novidades",
+    "download": "Baixar",
+    "language": "Idioma"
+  },
+  "hero": {
+    "pill": "Para macOS 14 Sonoma ou posterior",
+    "title": "O espaço livre do seu Mac,",
+    "title_highlight": "sob controle",
+    "lead": "O Swabbie fica na barra de menus e monitora o disco do sistema e o swap. Ele avisa enquanto ainda há espaço, mostra qual app está devorando a memória e ajuda a liberar gigabytes.",
+    "download": "Baixar para macOS",
+    "more": "Veja o que ele faz",
+    "badges": {
+      "notarized": "Notarizado pela Apple",
+      "universal": "Apple silicon e Intel",
+      "private": "Sem contas, sem rastreamento"
+    }
+  },
+  "stage": {
+    "caption": "Ficando sem espaço? O Swabbie mostra uma janela e sugere encerrar o app mais pesado."
+  },
+  "screenshots": {
+    "warning": { "alt": "Janela de aviso do Swabbie: pouco espaço no disco do sistema e a sugestão de encerrar o app mais pesado" },
+    "panel": { "alt": "Menu do Swabbie na barra de menus: espaço livre, swap e os apps que mais usam memória" },
+    "dashboard": { "alt": "Painel do Swabbie: disco do sistema, swap, memória e um gráfico da última hora" },
+    "widgets": { "alt": "Widgets do Swabbie: visão geral, disco, memória e um gráfico de uma hora" }
+  },
+  "why": {
+    "eyebrow": "Por que isso importa",
+    "title": "Seu Mac fica lento não pela idade,\nmas por falta de espaço",
+    "lead": "Quando a memória fica curta, o macOS move parte dela para o disco do sistema, para o swap. Se o disco está quase cheio, o sistema fica lento e depois pede que você encerre apps.",
+    "facts": [
+      { "title": "O espaço some sem você perceber", "text": "Caches de navegadores, mensageiros e editores de vídeo crescem por anos, e o Finder não os mostra." },
+      { "title": "O swap cresce enquanto você trabalha", "text": "Uma dúzia de abas, Telegram e Photoshop — e já há gigabytes de memória parados no disco." },
+      { "title": "O aviso do macOS chega tarde demais", "text": "O Swabbie percebe o problema antes e diz o que fazer enquanto tudo ainda funciona." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Recursos",
+    "title": "Tudo o que importa, em um ícone",
+    "lead": "Discreto enquanto tudo vai bem. Avisa quando é hora de agir.",
+    "overview": {
+      "title": "Disco, swap e memória num relance",
+      "text": "O ícone na barra de menus muda de cor quando o espaço fica curto ou o swap cresce demais. O painel traz os detalhes e um gráfico da última hora."
+    },
+    "cleanup": {
+      "title": "Libera espaço com segurança",
+      "text": "Encontra o que pode sair sem perder nada: caches que os apps recriam, instaladores esquecidos, downloads antigos. Sempre pergunta antes de apagar.",
+      "chips": ["Navegadores", "Mensageiros", "Microsoft Office", "Adobe Premiere e After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "Instaladores do macOS", "Downloads", "Lixo", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Dá para liberar com segurança",
+        "total": "5,3 GB",
+        "button": "Limpar",
+        "rows": [
+          { "label": "Caches de navegadores", "size": "1,3 GB" },
+          { "label": "Mensageiros", "size": "860 MB" },
+          { "label": "Instaladores em Downloads", "size": "2,4 GB" },
+          { "label": "Lixo", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Mostra o que está devorando a memória",
+      "text": "O consumo real de cada app, com todos os seus processos e a memória comprimida. Encerre um app pesado direto pelo menu."
+    },
+    "widgets": {
+      "title": "Widgets na mesa",
+      "text": "Espaço livre, swap e memória na mesa ou na Central de Notificações. Quase não gastam recursos."
+    },
+    "updates": {
+      "title": "Atualiza-se sozinho",
+      "text": "“Buscar Atualizações” fica no próprio menu. A nova versão é instalada em poucos cliques, e só com a sua permissão."
+    },
+    "privacy": {
+      "title": "Tudo fica no seu Mac",
+      "text": "Sem cadastro, sem anúncios, sem coleta de dados."
+    }
+  },
+  "install": {
+    "eyebrow": "Instalação",
+    "title": "Pronto em um minuto",
+    "steps": [
+      { "title": "Baixe", "text": "Baixe o arquivo do app com o botão Baixar. Clique duas vezes para abri-lo." },
+      { "title": "Arraste para Aplicativos", "text": "Mova o Swabbie.app para a pasta Aplicativos, para que a abertura ao iniciar sessão e as atualizações funcionem." },
+      { "title": "Abra", "text": "Um ícone de disco aparece à direita da barra de menus. Clique nele — e o controle é seu." }
+    ],
+    "note": "O app é assinado e notarizado pela Apple, então abre sem avisos. Requer macOS 14 Sonoma ou posterior."
+  },
+  "changelog": {
+    "eyebrow": "Novidades",
+    "title": "Histórico de versões",
+    "empty": "A primeira versão aparecerá aqui em breve."
+  },
+  "final": {
+    "title": "Abra espaço para o seu trabalho",
+    "text": "Swabbie é o marujo que esfrega o convés. O seu convés é o disco.",
+    "download": "Baixar para macOS"
+  },
+  "footer": {
+    "all_versions": "Todas as versões",
+    "feed": "RSS de atualizações"
+  },
+  "script": {
+    "version": "Versão {version}",
+    "latest": "Mais recente",
+    "all_versions": "Todas as versões",
+    "released": "Saiu a versão {version}",
+    "released_more": "veja as novidades",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} KB"
+  }
+}

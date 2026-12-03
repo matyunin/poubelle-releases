@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "cs",
+  "meta": {
+    "title": "Swabbie – volné místo na Macu pod dohledem",
+    "description": "Swabbie sedí v řádku nabídek macOS: hlídá volné místo na disku a odkládací prostor, včas varuje a pomáhá uvolnit gigabajty.",
+    "share_description": "Hlídá disk a odkládací prostor, varuje s předstihem a pomáhá uvolnit místo. Pro macOS 14 a novější.",
+    "feed_title": "Swabbie pro macOS – verze"
+  },
+  "nav": {
+    "features": "Funkce",
+    "install": "Instalace",
+    "changelog": "Co je nového",
+    "download": "Stáhnout",
+    "language": "Jazyk"
+  },
+  "hero": {
+    "pill": "Pro macOS 14 Sonoma a novější",
+    "title": "Volné místo na Macu",
+    "title_highlight": "pod dohledem",
+    "lead": "Swabbie sedí v řádku nabídek a hlídá systémový disk a odkládací prostor. Upozorní vás, dokud je ještě místo, ukáže, která aplikace ujídá paměť, a pomůže uvolnit gigabajty.",
+    "download": "Stáhnout pro macOS",
+    "more": "Co umí",
+    "badges": {
+      "notarized": "Ověřeno společností Apple",
+      "universal": "Apple silicon i Intel",
+      "private": "Bez účtů a sledování"
+    }
+  },
+  "stage": {
+    "caption": "Dochází místo? Swabbie zobrazí okno a nabídne ukončení nejnáročnější aplikace."
+  },
+  "screenshots": {
+    "warning": { "alt": "Okno s varováním Swabbie: na systémovém disku dochází místo, s nabídkou ukončit nejnáročnější aplikaci" },
+    "panel": { "alt": "Panel Swabbie v řádku nabídek: volné místo, odkládací prostor a aplikace, které spotřebují nejvíc paměti" },
+    "dashboard": { "alt": "Přehled Swabbie: systémový disk, odkládací prostor, paměť a graf za poslední hodinu" },
+    "widgets": { "alt": "Widgety Swabbie: souhrn, disk, paměť a graf za hodinu" }
+  },
+  "why": {
+    "eyebrow": "Proč na tom záleží",
+    "title": "Mac nezpomaluje stářím,\nale nedostatkem místa",
+    "lead": "Když dochází operační paměť, macOS přesune její část na systémový disk – do odkládacího prostoru. Když je disk téměř plný, systém se zpomalí a pak vás požádá o ukončení aplikací.",
+    "facts": [
+      { "title": "Místo mizí potichu", "text": "Mezipaměti prohlížečů, komunikátorů a střihových programů rostou celé roky a Finder je neukazuje." },
+      { "title": "Odkládací prostor roste, zatímco pracujete", "text": "Tucet panelů, Telegram a Photoshop – a gigabajty paměti už leží na disku." },
+      { "title": "Varování macOS přichází pozdě", "text": "Swabbie si problému všimne dřív a poradí, co dělat, dokud vše ještě funguje." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funkce",
+    "title": "Vše podstatné v jedné ikoně",
+    "lead": "Neruší, když je vše v pořádku. Ozve se, když je čas jednat.",
+    "overview": {
+      "title": "Disk, odkládací prostor a paměť na první pohled",
+      "text": "Ikona v řádku nabídek změní barvu, když dochází místo nebo odkládací prostor příliš naroste. V přehledu najdete podrobnosti a graf za poslední hodinu."
+    },
+    "cleanup": {
+      "title": "Uvolní místo – bezpečně",
+      "text": "Najde, co můžete smazat bez ztráty: mezipaměti, které si aplikace znovu vytvoří, zapomenuté instalátory, staré stažené soubory. Před smazáním se vždy zeptá.",
+      "chips": ["Prohlížeče", "Komunikátory", "Microsoft Office", "Adobe Premiere a After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "Instalátory macOS", "Stažené soubory", "Koš", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Lze bezpečně uvolnit",
+        "total": "5,3 GB",
+        "button": "Vyčistit",
+        "rows": [
+          { "label": "Mezipaměti prohlížečů", "size": "1,3 GB" },
+          { "label": "Komunikátory", "size": "860 MB" },
+          { "label": "Instalátory ve Stažených souborech", "size": "2,4 GB" },
+          { "label": "Koš", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Ukáže, co ujídá paměť",
+      "text": "Skutečná spotřeba každé aplikace – včetně všech jejích procesů a komprimované paměti. Náročnou aplikaci ukončíte přímo z nabídky."
+    },
+    "widgets": {
+      "title": "Widgety na plochu",
+      "text": "Volné místo, odkládací prostor a paměť na ploše nebo v Oznamovacím centru. Systém skoro nezatěžují."
+    },
+    "updates": {
+      "title": "Aktualizuje se sám",
+      "text": "„Zkontrolovat aktualizace“ najdete přímo v nabídce. Nová verze se nainstaluje na pár kliknutí a jen s vaším souhlasem."
+    },
+    "privacy": {
+      "title": "Vše zůstává ve vašem Macu",
+      "text": "Bez registrace, reklam a sběru dat."
+    }
+  },
+  "install": {
+    "eyebrow": "Instalace",
+    "title": "Hotovo za minutu",
+    "steps": [
+      { "title": "Stáhněte", "text": "Tlačítkem „Stáhnout“ získáte archiv s aplikací. Otevřete ho dvojím kliknutím." },
+      { "title": "Přetáhněte do Aplikací", "text": "Přesuňte Swabbie.app do složky Aplikace, aby fungovalo spouštění při přihlášení a aktualizace." },
+      { "title": "Otevřete", "text": "Vpravo v řádku nabídek se objeví ikona disku. Klikněte na ni – a máte vše pod kontrolou." }
+    ],
+    "note": "Aplikace je podepsaná a ověřená společností Apple, takže se otevře bez varování. Vyžaduje macOS 14 Sonoma nebo novější."
+  },
+  "changelog": {
+    "eyebrow": "Co je nového",
+    "title": "Historie verzí",
+    "empty": "První verze se tu brzy objeví."
+  },
+  "final": {
+    "title": "Udělejte místo pro svou práci",
+    "text": "Swabbie je anglicky plavčík, který drhne palubu. Vaší palubou je disk.",
+    "download": "Stáhnout pro macOS"
+  },
+  "footer": {
+    "all_versions": "Všechny verze",
+    "feed": "RSS aktualizací"
+  },
+  "script": {
+    "version": "Verze {version}",
+    "latest": "Nejnovější",
+    "all_versions": "Všechny verze",
+    "released": "Vyšla verze {version}",
+    "released_more": "podívejte se, co je nového",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} kB"
+  }
+}

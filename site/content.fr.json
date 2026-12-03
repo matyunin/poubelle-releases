@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "fr",
+  "meta": {
+    "title": "Swabbie — l’espace libre de votre Mac sous surveillance",
+    "description": "Swabbie vit dans la barre des menus de macOS : il surveille l’espace disque libre et le swap, vous prévient à temps et vous aide à libérer des gigaoctets.",
+    "share_description": "Surveille le disque et le swap, prévient tôt et aide à libérer de l’espace. Pour macOS 14 ou version ultérieure.",
+    "feed_title": "Swabbie pour macOS — versions"
+  },
+  "nav": {
+    "features": "Fonctionnalités",
+    "install": "Installation",
+    "changelog": "Nouveautés",
+    "download": "Télécharger",
+    "language": "Langue"
+  },
+  "hero": {
+    "pill": "Pour macOS 14 Sonoma ou ultérieur",
+    "title": "L’espace libre de votre Mac,",
+    "title_highlight": "sous surveillance",
+    "lead": "Swabbie vit dans la barre des menus et surveille le disque système et le swap. Il vous prévient tant qu’il reste de la place, montre quelle app dévore la mémoire et vous aide à libérer des gigaoctets.",
+    "download": "Télécharger pour macOS",
+    "more": "Découvrir ce qu’il fait",
+    "badges": {
+      "notarized": "Notarisée par Apple",
+      "universal": "Apple silicon et Intel",
+      "private": "Ni compte, ni pistage"
+    }
+  },
+  "stage": {
+    "caption": "L’espace vient à manquer ? Swabbie affiche une fenêtre et propose de quitter l’app la plus gourmande."
+  },
+  "screenshots": {
+    "warning": { "alt": "Fenêtre d’alerte de Swabbie : le disque système manque d’espace, avec la proposition de quitter l’app la plus gourmande" },
+    "panel": { "alt": "Panneau de Swabbie dans la barre des menus : espace libre, swap et apps les plus gourmandes en mémoire" },
+    "dashboard": { "alt": "Tableau de bord de Swabbie : disque système, swap, mémoire et graphique de la dernière heure" },
+    "widgets": { "alt": "Widgets Swabbie : aperçu, disque, mémoire et graphique sur une heure" }
+  },
+  "why": {
+    "eyebrow": "Pourquoi c’est important",
+    "title": "Votre Mac ralentit non pas avec l’âge,\nmais faute de place",
+    "lead": "Quand la mémoire vient à manquer, macOS en déplace une partie sur le disque système, dans le swap. Si le disque est presque plein, le système ralentit, puis vous demande de quitter des apps.",
+    "facts": [
+      { "title": "L’espace disparaît en silence", "text": "Les caches des navigateurs, des messageries et des logiciels de montage vidéo grossissent pendant des années, et le Finder ne les montre pas." },
+      { "title": "Le swap grossit pendant que vous travaillez", "text": "Une douzaine d’onglets, Telegram et Photoshop, et voilà déjà des gigaoctets de mémoire sur le disque." },
+      { "title": "L’alerte de macOS arrive trop tard", "text": "Swabbie repère le problème plus tôt et vous dit quoi faire tant que tout fonctionne encore." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Fonctionnalités",
+    "title": "Tout l’essentiel, dans une icône",
+    "lead": "Discret quand tout va bien. Il se manifeste quand il faut agir.",
+    "overview": {
+      "title": "Disque, swap et mémoire en un coup d’œil",
+      "text": "L’icône de la barre des menus change de couleur quand l’espace se raréfie ou que le swap devient trop gros. Le tableau de bord donne les détails et un graphique de la dernière heure."
+    },
+    "cleanup": {
+      "title": "Libère de l’espace, sans risque",
+      "text": "Trouve ce qui peut partir sans rien perdre : caches que les apps recréeront, installeurs oubliés, anciens téléchargements. Demande toujours avant de supprimer.",
+      "chips": ["Navigateurs", "Messageries", "Microsoft Office", "Adobe Premiere et After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "Installeurs macOS", "Téléchargements", "Corbeille", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Libérable sans risque",
+        "total": "5,3 Go",
+        "button": "Nettoyer",
+        "rows": [
+          { "label": "Caches des navigateurs", "size": "1,3 Go" },
+          { "label": "Messageries", "size": "860 Mo" },
+          { "label": "Installeurs dans Téléchargements", "size": "2,4 Go" },
+          { "label": "Corbeille", "size": "740 Mo" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Montre ce qui dévore la mémoire",
+      "text": "L’empreinte réelle de chaque app, tous ses processus et sa mémoire compressée compris. Quittez une app gourmande directement depuis le menu."
+    },
+    "widgets": {
+      "title": "Widgets de bureau",
+      "text": "Espace libre, swap et mémoire sur votre bureau ou dans le Centre de notifications. Ils ne consomment presque rien."
+    },
+    "updates": {
+      "title": "Se met à jour tout seul",
+      "text": "« Rechercher les mises à jour » se trouve dans le menu. Une nouvelle version s’installe en quelques clics, et seulement avec votre accord."
+    },
+    "privacy": {
+      "title": "Tout reste sur votre Mac",
+      "text": "Ni inscription, ni publicité, ni collecte de données."
+    }
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "Prêt en une minute",
+    "steps": [
+      { "title": "Téléchargez", "text": "Récupérez l’archive de l’app avec le bouton Télécharger. Double-cliquez dessus pour l’ouvrir." },
+      { "title": "Glissez dans Applications", "text": "Déplacez Swabbie.app dans le dossier Applications pour que l’ouverture à la connexion et les mises à jour fonctionnent." },
+      { "title": "Ouvrez-la", "text": "Une icône de disque apparaît à droite de la barre des menus. Cliquez dessus, et vous avez la main." }
+    ],
+    "note": "L’app est signée et notarisée par Apple : elle s’ouvre sans avertissement. Nécessite macOS 14 Sonoma ou ultérieur."
+  },
+  "changelog": {
+    "eyebrow": "Nouveautés",
+    "title": "Historique des versions",
+    "empty": "La première version apparaîtra bientôt ici."
+  },
+  "final": {
+    "title": "Faites de la place pour votre travail",
+    "text": "Un swabbie, c’est le matelot qui brique le pont. Votre pont, c’est le disque.",
+    "download": "Télécharger pour macOS"
+  },
+  "footer": {
+    "all_versions": "Toutes les versions",
+    "feed": "RSS des mises à jour"
+  },
+  "script": {
+    "version": "Version {version}",
+    "latest": "Dernière",
+    "all_versions": "Toutes les versions",
+    "released": "La version {version} est disponible",
+    "released_more": "voir les nouveautés",
+    "size_mb": "{n} Mo",
+    "size_kb": "{n} Ko"
+  }
+}

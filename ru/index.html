@@ -1,28 +1,54 @@
 <!DOCTYPE html>
-<!-- Вёрстка сайта Poubelle. Тексты — в site/content.<язык>.json, сборка — python3 site/build.py, правила — site/AGENTS.md.
+<!-- Вёрстка сайта Swabbie. Тексты — в site/content.<язык>.json, сборка — python3 site/build.py, правила — site/AGENTS.md.
      Подстановки в двойных фигурных скобках — текст из файла языка, в тройных — готовый HTML от build.py,
      #each и #if — блоки; синтаксис описан в build.py. -->
 <html lang="ru" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Poubelle — свободное место на Mac под присмотром</title>
-<meta name="description" content="Poubelle живёт в строке меню macOS: следит за свободным местом и swap, вовремя предупреждает и помогает освободить гигабайты.">
+<title>Swabbie — свободное место на Mac под присмотром</title>
+<meta name="description" content="Swabbie живёт в строке меню macOS: следит за свободным местом и swap, вовремя предупреждает и помогает освободить гигабайты.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0b0b12" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f6fb" media="(prefers-color-scheme: light)">
-<link rel="canonical" href="https://matyunin.github.io/poubelle-releases/ru/">
-<link rel="alternate" hreflang="en" href="https://matyunin.github.io/poubelle-releases/en/">
-<link rel="alternate" hreflang="ru" href="https://matyunin.github.io/poubelle-releases/ru/">
-<link rel="alternate" hreflang="x-default" href="https://matyunin.github.io/poubelle-releases/">
-<meta property="og:title" content="Poubelle — свободное место на Mac под присмотром">
+<link rel="canonical" href="https://swabbie.app/ru/">
+<link rel="alternate" hreflang="en" href="https://swabbie.app/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/">
+<link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/">
+<link rel="alternate" hreflang="es" href="https://swabbie.app/es/">
+<link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/">
+<link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/">
+<link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/">
+<link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/">
+<link rel="alternate" hreflang="id" href="https://swabbie.app/id/">
+<link rel="alternate" hreflang="de" href="https://swabbie.app/de/">
+<link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/">
+<link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/">
+<link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/">
+<link rel="alternate" hreflang="te" href="https://swabbie.app/te/">
+<link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/">
+<link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/">
+<link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/">
+<link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/">
+<link rel="alternate" hreflang="it" href="https://swabbie.app/it/">
+<link rel="alternate" hreflang="th" href="https://swabbie.app/th/">
+<link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/">
+<link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/">
+<link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/">
+<link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/">
+<link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/">
+<link rel="alternate" hreflang="da" href="https://swabbie.app/da/">
+<link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/">
+<link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/">
+<link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
+<meta property="og:title" content="Swabbie — свободное место на Mac под присмотром">
 <meta property="og:description" content="Следит за диском и swap, предупреждает заранее и помогает освободить место. Для macOS 14 и новее.">
-<meta property="og:image" content="https://matyunin.github.io/poubelle-releases/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/icon.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://matyunin.github.io/poubelle-releases/ru/">
+<meta property="og:url" content="https://swabbie.app/ru/">
 <meta property="og:locale" content="ru_RU">
 <link rel="icon" href="../assets/favicon.png">
-<link rel="alternate" type="application/rss+xml" title="Poubelle для macOS — версии" href="../macos/appcast.xml">
+<link rel="alternate" type="application/rss+xml" title="Swabbie для macOS — версии" href="../macos/feed.xml">
 <style>
 :root {
   --bg: #0b0b12;
@@ -364,7 +390,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
 <nav id="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="../assets/icon.png" alt="">Poubelle</a>
+    <a class="brand" href="#top"><img src="../assets/icon.png" alt="">Swabbie</a>
     <div class="links">
       <a href="#features">Возможности</a>
       <a href="#install">Установка</a>
@@ -378,7 +404,33 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </summary>
       <ul class="lang-menu">
         <li><a href="../en/" hreflang="en" lang="en" data-lang="en"><span>English</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans"><span>简体中文</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi"><span>हिन्दी</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../es/" hreflang="es" lang="es" data-lang="es"><span>Español</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr"><span>Français</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../bn/" hreflang="bn" lang="bn" data-lang="bn"><span>বাংলা</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR"><span>Português (Brasil)</span><small class="js-lang-local"></small></a></li>
         <li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru" aria-current="page"><span>Русский</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../id/" hreflang="id" lang="id" data-lang="id"><span>Bahasa Indonesia</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../de/" hreflang="de" lang="de" data-lang="de"><span>Deutsch</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja"><span>日本語</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../mr/" hreflang="mr" lang="mr" data-lang="mr"><span>मराठी</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi"><span>Tiếng Việt</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../te/" hreflang="te" lang="te" data-lang="te"><span>తెలుగు</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr"><span>Türkçe</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../ta/" hreflang="ta" lang="ta" data-lang="ta"><span>தமிழ்</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant"><span>繁體中文</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko"><span>한국어</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../it/" hreflang="it" lang="it" data-lang="it"><span>Italiano</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../th/" hreflang="th" lang="th" data-lang="th"><span>ไทย</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl"><span>Polski</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../uk/" hreflang="uk" lang="uk" data-lang="uk"><span>Українська</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl"><span>Nederlands</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv"><span>Svenska</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../cs/" hreflang="cs" lang="cs" data-lang="cs"><span>Čeština</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../da/" hreflang="da" lang="da" data-lang="da"><span>Dansk</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi"><span>Suomi</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../nb/" hreflang="nb" lang="nb" data-lang="nb"><span>Norsk bokmål</span><small class="js-lang-local"></small></a></li>
         
       </ul>
     </details>
@@ -390,7 +442,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
   <div class="wrap">
     <a class="pill" href="#changelog"><span class="dot">↓</span><span class="js-pill">Для macOS 14 Sonoma и новее</span></a>
     <h1>Место на Mac —<br><span class="grad">под присмотром</span></h1>
-    <p class="lead">Poubelle живёт в строке меню и следит за системным диском и swap. Предупредит, пока место ещё есть, покажет, какая программа съедает память, и поможет освободить гигабайты.</p>
+    <p class="lead">Swabbie живёт в строке меню и следит за системным диском и swap. Предупредит, пока место ещё есть, покажет, какая программа съедает память, и поможет освободить гигабайты.</p>
     <div class="cta">
       <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
@@ -413,14 +465,14 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <span class="ours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5.5 5h13l3 8v4a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2v-4l3-8Z"/><path d="M2.5 13h19"/><circle cx="17.5" cy="16" r=".9" fill="currentColor"/></svg></span>
         <span class="js-clock">9:41</span>
       </div>
-      <p class="desk-caption">Места мало — Poubelle сам покажет окно и предложит закрыть самую тяжёлую программу.</p>
+      <p class="desk-caption">Места мало — Swabbie сам покажет окно и предложит закрыть самую тяжёлую программу.</p>
       <picture class="warn-shot">
         <source srcset="../assets/ru/warning-dark.png" media="(prefers-color-scheme: dark)">
-        <img src="../assets/ru/warning-light.png" width="820" height="582" alt="Окно предупреждения Poubelle: на системном диске мало места, предложение закрыть самую тяжёлую программу">
+        <img src="../assets/ru/warning-light.png" width="820" height="582" alt="Окно предупреждения Swabbie: на системном диске мало места, предложение закрыть самую тяжёлую программу">
       </picture>
       <picture class="panel-shot">
         <source srcset="../assets/ru/panel-dark.png" media="(prefers-color-scheme: dark)">
-        <img src="../assets/ru/panel-light.png" width="640" height="780" alt="Панель Poubelle в строке меню: свободное место, swap и программы, которые занимают больше всего памяти">
+        <img src="../assets/ru/panel-light.png" width="640" height="780" alt="Панель Swabbie в строке меню: свободное место, swap и программы, которые занимают больше всего памяти">
       </picture>
     </div>
   </div>
@@ -436,7 +488,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     <div class="facts">
       <div class="fact reveal"><div class="n" aria-hidden="true"></div><h3>Место уходит незаметно</h3><p>Кэши браузеров, мессенджеров и редакторов видео растут годами, а Finder их не показывает.</p></div>
       <div class="fact reveal"><div class="n" aria-hidden="true"></div><h3>Swap растёт, пока вы работаете</h3><p>Десяток вкладок, Telegram и Photoshop — и вот уже гигабайты памяти лежат на диске.</p></div>
-      <div class="fact reveal"><div class="n" aria-hidden="true"></div><h3>Предупреждение macOS — слишком поздно</h3><p>Poubelle замечает проблему раньше и подсказывает, что сделать, пока всё ещё работает.</p></div>
+      <div class="fact reveal"><div class="n" aria-hidden="true"></div><h3>Предупреждение macOS — слишком поздно</h3><p>Swabbie замечает проблему раньше и подсказывает, что сделать, пока всё ещё работает.</p></div>
       
     </div>
   </div>
@@ -459,7 +511,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
         </div>
         <picture class="shot">
           <source srcset="../assets/ru/dashboard-dark.png" media="(prefers-color-scheme: dark)">
-          <img src="../assets/ru/dashboard-light.png" width="2160" height="1020" alt="Дашборд Poubelle: системный диск, swap, оперативная память и график за последний час" loading="lazy">
+          <img src="../assets/ru/dashboard-light.png" width="2160" height="1020" alt="Дашборд Swabbie: системный диск, swap, оперативная память и график за последний час" loading="lazy">
         </picture>
       </div>
 
@@ -496,7 +548,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <p>Свободное место, swap и память — на рабочем столе или в Центре уведомлений. Почти не тратят ресурсы.</p>
         <picture class="shot">
           <source srcset="../assets/ru/widgets-dark.png" media="(prefers-color-scheme: dark)">
-          <img src="../assets/ru/widgets-light.png" width="1568" height="880" alt="Виджеты Poubelle: сводка, диск, память и график за час" loading="lazy">
+          <img src="../assets/ru/widgets-light.png" width="1568" height="880" alt="Виджеты Swabbie: сводка, диск, память и график за час" loading="lazy">
         </picture>
       </div>
 
@@ -520,7 +572,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     </div>
     <div class="steps">
       <div class="step reveal"><h3>Скачайте</h3><p>Архив с приложением — по кнопке «Скачать». Откройте его двойным щелчком.</p></div>
-      <div class="step reveal"><h3>Перетащите в «Программы»</h3><p>Poubelle.app — в папку «Программы» (Applications). Так заработают автозапуск и обновления.</p></div>
+      <div class="step reveal"><h3>Перетащите в «Программы»</h3><p>Swabbie.app — в папку «Программы» (Applications). Так заработают автозапуск и обновления.</p></div>
       <div class="step reveal"><h3>Откройте</h3><p>В строке меню справа появится значок диска. Нажмите на него — и всё под контролем.</p></div>
       
     </div>
@@ -542,7 +594,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
   <div class="final reveal">
     <img src="../assets/icon.png" alt="" width="96" height="96">
     <h2>Освободите место для работы</h2>
-    <p class="section-lead" style="margin: 0 auto">Poubelle по-французски — «мусорное ведро». Он знает, что в нём лишнее.</p>
+    <p class="section-lead" style="margin: 0 auto">Swabbie — так моряки зовут матроса со шваброй: он драит палубу. Ваша палуба — диск.</p>
     <div class="cta">
       <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases">Скачать для macOS <small class="js-size"></small></a>
     </div>
@@ -551,18 +603,18 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
 <footer>
   <div class="wrap">
-    <span>© <span class="js-year">2026</span> Poubelle</span>
+    <span>© <span class="js-year">2026</span> Swabbie</span>
     <div class="links">
       <a href="https://github.com/matyunin/poubelle-releases/releases">Все версии</a>
-      <a href="../macos/appcast.xml">RSS обновлений</a>
+      <a href="../macos/feed.xml">RSS обновлений</a>
     </div>
     <ul class="lang-list" aria-label="Язык">
-      <li><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru" aria-current="page">Русский</a></li>
+      <li><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a></li><li><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../bn/" hreflang="bn" lang="bn" data-lang="bn">বাংলা</a></li><li><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru" aria-current="page">Русский</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../mr/" hreflang="mr" lang="mr" data-lang="mr">मराठी</a></li><li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="../te/" hreflang="te" lang="te" data-lang="te">తెలుగు</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../ta/" hreflang="ta" lang="ta" data-lang="ta">தமிழ்</a></li><li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="../nb/" hreflang="nb" lang="nb" data-lang="nb">Norsk bokmål</a></li>
     </ul>
   </div>
 </footer>
 
-<script type="application/json" id="strings">{"lang": "ru", "langs": ["en", "ru"], "source": "en", "version": "Версия {version}", "latest": "Последняя", "all_versions": "Все версии", "released": "Вышла версия {version}", "released_more": "смотрите, что нового", "size_mb": "{n} МБ", "size_kb": "{n} КБ"}</script>
+<script type="application/json" id="strings">{"lang": "ru", "langs": ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"], "source": "en", "version": "Версия {version}", "latest": "Последняя", "all_versions": "Все версии", "released": "Вышла версия {version}", "released_more": "смотрите, что нового", "size_mb": "{n} МБ", "size_kb": "{n} КБ"}</script>
 <script>
 (() => {
   const S = JSON.parse(document.getElementById("strings").textContent);
@@ -608,7 +660,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     });
   } catch (e) {}
   $$("[data-lang]").forEach((a) => a.addEventListener("click", () => {
-    try { localStorage.setItem("poubelle.lang", a.dataset.lang); } catch (e) {}
+    try { localStorage.setItem("swabbie.lang", a.dataset.lang); } catch (e) {}
   }));
   const lang = document.querySelector(".js-lang");
   document.addEventListener("click", (e) => { if (!lang.contains(e.target)) lang.open = false; });
@@ -639,7 +691,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     return d ? d.textContent : "";
   };
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  fetch("../macos/appcast.xml", { cache: "no-cache" })
+  fetch("../macos/feed.xml", { cache: "no-cache" })
     .then((r) => r.ok ? r.text() : Promise.reject(r.status))
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");

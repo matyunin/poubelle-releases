@@ -2,10 +2,10 @@
   "$schema": "./content.schema.json",
   "lang": "en",
   "meta": {
-    "title": "Poubelle — keep an eye on your Mac’s free space",
-    "description": "Poubelle lives in the macOS menu bar: it watches free disk space and swap, warns you in time and helps you free up gigabytes.",
+    "title": "Swabbie — keep an eye on your Mac’s free space",
+    "description": "Swabbie lives in the macOS menu bar: it watches free disk space and swap, warns you in time and helps you free up gigabytes.",
     "share_description": "Watches your disk and swap, warns you early and helps you free up space. For macOS 14 and later.",
-    "feed_title": "Poubelle for macOS — releases"
+    "feed_title": "Swabbie for macOS — releases"
   },
   "nav": {
     "features": "Features",
@@ -18,7 +18,7 @@
     "pill": "For macOS 14 Sonoma and later",
     "title": "Your Mac’s free space,",
     "title_highlight": "under watch",
-    "lead": "Poubelle lives in the menu bar and keeps an eye on your system disk and swap. It warns you while there’s still room, shows which app is eating your memory, and helps you free up gigabytes.",
+    "lead": "Swabbie lives in the menu bar and keeps an eye on your system disk and swap. It warns you while there’s still room, shows which app is eating your memory, and helps you free up gigabytes.",
     "download": "Download for macOS",
     "more": "See what it does",
     "badges": {
@@ -28,13 +28,13 @@
     }
   },
   "stage": {
-    "caption": "Running low on space? Poubelle shows a window and offers to quit the heaviest app."
+    "caption": "Running low on space? Swabbie shows a window and offers to quit the heaviest app."
   },
   "screenshots": {
-    "warning": { "alt": "Poubelle warning window: the system disk is low on space, with an offer to quit the heaviest app" },
-    "panel": { "alt": "Poubelle menu bar panel: free space, swap and the apps using the most memory" },
-    "dashboard": { "alt": "Poubelle dashboard: system disk, swap, memory and a chart for the last hour" },
-    "widgets": { "alt": "Poubelle widgets: overview, disk, memory and a one-hour chart" }
+    "warning": { "alt": "Swabbie warning window: the system disk is low on space, with an offer to quit the heaviest app" },
+    "panel": { "alt": "Swabbie menu bar panel: free space, swap and the apps using the most memory" },
+    "dashboard": { "alt": "Swabbie dashboard: system disk, swap, memory and a chart for the last hour" },
+    "widgets": { "alt": "Swabbie widgets: overview, disk, memory and a one-hour chart" }
   },
   "why": {
     "eyebrow": "Why it matters",
@@ -43,7 +43,7 @@
     "facts": [
       { "title": "Space disappears quietly", "text": "Caches of browsers, messengers and video editors grow for years, and Finder doesn’t show them." },
       { "title": "Swap grows while you work", "text": "A dozen tabs, Telegram and Photoshop — and gigabytes of memory are already sitting on the disk." },
-      { "title": "The macOS warning comes too late", "text": "Poubelle notices the problem earlier and tells you what to do while everything still works." }
+      { "title": "The macOS warning comes too late", "text": "Swabbie notices the problem earlier and tells you what to do while everything still works." }
     ]
   },
   "features": {
@@ -92,7 +92,7 @@
     "title": "Ready in a minute",
     "steps": [
       { "title": "Download", "text": "Get the app archive with the Download button. Double-click to open it." },
-      { "title": "Drag to Applications", "text": "Move Poubelle.app to the Applications folder, so that launch at login and updates work." },
+      { "title": "Drag to Applications", "text": "Move Swabbie.app to the Applications folder, so that launch at login and updates work." },
       { "title": "Open it", "text": "A disk icon appears on the right of the menu bar. Click it — and you’re in control." }
     ],
     "note": "The app is signed and notarized by Apple, so it opens without warnings. Requires macOS 14 Sonoma or later."
@@ -104,7 +104,7 @@
   },
   "final": {
     "title": "Make room for your work",
-    "text": "Poubelle is French for “trash can”. It knows what doesn’t belong.",
+    "text": "A swabbie is the sailor who keeps the deck clean. Your deck is the disk.",
     "download": "Download for macOS"
   },
   "footer": {

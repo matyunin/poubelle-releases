@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "id",
+  "meta": {
+    "title": "Swabbie — pantau ruang kosong di Mac Anda",
+    "description": "Swabbie tinggal di bar menu macOS: memantau ruang disk kosong dan swap, memperingatkan tepat waktu, dan membantu membebaskan gigabyte ruang.",
+    "share_description": "Memantau disk dan swap, memperingatkan lebih awal, dan membantu membebaskan ruang. Untuk macOS 14 dan yang lebih baru.",
+    "feed_title": "Swabbie untuk macOS — rilis"
+  },
+  "nav": {
+    "features": "Fitur",
+    "install": "Instal",
+    "changelog": "Yang baru",
+    "download": "Unduh",
+    "language": "Bahasa"
+  },
+  "hero": {
+    "pill": "Untuk macOS 14 Sonoma dan yang lebih baru",
+    "title": "Ruang kosong di Mac Anda,",
+    "title_highlight": "selalu terpantau",
+    "lead": "Swabbie tinggal di bar menu dan memantau disk sistem serta swap. Swabbie memperingatkan Anda selagi ruang masih ada, menunjukkan app mana yang menghabiskan memori, dan membantu membebaskan gigabyte ruang.",
+    "download": "Unduh untuk macOS",
+    "more": "Lihat kemampuannya",
+    "badges": {
+      "notarized": "Dinotarisasi oleh Apple",
+      "universal": "Apple silicon dan Intel",
+      "private": "Tanpa akun, tanpa pelacakan"
+    }
+  },
+  "stage": {
+    "caption": "Ruang mulai menipis? Swabbie menampilkan jendela dan menawarkan untuk menutup app terberat."
+  },
+  "screenshots": {
+    "warning": { "alt": "Jendela peringatan Swabbie: ruang di disk sistem menipis, dengan tawaran untuk menutup app terberat" },
+    "panel": { "alt": "Panel Swabbie di bar menu: ruang kosong, swap, dan app yang paling banyak memakai memori" },
+    "dashboard": { "alt": "Dasbor Swabbie: disk sistem, swap, memori, dan grafik 1 jam terakhir" },
+    "widgets": { "alt": "Widget Swabbie: ikhtisar, disk, memori, dan grafik satu jam" }
+  },
+  "why": {
+    "eyebrow": "Mengapa ini penting",
+    "title": "Mac melambat bukan karena usia,\nmelainkan karena kehabisan ruang",
+    "lead": "Saat memori tidak cukup, macOS memindahkan sebagian isinya ke disk sistem — ke swap. Jika disk hampir penuh, sistem melambat lalu meminta Anda menutup app.",
+    "facts": [
+      { "title": "Ruang hilang diam-diam", "text": "Cache browser, messenger, dan editor video terus membesar selama bertahun-tahun, dan Finder tidak menampilkannya." },
+      { "title": "Swap bertambah saat Anda bekerja", "text": "Selusin tab, Telegram, dan Photoshop — dan gigabyte demi gigabyte memori sudah berpindah ke disk." },
+      { "title": "Peringatan macOS datang terlambat", "text": "Swabbie melihat masalahnya lebih awal dan memberi tahu apa yang perlu dilakukan selagi semuanya masih berjalan." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Fitur",
+    "title": "Semua yang penting, dalam satu ikon",
+    "lead": "Tidak mengganggu saat semuanya baik. Angkat suara saat Anda perlu bertindak.",
+    "overview": {
+      "title": "Disk, swap, dan memori sekilas pandang",
+      "text": "Ikon di bar menu berubah warna saat ruang menipis atau swap terlalu besar. Dasbor menampilkan detail dan grafik 1 jam terakhir."
+    },
+    "cleanup": {
+      "title": "Membebaskan ruang — dengan aman",
+      "text": "Menemukan apa yang bisa dihapus tanpa kehilangan apa pun: cache yang akan dibuat ulang oleh app, penginstal yang terlupakan, unduhan lama. Selalu bertanya sebelum menghapus.",
+      "chips": ["Browser", "Messenger", "Microsoft Office", "Adobe Premiere dan After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "Penginstal macOS", "Unduhan", "Tong Sampah", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Aman untuk dibebaskan",
+        "total": "5,3 GB",
+        "button": "Bersihkan",
+        "rows": [
+          { "label": "Cache browser", "size": "1,3 GB" },
+          { "label": "Messenger", "size": "860 MB" },
+          { "label": "Penginstal di Unduhan", "size": "2,4 GB" },
+          { "label": "Tong Sampah", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Menunjukkan apa yang menghabiskan memori",
+      "text": "Pemakaian nyata tiap app — termasuk semua prosesnya dan memori terkompresi. Tutup app yang berat langsung dari menu."
+    },
+    "widgets": {
+      "title": "Widget desktop",
+      "text": "Ruang kosong, swap, dan memori di desktop atau di Pusat Pemberitahuan. Hampir tidak memakai sumber daya."
+    },
+    "updates": {
+      "title": "Memperbarui diri sendiri",
+      "text": "“Periksa Pembaruan” ada langsung di menu. Versi baru terinstal dalam beberapa klik, dan hanya dengan persetujuan Anda."
+    },
+    "privacy": {
+      "title": "Semuanya tetap di Mac Anda",
+      "text": "Tanpa pendaftaran, tanpa iklan, tanpa pengumpulan data."
+    }
+  },
+  "install": {
+    "eyebrow": "Instal",
+    "title": "Siap dalam semenit",
+    "steps": [
+      { "title": "Unduh", "text": "Dapatkan arsip app dengan tombol Unduh. Klik dua kali untuk membukanya." },
+      { "title": "Seret ke Aplikasi", "text": "Pindahkan Swabbie.app ke folder Aplikasi agar fitur buka saat masuk dan pembaruan berfungsi." },
+      { "title": "Buka", "text": "Ikon disk muncul di sisi kanan bar menu. Klik ikon itu — dan semuanya terkendali." }
+    ],
+    "note": "App ini ditandatangani dan dinotarisasi oleh Apple, jadi terbuka tanpa peringatan. Memerlukan macOS 14 Sonoma atau yang lebih baru."
+  },
+  "changelog": {
+    "eyebrow": "Yang baru",
+    "title": "Riwayat rilis",
+    "empty": "Versi pertama akan segera muncul di sini."
+  },
+  "final": {
+    "title": "Beri ruang untuk pekerjaan Anda",
+    "text": "Swabbie adalah sebutan untuk pelaut yang menjaga geladak tetap bersih. Geladak Anda adalah disk.",
+    "download": "Unduh untuk macOS"
+  },
+  "footer": {
+    "all_versions": "Semua versi",
+    "feed": "RSS pembaruan"
+  },
+  "script": {
+    "version": "Versi {version}",
+    "latest": "Terbaru",
+    "all_versions": "Semua versi",
+    "released": "Versi {version} telah rilis",
+    "released_more": "lihat yang baru",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} KB"
+  }
+}

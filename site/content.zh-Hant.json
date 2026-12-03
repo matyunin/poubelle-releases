@@ -1,0 +1,173 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "zh-Hant",
+  "meta": {
+    "title": "Swabbie — 幫你看好 Mac 的可用空間",
+    "description": "Swabbie 常駐在 macOS 選單列：留意磁碟可用空間與置換，及時提醒你，並幫你釋放出好幾 GB 的空間。",
+    "share_description": "留意磁碟與置換，提早提醒，幫你釋放空間。適用於 macOS 14 或以上版本。",
+    "feed_title": "Swabbie macOS 版 — 版本發佈"
+  },
+  "nav": {
+    "features": "功能",
+    "install": "安裝",
+    "changelog": "新功能",
+    "download": "下載",
+    "language": "語言"
+  },
+  "hero": {
+    "pill": "適用於 macOS 14 Sonoma 或以上版本",
+    "title": "Mac 的可用空間，",
+    "title_highlight": "有人幫你顧著",
+    "lead": "Swabbie 常駐在選單列，留意系統磁碟與置換。趁空間還夠時就提醒你，告訴你哪個 App 在吃記憶體，並幫你釋放出好幾 GB 的空間。",
+    "download": "下載 macOS 版",
+    "more": "看看它能做什麼",
+    "badges": {
+      "notarized": "經 Apple 公證",
+      "universal": "支援 Apple 晶片與 Intel",
+      "private": "免帳號，不追蹤"
+    }
+  },
+  "stage": {
+    "caption": "空間快不夠了？Swabbie 會顯示視窗，並建議結束最耗記憶體的 App。"
+  },
+  "screenshots": {
+    "warning": {
+      "alt": "Swabbie 警告視窗：系統磁碟空間不足，並建議結束最耗記憶體的 App"
+    },
+    "panel": {
+      "alt": "Swabbie 選單列面板：可用空間、置換，以及佔用最多記憶體的 App"
+    },
+    "dashboard": {
+      "alt": "Swabbie 儀表板：系統磁碟、置換、記憶體和過去一小時的圖表"
+    },
+    "widgets": {
+      "alt": "Swabbie 小工具：總覽、磁碟、記憶體和一小時圖表"
+    }
+  },
+  "why": {
+    "eyebrow": "為什麼重要",
+    "title": "Mac 變慢不是因為老了，\n而是因為空間不夠",
+    "lead": "記憶體不夠用時，macOS 會把一部分記憶體移到系統磁碟上，也就是置換（swap）。如果磁碟快滿了，系統就會變慢，接著要求你結束 App。",
+    "facts": [
+      {
+        "title": "空間在悄悄消失",
+        "text": "瀏覽器、通訊軟體和影片剪輯軟體的快取年年增長，而 Finder 不會顯示它們。"
+      },
+      {
+        "title": "工作時，置換越來越大",
+        "text": "開著十幾個分頁，再加上 Telegram 和 Photoshop——好幾 GB 的記憶體就已經放到磁碟上了。"
+      },
+      {
+        "title": "macOS 的警告來得太晚",
+        "text": "Swabbie 會更早發現問題，趁一切還正常時告訴你該怎麼做。"
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "功能",
+    "title": "重要的一切，都在一個圖像裡",
+    "lead": "一切正常時不打擾你，需要處理時就會提醒。",
+    "overview": {
+      "title": "磁碟、置換與記憶體，一目了然",
+      "text": "空間不足或置換過大時，選單列圖像會變色。儀表板裡有詳細資訊和過去一小時的圖表。"
+    },
+    "cleanup": {
+      "title": "安全地釋放空間",
+      "text": "找出刪掉也不會遺失任何東西的項目：App 會重建的快取、被遺忘的安裝程式、舊的下載檔案。刪除前一定會先詢問你。",
+      "chips": [
+        "瀏覽器",
+        "通訊軟體",
+        "Microsoft Office",
+        "Adobe Premiere 與 After Effects",
+        "DaVinci Resolve",
+        "Final Cut Pro",
+        "Lightroom",
+        "macOS 安裝程式",
+        "下載項目",
+        "垃圾桶",
+        "Xcode、npm、pip、Docker"
+      ],
+      "demo": {
+        "title": "可安全釋放",
+        "total": "5.3 GB",
+        "button": "清理",
+        "rows": [
+          {
+            "label": "瀏覽器快取",
+            "size": "1.3 GB"
+          },
+          {
+            "label": "通訊軟體",
+            "size": "860 MB"
+          },
+          {
+            "label": "「下載項目」中的安裝程式",
+            "size": "2.4 GB"
+          },
+          {
+            "label": "垃圾桶",
+            "size": "740 MB"
+          }
+        ]
+      }
+    },
+    "memory": {
+      "title": "看清誰在吃記憶體",
+      "text": "每個 App 的實際用量，包含它所有的程序與壓縮記憶體。耗用大的 App 可以直接從選單結束。"
+    },
+    "widgets": {
+      "title": "桌面小工具",
+      "text": "在桌面或通知中心查看可用空間、置換與記憶體。幾乎不耗資源。"
+    },
+    "updates": {
+      "title": "自行更新",
+      "text": "「檢查更新」就在選單裡。新版本按幾下就能裝好，而且只在你同意後才會安裝。"
+    },
+    "privacy": {
+      "title": "一切都留在你的 Mac 上",
+      "text": "免註冊、無廣告、不收集資料。"
+    }
+  },
+  "install": {
+    "eyebrow": "安裝",
+    "title": "一分鐘就搞定",
+    "steps": [
+      {
+        "title": "下載",
+        "text": "按一下「下載」按鈕取得 App 壓縮檔，再點兩下打開它。"
+      },
+      {
+        "title": "拖到「應用程式」",
+        "text": "將 Swabbie.app 移到「應用程式」檔案夾，登入時打開與更新功能才能正常運作。"
+      },
+      {
+        "title": "打開它",
+        "text": "選單列右側會出現一個磁碟圖像。按一下它，一切就在你的掌握之中。"
+      }
+    ],
+    "note": "App 已由 Apple 簽署並公證，打開時不會出現警告。需要 macOS 14 Sonoma 或以上版本。"
+  },
+  "changelog": {
+    "eyebrow": "新功能",
+    "title": "版本紀錄",
+    "empty": "第一個版本很快就會出現在這裡。"
+  },
+  "final": {
+    "title": "為工作騰出空間",
+    "text": "Swabbie 是船上負責刷洗甲板的水手。你的甲板，就是磁碟。",
+    "download": "下載 macOS 版"
+  },
+  "footer": {
+    "all_versions": "所有版本",
+    "feed": "更新 RSS"
+  },
+  "script": {
+    "version": "版本 {version}",
+    "latest": "最新",
+    "all_versions": "所有版本",
+    "released": "版本 {version} 已推出",
+    "released_more": "看看有什麼新功能",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} KB"
+  }
+}

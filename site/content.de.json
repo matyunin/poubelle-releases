@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "de",
+  "meta": {
+    "title": "Swabbie — der freie Speicherplatz deines Mac im Blick",
+    "description": "Swabbie wohnt in der Menüleiste von macOS: Es überwacht freien Speicherplatz und Swap, warnt dich rechtzeitig und hilft dir, Gigabytes freizugeben.",
+    "share_description": "Überwacht Festplatte und Swap, warnt früh und hilft, Speicherplatz freizugeben. Für macOS 14 und neuer.",
+    "feed_title": "Swabbie für macOS — Versionen"
+  },
+  "nav": {
+    "features": "Funktionen",
+    "install": "Installation",
+    "changelog": "Neuigkeiten",
+    "download": "Herunterladen",
+    "language": "Sprache"
+  },
+  "hero": {
+    "pill": "Für macOS 14 Sonoma und neuer",
+    "title": "Der Speicherplatz deines Mac,",
+    "title_highlight": "immer im Blick",
+    "lead": "Swabbie wohnt in der Menüleiste und behält Startvolume und Swap im Auge. Es warnt dich, solange noch Platz ist, zeigt, welche App den Arbeitsspeicher frisst, und hilft dir, Gigabytes freizugeben.",
+    "download": "Für macOS herunterladen",
+    "more": "Das kann Swabbie",
+    "badges": {
+      "notarized": "Von Apple notarisiert",
+      "universal": "Apple Silicon und Intel",
+      "private": "Kein Account, kein Tracking"
+    }
+  },
+  "stage": {
+    "caption": "Wird der Platz knapp, zeigt Swabbie ein Fenster und bietet an, die größte App zu beenden."
+  },
+  "screenshots": {
+    "warning": { "alt": "Warnfenster von Swabbie: Auf dem Startvolume wird der Platz knapp, mit dem Angebot, die größte App zu beenden" },
+    "panel": { "alt": "Swabbie in der Menüleiste: freier Speicherplatz, Swap und die Apps mit dem größten Speicherbedarf" },
+    "dashboard": { "alt": "Swabbie-Dashboard: Startvolume, Swap, Arbeitsspeicher und ein Diagramm der letzten Stunde" },
+    "widgets": { "alt": "Swabbie-Widgets: Übersicht, Festplatte, Speicher und ein Diagramm für eine Stunde" }
+  },
+  "why": {
+    "eyebrow": "Warum das wichtig ist",
+    "title": "Dein Mac wird nicht vom Alter langsam,\nsondern vom Platzmangel",
+    "lead": "Wird der Arbeitsspeicher knapp, lagert macOS einen Teil davon auf das Startvolume aus – in den Swap. Ist die Festplatte fast voll, wird das System langsam und bittet dich schließlich, Apps zu beenden.",
+    "facts": [
+      { "title": "Der Platz verschwindet unbemerkt", "text": "Caches von Browsern, Messengern und Videoschnittprogrammen wachsen über Jahre – und der Finder zeigt sie nicht an." },
+      { "title": "Der Swap wächst, während du arbeitest", "text": "Ein Dutzend Tabs, Telegram und Photoshop – und schon liegen Gigabytes an Arbeitsspeicher auf der Festplatte." },
+      { "title": "Die Warnung von macOS kommt zu spät", "text": "Swabbie bemerkt das Problem früher und sagt dir, was zu tun ist, solange noch alles läuft." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funktionen",
+    "title": "Alles Wichtige in einem Symbol",
+    "lead": "Hält sich zurück, solange alles gut ist. Meldet sich, wenn es Zeit zu handeln ist.",
+    "overview": {
+      "title": "Festplatte, Swap und Speicher auf einen Blick",
+      "text": "Das Symbol in der Menüleiste ändert die Farbe, wenn der Platz knapp wird oder der Swap zu stark wächst. Im Dashboard findest du Details und ein Diagramm der letzten Stunde."
+    },
+    "cleanup": {
+      "title": "Gibt Speicherplatz frei – sicher",
+      "text": "Findet, was weg kann, ohne dass etwas verloren geht: Caches, die Apps neu anlegen, vergessene Installer, alte Downloads. Fragt immer, bevor etwas gelöscht wird.",
+      "chips": ["Browser", "Messenger", "Microsoft Office", "Adobe Premiere und After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "macOS-Installer", "Downloads", "Papierkorb", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Gefahrlos freizugeben",
+        "total": "5,3 GB",
+        "button": "Aufräumen",
+        "rows": [
+          { "label": "Browser-Caches", "size": "1,3 GB" },
+          { "label": "Messenger", "size": "860 MB" },
+          { "label": "Installer in „Downloads“", "size": "2,4 GB" },
+          { "label": "Papierkorb", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Zeigt, was den Speicher frisst",
+      "text": "Der echte Speicherbedarf jeder App – mit allen Prozessen und dem komprimierten Speicher. Eine speicherhungrige App beendest du direkt im Menü."
+    },
+    "widgets": {
+      "title": "Widgets für den Schreibtisch",
+      "text": "Freier Speicherplatz, Swap und Speicher auf dem Schreibtisch oder in der Mitteilungszentrale. Sie brauchen kaum Ressourcen."
+    },
+    "updates": {
+      "title": "Aktualisiert sich selbst",
+      "text": "„Nach Updates suchen …“ steht direkt im Menü. Eine neue Version ist mit wenigen Klicks installiert – und nur mit deiner Zustimmung."
+    },
+    "privacy": {
+      "title": "Alles bleibt auf deinem Mac",
+      "text": "Keine Registrierung, keine Werbung, keine Datensammlung."
+    }
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "In einer Minute startklar",
+    "steps": [
+      { "title": "Herunterladen", "text": "Lade das Archiv mit der App über die Taste „Herunterladen“. Öffne es per Doppelklick." },
+      { "title": "In „Programme“ ziehen", "text": "Bewege Swabbie.app in den Ordner „Programme“, damit der Start beim Anmelden und die Updates funktionieren." },
+      { "title": "Öffnen", "text": "Rechts in der Menüleiste erscheint ein Festplattensymbol. Klicke darauf – und du hast alles im Griff." }
+    ],
+    "note": "Die App ist von Apple signiert und notarisiert und öffnet sich daher ohne Warnungen. Erfordert macOS 14 Sonoma oder neuer."
+  },
+  "changelog": {
+    "eyebrow": "Neuigkeiten",
+    "title": "Versionsverlauf",
+    "empty": "Die erste Version erscheint hier bald."
+  },
+  "final": {
+    "title": "Mach Platz für deine Arbeit",
+    "text": "Ein Swabbie ist der Matrose, der mit dem Schrubber das Deck sauber hält. Dein Deck ist die Festplatte.",
+    "download": "Für macOS herunterladen"
+  },
+  "footer": {
+    "all_versions": "Alle Versionen",
+    "feed": "Updates als RSS"
+  },
+  "script": {
+    "version": "Version {version}",
+    "latest": "Neueste",
+    "all_versions": "Alle Versionen",
+    "released": "Version {version} ist da",
+    "released_more": "Neuigkeiten ansehen",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} kB"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "sv",
+  "meta": {
+    "title": "Swabbie – håll koll på det lediga utrymmet på din Mac",
+    "description": "Swabbie bor i menyraden i macOS: den håller koll på ledigt skivutrymme och växlingsminne, varnar i tid och hjälper dig att frigöra gigabyte.",
+    "share_description": "Håller koll på skivan och växlingsminnet, varnar tidigt och hjälper dig att frigöra utrymme. För macOS 14 och senare.",
+    "feed_title": "Swabbie för macOS – versioner"
+  },
+  "nav": {
+    "features": "Funktioner",
+    "install": "Installera",
+    "changelog": "Nyheter",
+    "download": "Hämta",
+    "language": "Språk"
+  },
+  "hero": {
+    "pill": "För macOS 14 Sonoma och senare",
+    "title": "Ledigt utrymme på din Mac,",
+    "title_highlight": "under uppsikt",
+    "lead": "Swabbie bor i menyraden och håller koll på systemskivan och växlingsminnet. Den varnar medan det fortfarande finns plats, visar vilken app som äter upp minnet och hjälper dig att frigöra gigabyte.",
+    "download": "Hämta för macOS",
+    "more": "Se vad den gör",
+    "badges": {
+      "notarized": "Notariserad av Apple",
+      "universal": "Apple Silicon och Intel",
+      "private": "Inga konton, ingen spårning"
+    }
+  },
+  "stage": {
+    "caption": "Börjar utrymmet ta slut? Swabbie visar ett fönster och erbjuder att avsluta den tyngsta appen."
+  },
+  "screenshots": {
+    "warning": { "alt": "Varningsfönster i Swabbie: lite utrymme kvar på systemskivan och ett erbjudande att avsluta den tyngsta appen" },
+    "panel": { "alt": "Swabbies panel i menyraden: ledigt utrymme, växlingsminne och apparna som använder mest minne" },
+    "dashboard": { "alt": "Swabbies instrumentpanel: systemskiva, växlingsminne, minne och ett diagram över den senaste timmen" },
+    "widgets": { "alt": "Swabbie-widgetar: översikt, skiva, minne och ett diagram över en timme" }
+  },
+  "why": {
+    "eyebrow": "Därför spelar det roll",
+    "title": "Din Mac blir inte långsam av åldern,\nutan av platsbrist",
+    "lead": "När arbetsminnet inte räcker flyttar macOS en del av det till systemskivan – till växlingsminnet (swap). Om skivan nästan är full blir systemet långsamt och ber dig sedan att avsluta appar.",
+    "facts": [
+      { "title": "Utrymmet försvinner i det tysta", "text": "Cacheminnen från webbläsare, meddelandeappar och videoredigerare växer i åratal, och Finder visar dem inte." },
+      { "title": "Växlingsminnet växer medan du jobbar", "text": "Ett dussin flikar, Telegram och Photoshop – och flera gigabyte minne ligger redan på skivan." },
+      { "title": "Varningen från macOS kommer för sent", "text": "Swabbie märker problemet tidigare och berättar vad du kan göra medan allt fortfarande fungerar." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funktioner",
+    "title": "Allt viktigt i en enda symbol",
+    "lead": "Håller sig undan när allt är bra. Säger till när det är dags att agera.",
+    "overview": {
+      "title": "Skiva, växlingsminne och minne i en blick",
+      "text": "Symbolen i menyraden byter färg när utrymmet börjar ta slut eller växlingsminnet blir för stort. Instrumentpanelen visar detaljerna och ett diagram över den senaste timmen."
+    },
+    "cleanup": {
+      "title": "Frigör utrymme – säkert",
+      "text": "Hittar det som kan tas bort utan att något går förlorat: cacheminnen som appar skapar igen, bortglömda installationsprogram, gamla hämtade filer. Frågar alltid innan något raderas.",
+      "chips": ["Webbläsare", "Meddelandeappar", "Microsoft Office", "Adobe Premiere och After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "Installationsprogram för macOS", "Hämtade filer", "Papperskorgen", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Kan frigöras säkert",
+        "total": "5,3 GB",
+        "button": "Rensa",
+        "rows": [
+          { "label": "Cacheminnen för webbläsare", "size": "1,3 GB" },
+          { "label": "Meddelandeappar", "size": "860 MB" },
+          { "label": "Installationsprogram i Hämtade filer", "size": "2,4 GB" },
+          { "label": "Papperskorgen", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Visar vad som äter minne",
+      "text": "Varje apps verkliga minnesanvändning – med alla dess processer och komprimerat minne. Avsluta en tung app direkt från menyn."
+    },
+    "widgets": {
+      "title": "Widgetar för skrivbordet",
+      "text": "Ledigt utrymme, växlingsminne och minne på skrivbordet eller i Notiscenter. De drar nästan inga resurser."
+    },
+    "updates": {
+      "title": "Uppdaterar sig själv",
+      "text": "”Sök efter uppdateringar…” finns direkt i menyn. En ny version installeras med ett par klick, och bara om du godkänner det."
+    },
+    "privacy": {
+      "title": "Allt stannar på din Mac",
+      "text": "Ingen registrering, ingen reklam, ingen datainsamling."
+    }
+  },
+  "install": {
+    "eyebrow": "Installera",
+    "title": "Klart på en minut",
+    "steps": [
+      { "title": "Hämta", "text": "Hämta arkivet med appen med knappen Hämta. Dubbelklicka för att öppna det." },
+      { "title": "Dra till Appar", "text": "Flytta Swabbie.app till mappen Appar så att Öppna vid inloggning och uppdateringar fungerar." },
+      { "title": "Öppna", "text": "En skivsymbol visas till höger i menyraden. Klicka på den – så har du kontrollen." }
+    ],
+    "note": "Appen är signerad och notariserad av Apple och öppnas utan varningar. Kräver macOS 14 Sonoma eller senare."
+  },
+  "changelog": {
+    "eyebrow": "Nyheter",
+    "title": "Versionshistorik",
+    "empty": "Den första versionen dyker snart upp här."
+  },
+  "final": {
+    "title": "Gör plats för ditt arbete",
+    "text": "En swabbie är matrosen som håller däcket rent med svabben. Ditt däck är skivan.",
+    "download": "Hämta för macOS"
+  },
+  "footer": {
+    "all_versions": "Alla versioner",
+    "feed": "Uppdateringar via RSS"
+  },
+  "script": {
+    "version": "Version {version}",
+    "latest": "Senaste",
+    "all_versions": "Alla versioner",
+    "released": "Version {version} är här",
+    "released_more": "se vad som är nytt",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} kB"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "tr",
+  "meta": {
+    "title": "Swabbie — Mac’inizdeki boş alana göz kulak olur",
+    "description": "Swabbie macOS menü çubuğunda yaşar: boş disk alanını ve takas alanını (swap) izler, zamanında uyarır ve gigabaytlarca yer açmanıza yardım eder.",
+    "share_description": "Diski ve takas alanını izler, erkenden uyarır ve yer açmanıza yardım eder. macOS 14 ve sonrası için.",
+    "feed_title": "macOS için Swabbie — sürümler"
+  },
+  "nav": {
+    "features": "Özellikler",
+    "install": "Yükleme",
+    "changelog": "Yenilikler",
+    "download": "İndir",
+    "language": "Dil"
+  },
+  "hero": {
+    "pill": "macOS 14 Sonoma ve sonrası için",
+    "title": "Mac’inizdeki boş alan",
+    "title_highlight": "gözetim altında",
+    "lead": "Swabbie menü çubuğunda yaşar; sistem diskini ve takas alanını izler. Daha yer varken sizi uyarır, belleği hangi uygulamanın tükettiğini gösterir ve gigabaytlarca yer açmanıza yardım eder.",
+    "download": "macOS için indir",
+    "more": "Neler yaptığına bakın",
+    "badges": {
+      "notarized": "Apple tarafından onaylı",
+      "universal": "Apple silikon ve Intel",
+      "private": "Hesap yok, izleme yok"
+    }
+  },
+  "stage": {
+    "caption": "Yer mi azaldı? Swabbie bir pencere gösterir ve en ağır uygulamadan çıkmayı önerir."
+  },
+  "screenshots": {
+    "warning": { "alt": "Swabbie uyarı penceresi: sistem diskinde yer azaldı, en ağır uygulamadan çıkma önerisiyle" },
+    "panel": { "alt": "Menü çubuğundaki Swabbie paneli: boş alan, takas alanı ve en çok bellek kullanan uygulamalar" },
+    "dashboard": { "alt": "Swabbie gösterge paneli: sistem diski, takas alanı, bellek ve son bir saatin grafiği" },
+    "widgets": { "alt": "Swabbie widget’ları: genel bakış, disk, bellek ve bir saatlik grafik" }
+  },
+  "why": {
+    "eyebrow": "Neden önemli",
+    "title": "Mac’iniz yaşlandığı için değil,\nyer kalmadığı için yavaşlar",
+    "lead": "Bellek yetmediğinde macOS bir kısmını sistem diskine, yani takas alanına taşır. Disk neredeyse doluysa sistem yavaşlar, ardından uygulamalardan çıkmanızı ister.",
+    "facts": [
+      { "title": "Alan sessizce kaybolur", "text": "Tarayıcıların, mesajlaşma uygulamalarının ve video düzenleyicilerin önbellekleri yıllarca büyür ve Finder bunları göstermez." },
+      { "title": "Takas alanı siz çalışırken büyür", "text": "Bir düzine sekme, Telegram ve Photoshop — ve gigabaytlarca bellek çoktan diske taşınmıştır." },
+      { "title": "macOS’in uyarısı çok geç gelir", "text": "Swabbie sorunu daha erken fark eder ve her şey hâlâ çalışırken ne yapmanız gerektiğini söyler." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Özellikler",
+    "title": "Önemli olan her şey tek bir simgede",
+    "lead": "Her şey yolundayken sessiz durur. Harekete geçme zamanı geldiğinde haber verir.",
+    "overview": {
+      "title": "Disk, takas ve bellek bir bakışta",
+      "text": "Yer azaldığında veya takas alanı fazla büyüdüğünde menü çubuğu simgesinin rengi değişir. Ayrıntılar ve son bir saatin grafiği gösterge panelinde."
+    },
+    "cleanup": {
+      "title": "Yer açar — güvenle",
+      "text": "Hiçbir şey kaybetmeden silinebilecekleri bulur: uygulamaların yeniden oluşturacağı önbellekler, unutulmuş yükleyiciler, eski indirmeler. Silmeden önce her zaman sorar.",
+      "chips": ["Tarayıcılar", "Mesajlaşma uygulamaları", "Microsoft Office", "Adobe Premiere ve After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "macOS yükleyicileri", "İndirilenler", "Çöp Sepeti", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Güvenle boşaltılabilir",
+        "total": "5,3 GB",
+        "button": "Temizle",
+        "rows": [
+          { "label": "Tarayıcı önbellekleri", "size": "1,3 GB" },
+          { "label": "Mesajlaşma uygulamaları", "size": "860 MB" },
+          { "label": "İndirilenler’deki yükleyiciler", "size": "2,4 GB" },
+          { "label": "Çöp Sepeti", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Belleği neyin tükettiğini gösterir",
+      "text": "Her uygulamanın gerçek bellek kullanımı — tüm işlemleri ve sıkıştırılmış bellek dahil. Ağır bir uygulamadan doğrudan menüden çıkabilirsiniz."
+    },
+    "widgets": {
+      "title": "Masaüstü widget’ları",
+      "text": "Boş alan, takas alanı ve bellek masaüstünüzde veya Bildirim Merkezi’nde. Neredeyse hiç kaynak kullanmazlar."
+    },
+    "updates": {
+      "title": "Kendini günceller",
+      "text": "“Güncellemeleri Denetle” doğrudan menüde. Yeni sürüm birkaç tıklamayla ve yalnızca sizin onayınızla yüklenir."
+    },
+    "privacy": {
+      "title": "Her şey Mac’inizde kalır",
+      "text": "Kayıt yok, reklam yok, veri toplama yok."
+    }
+  },
+  "install": {
+    "eyebrow": "Yükleme",
+    "title": "Bir dakikada hazır",
+    "steps": [
+      { "title": "İndirin", "text": "İndir düğmesiyle uygulama arşivini alın. Açmak için çift tıklayın." },
+      { "title": "Uygulamalar’a sürükleyin", "text": "Girişte başlatmanın ve güncellemelerin çalışması için Swabbie.app’i Uygulamalar klasörüne taşıyın." },
+      { "title": "Açın", "text": "Menü çubuğunun sağında bir disk simgesi belirir. Tıklayın — artık kontrol sizde." }
+    ],
+    "note": "Uygulama Apple tarafından imzalanmış ve onaylanmıştır, bu yüzden uyarı olmadan açılır. macOS 14 Sonoma veya sonrası gerekir."
+  },
+  "changelog": {
+    "eyebrow": "Yenilikler",
+    "title": "Sürüm geçmişi",
+    "empty": "İlk sürüm yakında burada görünecek."
+  },
+  "final": {
+    "title": "İşinize yer açın",
+    "text": "Swabbie, güverteyi temiz tutan tayfaya verilen ad. Sizin güverteniz ise disk.",
+    "download": "macOS için indir"
+  },
+  "footer": {
+    "all_versions": "Tüm sürümler",
+    "feed": "Güncelleme RSS’i"
+  },
+  "script": {
+    "version": "Sürüm {version}",
+    "latest": "En son",
+    "all_versions": "Tüm sürümler",
+    "released": "{version} sürümü çıktı",
+    "released_more": "yeniliklere göz atın",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} KB"
+  }
+}

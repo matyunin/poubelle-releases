@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Вёрстка сайта Poubelle. Тексты — в site/content.<язык>.json, сборка — python3 site/build.py, правила — site/AGENTS.md.
+<!-- Вёрстка сайта Swabbie. Тексты — в site/content.<язык>.json, сборка — python3 site/build.py, правила — site/AGENTS.md.
      Подстановки в двойных фигурных скобках — текст из файла языка, в тройных — готовый HTML от build.py,
      #each и #if — блоки; синтаксис описан в build.py. -->
 <html lang="{{lang}}" dir="ltr">
@@ -20,7 +20,7 @@
 <meta property="og:url" content="{{url}}">
 <meta property="og:locale" content="{{og_locale}}">
 <link rel="icon" href="../assets/favicon.png">
-<link rel="alternate" type="application/rss+xml" title="{{meta.feed_title}}" href="../macos/appcast.xml">
+<link rel="alternate" type="application/rss+xml" title="{{meta.feed_title}}" href="../macos/feed.xml">
 <style>
 :root {
   --bg: #0b0b12;
@@ -362,7 +362,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
 <nav id="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="../assets/icon.png" alt="">Poubelle</a>
+    <a class="brand" href="#top"><img src="../assets/icon.png" alt="">Swabbie</a>
     <div class="links">
       <a href="#features">{{nav.features}}</a>
       <a href="#install">{{nav.install}}</a>
@@ -541,10 +541,10 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
 <footer>
   <div class="wrap">
-    <span>© <span class="js-year">2026</span> Poubelle</span>
+    <span>© <span class="js-year">2026</span> Swabbie</span>
     <div class="links">
       <a href="https://github.com/matyunin/poubelle-releases/releases">{{footer.all_versions}}</a>
-      <a href="../macos/appcast.xml">{{footer.feed}}</a>
+      <a href="../macos/feed.xml">{{footer.feed}}</a>
     </div>
     <ul class="lang-list" aria-label="{{nav.language}}">
       {{#each langs}}<li><a href="../{{.code}}/" hreflang="{{.code}}" lang="{{.code}}" data-lang="{{.code}}"{{#if .current}} aria-current="page"{{/if}}>{{.name}}</a></li>{{/each}}
@@ -585,7 +585,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     });
   } catch (e) {}
   $$("[data-lang]").forEach((a) => a.addEventListener("click", () => {
-    try { localStorage.setItem("poubelle.lang", a.dataset.lang); } catch (e) {}
+    try { localStorage.setItem("swabbie.lang", a.dataset.lang); } catch (e) {}
   }));
   const lang = document.querySelector(".js-lang");
   document.addEventListener("click", (e) => { if (!lang.contains(e.target)) lang.open = false; });
@@ -616,7 +616,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     return d ? d.textContent : "";
   };
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  fetch("../macos/appcast.xml", { cache: "no-cache" })
+  fetch("../macos/feed.xml", { cache: "no-cache" })
     .then((r) => r.ok ? r.text() : Promise.reject(r.status))
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");

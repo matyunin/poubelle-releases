@@ -1,0 +1,173 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "ko",
+  "meta": {
+    "title": "Swabbie — Mac의 여유 공간을 지켜보는 앱",
+    "description": "Swabbie는 macOS 메뉴 막대에 머물며 디스크 여유 공간과 스왑을 지켜봅니다. 제때 알려 주고, 수 GB의 공간을 확보하도록 도와줍니다.",
+    "share_description": "디스크와 스왑을 지켜보고, 미리 알려 주고, 공간 확보를 도와줍니다. macOS 14 이상용.",
+    "feed_title": "macOS용 Swabbie — 릴리스"
+  },
+  "nav": {
+    "features": "기능",
+    "install": "설치",
+    "changelog": "새로운 기능",
+    "download": "다운로드",
+    "language": "언어"
+  },
+  "hero": {
+    "pill": "macOS 14 Sonoma 이상용",
+    "title": "Mac의 여유 공간,",
+    "title_highlight": "늘 지켜봅니다",
+    "lead": "Swabbie는 메뉴 막대에 머물며 시스템 디스크와 스왑을 지켜봅니다. 아직 여유가 있을 때 알려 주고, 어떤 앱이 메모리를 잡아먹는지 보여 주며, 수 GB의 공간을 확보하도록 도와줍니다.",
+    "download": "macOS용 다운로드",
+    "more": "기능 살펴보기",
+    "badges": {
+      "notarized": "Apple 공증 완료",
+      "universal": "Apple 실리콘 및 Intel 지원",
+      "private": "계정 없음, 추적 없음"
+    }
+  },
+  "stage": {
+    "caption": "공간이 부족해지면 Swabbie가 윈도우를 띄우고 가장 무거운 앱의 종료를 제안합니다."
+  },
+  "screenshots": {
+    "warning": {
+      "alt": "Swabbie 경고 윈도우: 시스템 디스크 공간이 부족하며 가장 무거운 앱의 종료를 제안하는 모습"
+    },
+    "panel": {
+      "alt": "Swabbie 메뉴 막대 패널: 여유 공간, 스왑 및 메모리를 가장 많이 사용하는 앱"
+    },
+    "dashboard": {
+      "alt": "Swabbie 대시보드: 시스템 디스크, 스왑, 메모리 및 최근 1시간 그래프"
+    },
+    "widgets": {
+      "alt": "Swabbie 위젯: 개요, 디스크, 메모리 및 1시간 그래프"
+    }
+  },
+  "why": {
+    "eyebrow": "왜 중요할까요",
+    "title": "Mac이 느려지는 건 오래돼서가 아니라\n공간이 부족해서입니다",
+    "lead": "메모리가 부족하면 macOS는 그 일부를 시스템 디스크로 옮깁니다. 이것이 스왑입니다. 디스크가 거의 가득 차면 시스템이 느려지고, 결국 앱을 종료하라고 요청합니다.",
+    "facts": [
+      {
+        "title": "공간은 조용히 사라집니다",
+        "text": "브라우저, 메신저, 동영상 편집 앱의 캐시는 몇 년에 걸쳐 쌓이지만 Finder에는 보이지 않습니다."
+      },
+      {
+        "title": "작업하는 동안 스왑이 늘어납니다",
+        "text": "탭 십여 개에 Telegram과 Photoshop까지 — 어느새 수 GB의 메모리가 디스크로 옮겨져 있습니다."
+      },
+      {
+        "title": "macOS의 경고는 너무 늦습니다",
+        "text": "Swabbie는 문제를 더 일찍 알아채고, 아직 모든 것이 잘 돌아갈 때 무엇을 하면 되는지 알려 줍니다."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "기능",
+    "title": "중요한 모든 것을 아이콘 하나에",
+    "lead": "문제가 없을 땐 조용히, 조치가 필요할 땐 알려 드립니다.",
+    "overview": {
+      "title": "디스크, 스왑, 메모리를 한눈에",
+      "text": "공간이 부족하거나 스왑이 너무 커지면 메뉴 막대 아이콘의 색이 바뀝니다. 대시보드에서는 자세한 정보와 최근 1시간 그래프를 볼 수 있습니다."
+    },
+    "cleanup": {
+      "title": "안전하게 공간 확보",
+      "text": "잃는 것 없이 지울 수 있는 항목을 찾아냅니다. 앱이 다시 만드는 캐시, 잊힌 설치 프로그램, 오래된 다운로드 파일. 삭제하기 전에는 항상 먼저 묻습니다.",
+      "chips": [
+        "브라우저",
+        "메신저",
+        "Microsoft Office",
+        "Adobe Premiere 및 After Effects",
+        "DaVinci Resolve",
+        "Final Cut Pro",
+        "Lightroom",
+        "macOS 설치 프로그램",
+        "다운로드",
+        "휴지통",
+        "Xcode, npm, pip, Docker"
+      ],
+      "demo": {
+        "title": "안전하게 확보 가능",
+        "total": "5.3GB",
+        "button": "정리",
+        "rows": [
+          {
+            "label": "브라우저 캐시",
+            "size": "1.3GB"
+          },
+          {
+            "label": "메신저",
+            "size": "860MB"
+          },
+          {
+            "label": "‘다운로드’ 폴더의 설치 프로그램",
+            "size": "2.4GB"
+          },
+          {
+            "label": "휴지통",
+            "size": "740MB"
+          }
+        ]
+      }
+    },
+    "memory": {
+      "title": "메모리를 잡아먹는 앱을 보여 줍니다",
+      "text": "각 앱의 실제 사용량을 모든 프로세스와 압축된 메모리까지 포함해 보여 줍니다. 무거운 앱은 메뉴에서 바로 종료할 수 있습니다."
+    },
+    "widgets": {
+      "title": "데스크탑 위젯",
+      "text": "여유 공간, 스왑, 메모리를 데스크탑이나 알림 센터에서 확인하세요. 리소스는 거의 쓰지 않습니다."
+    },
+    "updates": {
+      "title": "알아서 업데이트",
+      "text": "‘업데이트 확인’이 메뉴에 바로 있습니다. 새 버전은 클릭 몇 번이면 설치되며, 동의한 경우에만 설치됩니다."
+    },
+    "privacy": {
+      "title": "모든 것이 내 Mac에",
+      "text": "가입도, 광고도, 데이터 수집도 없습니다."
+    }
+  },
+  "install": {
+    "eyebrow": "설치",
+    "title": "1분이면 준비 끝",
+    "steps": [
+      {
+        "title": "다운로드",
+        "text": "‘다운로드’ 버튼으로 앱 압축 파일을 받은 다음, 이중 클릭해 엽니다."
+      },
+      {
+        "title": "응용 프로그램으로 드래그",
+        "text": "Swabbie.app을 응용 프로그램 폴더로 옮기세요. 그래야 로그인 시 실행과 업데이트가 작동합니다."
+      },
+      {
+        "title": "실행",
+        "text": "메뉴 막대 오른쪽에 디스크 아이콘이 나타납니다. 클릭하면 모든 것을 한눈에 파악할 수 있습니다."
+      }
+    ],
+    "note": "이 앱은 Apple의 서명과 공증을 받아 경고 없이 열립니다. macOS 14 Sonoma 이상이 필요합니다."
+  },
+  "changelog": {
+    "eyebrow": "새로운 기능",
+    "title": "릴리스 기록",
+    "empty": "첫 번째 버전이 곧 이곳에 표시됩니다."
+  },
+  "final": {
+    "title": "작업할 공간을 마련하세요",
+    "text": "Swabbie는 갑판을 깨끗이 닦는 선원을 뜻합니다. Mac에서는 디스크가 바로 그 갑판입니다.",
+    "download": "macOS용 다운로드"
+  },
+  "footer": {
+    "all_versions": "모든 버전",
+    "feed": "업데이트 RSS"
+  },
+  "script": {
+    "version": "버전 {version}",
+    "latest": "최신",
+    "all_versions": "모든 버전",
+    "released": "버전 {version} 출시",
+    "released_more": "새로운 기능 보기",
+    "size_mb": "{n}MB",
+    "size_kb": "{n}KB"
+  }
+}

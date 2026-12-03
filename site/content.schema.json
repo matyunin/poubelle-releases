@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://matyunin.github.io/poubelle-releases/site/content.schema.json",
-  "title": "Тексты одной языковой версии сайта Poubelle",
+  "$id": "https://swabbie.app/site/content.schema.json",
+  "title": "Тексты одной языковой версии сайта Swabbie",
   "description": "Один файл site/content.<язык>.json на язык. Только текст: без HTML, перенос строки — \\n. Вёрстка — в site/template.html, правила — в site/AGENTS.md.",
   "type": "object",
   "additionalProperties": false,
@@ -69,7 +69,7 @@
       "properties": { "caption": { "$ref": "#/$defs/text" } }
     },
     "screenshots": {
-      "description": "Скриншоты приложения. Файлы — assets/<язык>/<имя>-light.png и -dark.png (снимает Poubelle --snapshot); здесь — только описание картинки для тех, кто её не видит.",
+      "description": "Скриншоты приложения. Файлы — assets/<язык>/<имя>-light.png и -dark.png (снимает Swabbie --snapshot); здесь — только описание картинки для тех, кто её не видит.",
       "type": "object",
       "additionalProperties": false,
       "required": ["warning", "panel", "dashboard", "widgets"],

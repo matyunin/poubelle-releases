@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "nb",
+  "meta": {
+    "title": "Swabbie – følg med på den ledige plassen på Macen",
+    "description": "Swabbie bor i menylinjen i macOS: den følger med på ledig diskplass og swap, varsler deg i tide og hjelper deg å frigjøre gigabyte.",
+    "share_description": "Følger med på disk og swap, varsler tidlig og hjelper deg å frigjøre plass. For macOS 14 og nyere.",
+    "feed_title": "Swabbie for macOS – versjoner"
+  },
+  "nav": {
+    "features": "Funksjoner",
+    "install": "Installering",
+    "changelog": "Nyheter",
+    "download": "Last ned",
+    "language": "Språk"
+  },
+  "hero": {
+    "pill": "For macOS 14 Sonoma og nyere",
+    "title": "Den ledige plassen på Macen,",
+    "title_highlight": "under oppsyn",
+    "lead": "Swabbie bor i menylinjen og holder øye med systemdisken og swap. Den varsler deg mens det fortsatt er plass, viser hvilken app som sluker minnet, og hjelper deg å frigjøre gigabyte.",
+    "download": "Last ned for macOS",
+    "more": "Se hva den gjør",
+    "badges": {
+      "notarized": "Notarisert av Apple",
+      "universal": "Apple-chip og Intel",
+      "private": "Ingen kontoer, ingen sporing"
+    }
+  },
+  "stage": {
+    "caption": "Begynner plassen å ta slutt? Swabbie viser et vindu og foreslår å avslutte den tyngste appen."
+  },
+  "screenshots": {
+    "warning": { "alt": "Advarselsvindu i Swabbie: lite plass igjen på systemdisken og et forslag om å avslutte den tyngste appen" },
+    "panel": { "alt": "Swabbie-panelet i menylinjen: ledig plass, swap og appene som bruker mest minne" },
+    "dashboard": { "alt": "Swabbie-dashbordet: systemdisk, swap, minne og et diagram over den siste timen" },
+    "widgets": { "alt": "Swabbie-widgeter: oversikt, disk, minne og et diagram over én time" }
+  },
+  "why": {
+    "eyebrow": "Derfor betyr det noe",
+    "title": "Macen blir ikke treg av alder,\nmen av plassmangel",
+    "lead": "Når minnet ikke strekker til, flytter macOS en del av det til systemdisken – til swap. Er disken nesten full, blir systemet tregt og ber deg til slutt om å avslutte apper.",
+    "facts": [
+      { "title": "Plassen forsvinner i det stille", "text": "Buffere fra nettlesere, meldingsapper og videoredigeringsprogrammer vokser i årevis, og Finder viser dem ikke." },
+      { "title": "Swap vokser mens du jobber", "text": "Et dusin faner, Telegram og Photoshop – og flere gigabyte med minne ligger allerede på disken." },
+      { "title": "Varselet fra macOS kommer for sent", "text": "Swabbie oppdager problemet tidligere og sier hva du kan gjøre, mens alt fortsatt fungerer." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funksjoner",
+    "title": "Alt som betyr noe, i ett symbol",
+    "lead": "Holder seg i bakgrunnen når alt er i orden. Sier fra når det er på tide å handle.",
+    "overview": {
+      "title": "Disk, swap og minne med et blikk",
+      "text": "Symbolet i menylinjen skifter farge når plassen blir knapp eller swap blir for stor. Dashbordet viser detaljene og et diagram over den siste timen."
+    },
+    "cleanup": {
+      "title": "Frigjør plass – trygt",
+      "text": "Finner det som kan fjernes uten at noe går tapt: buffere som appene lager på nytt, glemte installerere, gamle nedlastinger. Spør alltid før noe slettes.",
+      "chips": ["Nettlesere", "Meldingsapper", "Microsoft Office", "Adobe Premiere og After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "macOS-installerere", "Nedlastinger", "Papirkurv", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Kan trygt frigjøres",
+        "total": "5,3 GB",
+        "button": "Rydd opp",
+        "rows": [
+          { "label": "Nettleserbuffere", "size": "1,3 GB" },
+          { "label": "Meldingsapper", "size": "860 MB" },
+          { "label": "Installerere i Nedlastinger", "size": "2,4 GB" },
+          { "label": "Papirkurv", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Viser hva som sluker minnet",
+      "text": "Det faktiske forbruket til hver app – med alle prosessene og det komprimerte minnet. Avslutt en tung app rett fra menyen."
+    },
+    "widgets": {
+      "title": "Widgeter for skrivebordet",
+      "text": "Ledig plass, swap og minne på skrivebordet eller i Varslingssenter. De bruker nesten ingen ressurser."
+    },
+    "updates": {
+      "title": "Oppdaterer seg selv",
+      "text": "«Se etter oppdateringer …» ligger rett i menyen. En ny versjon installeres med et par klikk, og bare hvis du godtar det."
+    },
+    "privacy": {
+      "title": "Alt blir på Macen din",
+      "text": "Ingen registrering, ingen reklame, ingen datainnsamling."
+    }
+  },
+  "install": {
+    "eyebrow": "Installering",
+    "title": "Klar på et minutt",
+    "steps": [
+      { "title": "Last ned", "text": "Last ned arkivet med appen med knappen Last ned. Dobbeltklikk for å åpne det." },
+      { "title": "Flytt til Apper", "text": "Flytt Swabbie.app til Apper-mappen, slik at åpning ved pålogging og oppdateringer fungerer." },
+      { "title": "Åpne den", "text": "Et disksymbol dukker opp til høyre i menylinjen. Klikk på det – så har du kontrollen." }
+    ],
+    "note": "Appen er signert og notarisert av Apple, så den åpnes uten advarsler. Krever macOS 14 Sonoma eller nyere."
+  },
+  "changelog": {
+    "eyebrow": "Nyheter",
+    "title": "Versjonshistorikk",
+    "empty": "Den første versjonen dukker snart opp her."
+  },
+  "final": {
+    "title": "Gi plass til arbeidet ditt",
+    "text": "En swabbie er matrosen som holder dekket rent med svaberen. Dekket ditt er disken.",
+    "download": "Last ned for macOS"
+  },
+  "footer": {
+    "all_versions": "Alle versjoner",
+    "feed": "Oppdateringer via RSS"
+  },
+  "script": {
+    "version": "Versjon {version}",
+    "latest": "Nyeste",
+    "all_versions": "Alle versjoner",
+    "released": "Versjon {version} er ute",
+    "released_more": "se hva som er nytt",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} kB"
+  }
+}

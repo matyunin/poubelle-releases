@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Swabbie for macOS</title>
+    <link>https://swabbie.app/</link>
+    <description>New versions of Swabbie. Read by installed apps (Sparkle) and by the website.</description>
+    <language>en</language>
+    <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
+  </channel>
+</rss>

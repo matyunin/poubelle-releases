@@ -1,0 +1,123 @@
+{
+  "$schema": "./content.schema.json",
+  "lang": "nl",
+  "meta": {
+    "title": "Swabbie — houd de vrije ruimte op je Mac in de gaten",
+    "description": "Swabbie woont in de menubalk van macOS: het bewaakt vrije schijfruimte en swap, waarschuwt op tijd en helpt je gigabytes vrij te maken.",
+    "share_description": "Bewaakt je schijf en swap, waarschuwt vroeg en helpt je ruimte vrij te maken. Voor macOS 14 en nieuwer.",
+    "feed_title": "Swabbie voor macOS — versies"
+  },
+  "nav": {
+    "features": "Functies",
+    "install": "Installeren",
+    "changelog": "Wat is er nieuw",
+    "download": "Download",
+    "language": "Taal"
+  },
+  "hero": {
+    "pill": "Voor macOS 14 Sonoma en nieuwer",
+    "title": "De vrije ruimte op je Mac,",
+    "title_highlight": "altijd in beeld",
+    "lead": "Swabbie woont in de menubalk en houdt je systeemschijf en swap in de gaten. Het waarschuwt je terwijl er nog ruimte is, laat zien welke app je geheugen opslokt en helpt je gigabytes vrij te maken.",
+    "download": "Download voor macOS",
+    "more": "Bekijk wat het doet",
+    "badges": {
+      "notarized": "Genotariseerd door Apple",
+      "universal": "Apple silicon en Intel",
+      "private": "Geen account, geen tracking"
+    }
+  },
+  "stage": {
+    "caption": "Raakt de ruimte op? Swabbie toont een venster en biedt aan de zwaarste app te stoppen."
+  },
+  "screenshots": {
+    "warning": { "alt": "Waarschuwingsvenster van Swabbie: weinig ruimte op de systeemschijf, met het aanbod de zwaarste app te stoppen" },
+    "panel": { "alt": "Swabbie-paneel in de menubalk: vrije ruimte, swap en de apps die het meeste geheugen gebruiken" },
+    "dashboard": { "alt": "Swabbie-dashboard: systeemschijf, swap, geheugen en een grafiek van het afgelopen uur" },
+    "widgets": { "alt": "Swabbie-widgets: overzicht, schijf, geheugen en een grafiek van een uur" }
+  },
+  "why": {
+    "eyebrow": "Waarom het ertoe doet",
+    "title": "Je Mac wordt niet traag door zijn leeftijd,\nmaar door ruimtegebrek",
+    "lead": "Als het geheugen krap wordt, zet macOS een deel ervan op de systeemschijf: in swap. Is de schijf bijna vol, dan wordt het systeem traag en vraagt het je daarna apps te stoppen.",
+    "facts": [
+      { "title": "Ruimte verdwijnt ongemerkt", "text": "Caches van browsers, chatapps en videobewerkers groeien jarenlang, en de Finder laat ze niet zien." },
+      { "title": "Swap groeit terwijl je werkt", "text": "Een stuk of tien tabbladen, Telegram en Photoshop — en er staan al gigabytes geheugen op de schijf." },
+      { "title": "De waarschuwing van macOS komt te laat", "text": "Swabbie ziet het probleem eerder en vertelt je wat je kunt doen, terwijl alles nog werkt." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Functies",
+    "title": "Alles wat ertoe doet, in één symbool",
+    "lead": "Niet in de weg zolang alles goed gaat. Laat van zich horen als het tijd is om iets te doen.",
+    "overview": {
+      "title": "Schijf, swap en geheugen in één oogopslag",
+      "text": "Het symbool in de menubalk verandert van kleur als de ruimte krap wordt of swap te groot wordt. Het dashboard toont de details en een grafiek van het afgelopen uur."
+    },
+    "cleanup": {
+      "title": "Maakt ruimte vrij — veilig",
+      "text": "Vindt wat weg kan zonder dat je iets kwijtraakt: caches die apps opnieuw aanmaken, vergeten installatieprogramma’s, oude downloads. Vraagt altijd voordat er iets wordt verwijderd.",
+      "chips": ["Browsers", "Chatapps", "Microsoft Office", "Adobe Premiere en After Effects", "DaVinci Resolve", "Final Cut Pro", "Lightroom", "Installatieprogramma’s van macOS", "Downloads", "Prullenmand", "Xcode, npm, pip, Docker"],
+      "demo": {
+        "title": "Veilig vrij te maken",
+        "total": "5,3 GB",
+        "button": "Opschonen",
+        "rows": [
+          { "label": "Browsercaches", "size": "1,3 GB" },
+          { "label": "Chatapps", "size": "860 MB" },
+          { "label": "Installatieprogramma’s in Downloads", "size": "2,4 GB" },
+          { "label": "Prullenmand", "size": "740 MB" }
+        ]
+      }
+    },
+    "memory": {
+      "title": "Laat zien wat geheugen opslokt",
+      "text": "Het echte gebruik van elke app — inclusief al zijn processen en gecomprimeerd geheugen. Stop een zware app direct vanuit het menu."
+    },
+    "widgets": {
+      "title": "Widgets voor je bureaublad",
+      "text": "Vrije ruimte, swap en geheugen op je bureaublad of in het berichtencentrum. Ze gebruiken nauwelijks systeembronnen."
+    },
+    "updates": {
+      "title": "Werkt zichzelf bij",
+      "text": "‘Zoek naar updates…’ staat gewoon in het menu. Een nieuwe versie installeer je met een paar klikken, en alleen met jouw toestemming."
+    },
+    "privacy": {
+      "title": "Alles blijft op je Mac",
+      "text": "Geen registratie, geen advertenties, geen gegevensverzameling."
+    }
+  },
+  "install": {
+    "eyebrow": "Installeren",
+    "title": "Binnen een minuut klaar",
+    "steps": [
+      { "title": "Download", "text": "Download het archief met de app via de knop ‘Download’. Dubbelklik erop om het te openen." },
+      { "title": "Sleep naar Apps", "text": "Zet Swabbie.app in de map Apps, zodat openen bij inloggen en updates werken." },
+      { "title": "Open het", "text": "Rechts in de menubalk verschijnt een schijfsymbool. Klik erop — en je hebt alles onder controle." }
+    ],
+    "note": "De app is ondertekend en genotariseerd door Apple, dus hij opent zonder waarschuwingen. Vereist macOS 14 Sonoma of nieuwer."
+  },
+  "changelog": {
+    "eyebrow": "Wat is er nieuw",
+    "title": "Versiegeschiedenis",
+    "empty": "De eerste versie verschijnt hier binnenkort."
+  },
+  "final": {
+    "title": "Maak ruimte voor je werk",
+    "text": "Een swabbie is de matroos die met de zwabber het dek schoonhoudt. Jouw dek is de schijf.",
+    "download": "Download voor macOS"
+  },
+  "footer": {
+    "all_versions": "Alle versies",
+    "feed": "Updates via RSS"
+  },
+  "script": {
+    "version": "Versie {version}",
+    "latest": "Nieuwste",
+    "all_versions": "Alle versies",
+    "released": "Versie {version} is uit",
+    "released_more": "bekijk wat er nieuw is",
+    "size_mb": "{n} MB",
+    "size_kb": "{n} kB"
+  }
+}
