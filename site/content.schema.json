@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://matyunin.github.io/poubelle-releases/site/content.schema.json",
+  "title": "Тексты одной языковой версии сайта Poubelle",
+  "description": "Один файл site/content.<язык>.json на язык. Только текст: без HTML, перенос строки — \\n. Вёрстка — в site/template.html, правила — в site/AGENTS.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["lang", "meta", "nav", "hero", "stage", "screenshots", "why", "features", "install", "changelog", "final", "footer", "script"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "lang": {
+      "description": "Код языка — тот же, что в имени файла и в приложении.",
+      "enum": ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"]
+    },
+    "meta": {
+      "description": "Заголовок вкладки, описание для поисковиков и превью ссылок.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "description", "share_description", "feed_title"],
+      "properties": {
+        "title": { "$ref": "#/$defs/text", "maxLength": 80 },
+        "description": { "$ref": "#/$defs/text", "maxLength": 220 },
+        "share_description": { "$ref": "#/$defs/text", "maxLength": 200 },
+        "feed_title": { "$ref": "#/$defs/text", "description": "Название ленты обновлений (RSS)." }
+      }
+    },
+    "nav": {
+      "description": "Шапка: ссылки на разделы, кнопка «Скачать», подпись переключателя языка (для экранных дикторов).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["features", "install", "changelog", "download", "language"],
+      "properties": {
+        "features": { "$ref": "#/$defs/short" },
+        "install": { "$ref": "#/$defs/short" },
+        "changelog": { "$ref": "#/$defs/short" },
+        "download": { "$ref": "#/$defs/short" },
+        "language": { "$ref": "#/$defs/short" }
+      }
+    },
+    "hero": {
+      "description": "Первый экран. Заголовок — две части: обычная и выделенная градиентом.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pill", "title", "title_highlight", "lead", "download", "more", "badges"],
+      "properties": {
+        "pill": { "$ref": "#/$defs/text", "description": "Плашка над заголовком, пока не загрузилась лента версий." },
+        "title": { "$ref": "#/$defs/text" },
+        "title_highlight": { "$ref": "#/$defs/text" },
+        "lead": { "$ref": "#/$defs/text" },
+        "download": { "$ref": "#/$defs/short" },
+        "more": { "$ref": "#/$defs/short" },
+        "badges": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["notarized", "universal", "private"],
+          "properties": {
+            "notarized": { "$ref": "#/$defs/short" },
+            "universal": { "$ref": "#/$defs/short" },
+            "private": { "$ref": "#/$defs/short" }
+          }
+        }
+      }
+    },
+    "stage": {
+      "description": "Сцена под первым экраном: рабочий стол с окном предупреждения и панелью.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["caption"],
+      "properties": { "caption": { "$ref": "#/$defs/text" } }
+    },
+    "screenshots": {
+      "description": "Скриншоты приложения. Файлы — assets/<язык>/<имя>-light.png и -dark.png (снимает Poubelle --snapshot); здесь — только описание картинки для тех, кто её не видит.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["warning", "panel", "dashboard", "widgets"],
+      "properties": {
+        "warning": { "$ref": "#/$defs/screenshot" },
+        "panel": { "$ref": "#/$defs/screenshot" },
+        "dashboard": { "$ref": "#/$defs/screenshot" },
+        "widgets": { "$ref": "#/$defs/screenshot" }
+      }
+    },
+    "why": {
+      "description": "Зачем это нужно: заголовок и три факта.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eyebrow", "title", "lead", "facts"],
+      "properties": {
+        "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" },
+        "lead": { "$ref": "#/$defs/text" },
+        "facts": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/card" } }
+      }
+    },
+    "features": {
+      "description": "Возможности: плитки в фиксированном порядке.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eyebrow", "title", "lead", "overview", "cleanup", "memory", "widgets", "updates", "privacy"],
+      "properties": {
+        "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" },
+        "lead": { "$ref": "#/$defs/text" },
+        "overview": { "$ref": "#/$defs/card" },
+        "cleanup": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["title", "text", "chips", "demo"],
+          "properties": {
+            "title": { "$ref": "#/$defs/text" },
+            "text": { "$ref": "#/$defs/text" },
+            "chips": {
+              "description": "Что умеет чистить: короткие ярлыки.",
+              "type": "array", "minItems": 6, "maxItems": 14, "items": { "$ref": "#/$defs/short" }
+            },
+            "demo": {
+              "description": "Нарисованный пример окна очистки; размеры — в единицах и формате чисел языка.",
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["title", "total", "button", "rows"],
+              "properties": {
+                "title": { "$ref": "#/$defs/short" },
+                "total": { "$ref": "#/$defs/short" },
+                "button": { "$ref": "#/$defs/short" },
+                "rows": {
+                  "type": "array", "minItems": 4, "maxItems": 4,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["label", "size"],
+                    "properties": { "label": { "$ref": "#/$defs/short" }, "size": { "$ref": "#/$defs/short" } }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "memory": { "$ref": "#/$defs/card" },
+        "widgets": { "$ref": "#/$defs/card" },
+        "updates": { "$ref": "#/$defs/card" },
+        "privacy": { "$ref": "#/$defs/card" }
+      }
+    },
+    "install": {
+      "description": "Установка: три шага и примечание.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eyebrow", "title", "steps", "note"],
+      "properties": {
+        "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" },
+        "steps": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/card" } },
+        "note": { "$ref": "#/$defs/text" }
+      }
+    },
+    "changelog": {
+      "description": "История версий: сами описания приходят из ленты обновлений (macos/appcast.xml) на языке страницы.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eyebrow", "title", "empty"],
+      "properties": {
+        "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" },
+        "empty": { "$ref": "#/$defs/text", "description": "Пока лента не загрузилась или пуста." }
+      }
+    },
+    "final": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "text", "download"],
+      "properties": {
+        "title": { "$ref": "#/$defs/text" },
+        "text": { "$ref": "#/$defs/text" },
+        "download": { "$ref": "#/$defs/short" }
+      }
+    },
+    "footer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["all_versions", "feed"],
+      "properties": {
+        "all_versions": { "$ref": "#/$defs/short" },
+        "feed": { "$ref": "#/$defs/short" }
+      }
+    },
+    "script": {
+      "description": "Строки, которые подставляет скрипт страницы. {version} и {n} — подстановки, их не переводят и не убирают.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "latest", "all_versions", "released", "released_more", "size_mb", "size_kb"],
+      "properties": {
+        "version": { "$ref": "#/$defs/short", "pattern": "\\{version\\}", "description": "Заголовок версии в истории." },
+        "latest": { "$ref": "#/$defs/short", "description": "Метка последней версии." },
+        "all_versions": { "$ref": "#/$defs/short" },
+        "released": { "$ref": "#/$defs/short", "pattern": "\\{version\\}", "description": "Плашка над заголовком: «Вышла версия {version}»." },
+        "released_more": { "$ref": "#/$defs/short", "description": "Продолжение плашки на широких экранах." },
+        "size_mb": { "$ref": "#/$defs/short", "pattern": "\\{n\\}", "description": "Размер архива; {n} — число в формате языка." },
+        "size_kb": { "$ref": "#/$defs/short", "pattern": "\\{n\\}" }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "description": "Текст без HTML; \\n — перенос строки.",
+      "type": "string", "minLength": 1, "pattern": "^[^<>]*$"
+    },
+    "short": {
+      "description": "Короткая подпись в одну строку: кнопка, ссылка, ярлык.",
+      "type": "string", "minLength": 1, "maxLength": 60, "pattern": "^[^<>\\n]*$"
+    },
+    "card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "text"],
+      "properties": { "title": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" } }
+    },
+    "screenshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["alt"],
+      "properties": { "alt": { "$ref": "#/$defs/text", "description": "Что на картинке — для экранных дикторов и поисковиков." } }
+    }
+  }
+}

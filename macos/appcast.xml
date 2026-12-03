@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Poubelle для macOS</title>
+    <title>Poubelle for macOS</title>
     <link>https://matyunin.github.io/poubelle-releases/</link>
-    <description>Новые версии Poubelle. Эту ленту читают установленные приложения (Sparkle) и сайт.</description>
-    <language>ru</language>
+    <description>New versions of Poubelle. Read by installed apps (Sparkle) and by the website.</description>
+    <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
     <item>
       <title>Poubelle 1.3.0</title>
@@ -12,7 +12,15 @@
       <sparkle:version>4</sparkle:version>
       <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[
+      <description xml:lang="en"><![CDATA[
+<h3>New</h3>
+<ul>
+<li><b>Updates right from the menu.</b> “Check for Updates…” in the icon’s menu: Poubelle downloads the new version, verifies its signature and restarts — only after you agree.</li>
+<li>Once a day Poubelle checks for a new version by itself and marks the icon with a dot. You can turn the check off in Settings.</li>
+<li>Poubelle now has a website: the release history and the download link are always there.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
 <h3>Новое</h3>
 <ul>
 <li><b>Обновления прямо из меню.</b> «Проверить обновления…» в меню значка: Poubelle скачает новую версию, проверит подпись и перезапустится — только после вашего согласия.</li>
