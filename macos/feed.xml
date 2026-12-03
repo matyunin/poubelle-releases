@@ -6,5 +6,406 @@
     <description>New versions of Swabbie. Read by installed apps (Sparkle) and by the website.</description>
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
+    <item>
+      <title>Swabbie 2.0.0</title>
+      <pubDate>Thu, 03 Dec 2026 16:06:27 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en"><![CDATA[
+<h3>New</h3>
+<ul>
+<li><b>Swabbie speaks your language.</b> The interface comes in 28 languages: it follows your Mac, or pick another one in Settings.</li>
+<li><b>Light or dark.</b> Choose the appearance in Settings, or let it follow macOS.</li>
+<li><b>swabbie.app.</b> The website with downloads and release history — in your language too.</li>
+</ul>
+<h3>What Swabbie does</h3>
+<ul>
+<li>Warns you before swap fills the system disk, and offers to quit the heaviest app.</li>
+<li>Shows how much memory each app really uses, and frees up space safely: caches, forgotten installers, old downloads.</li>
+<li>Desktop widgets show free space, swap and memory at a glance.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>Swabbie 会说中文了。</b> 界面支持 28 种语言：默认跟随你的 Mac，也可以在“设置”中另选一种。</li>
+<li><b>浅色或深色。</b> 在“设置”中选择外观，或让它跟随 macOS。</li>
+<li><b>swabbie.app。</b> 提供下载和版本历史的网站，同样有中文版。</li>
+</ul>
+<h3>Swabbie 能做什么</h3>
+<ul>
+<li>在交换占满系统磁盘之前提醒你，并建议退出占用最多的 App。</li>
+<li>显示每个 App 真正占用了多少内存，并安全地释放空间：缓存、被遗忘的安装器、旧的下载文件。</li>
+<li>桌面小组件让你一眼看到可用空间、交换和内存。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="hi"><![CDATA[
+<h3>नया क्या है</h3>
+<ul>
+<li><b>Swabbie अब आपकी भाषा बोलता है।</b> इंटरफ़ेस 28 भाषाओं में है: यह आपके Mac की भाषा अपनाता है, या सेटिंग्ज़ में कोई और भाषा चुनें।</li>
+<li><b>लाइट या डार्क।</b> सेटिंग्ज़ में दिखावट चुनें, या इसे macOS के अनुसार रहने दें।</li>
+<li><b>swabbie.app.</b> डाउनलोड और संस्करणों के इतिहास वाली वेबसाइट — वह भी आपकी भाषा में।</li>
+</ul>
+<h3>Swabbie क्या करता है</h3>
+<ul>
+<li>स्वैप से सिस्टम डिस्क भरने से पहले चेतावनी देता है और सबसे भारी ऐप बंद करने का सुझाव देता है।</li>
+<li>दिखाता है कि हर ऐप असल में कितनी मेमोरी लेता है, और सुरक्षित रूप से स्पेस खाली करता है: कैश, भूले हुए इंस्टॉलर, पुराने डाउनलोड।</li>
+<li>डेस्कटॉप विजेट एक नज़र में खाली स्पेस, स्वैप और मेमोरी दिखाते हैं।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="es"><![CDATA[
+<h3>Novedades</h3>
+<ul>
+<li><b>Swabbie habla tu idioma.</b> La interfaz está en 28 idiomas: usa el de tu Mac, o elige otro en Ajustes.</li>
+<li><b>Claro u oscuro.</b> Elige la apariencia en Ajustes o deja que siga a macOS.</li>
+<li><b>swabbie.app.</b> La web con descargas e historial de versiones, también en tu idioma.</li>
+</ul>
+<h3>Qué hace Swabbie</h3>
+<ul>
+<li>Te avisa antes de que el swap llene el disco del sistema y te ofrece cerrar la app más pesada.</li>
+<li>Muestra cuánta memoria usa de verdad cada app y libera espacio sin riesgo: cachés, instaladores olvidados, descargas antiguas.</li>
+<li>Los widgets del escritorio muestran espacio libre, swap y memoria de un vistazo.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fr"><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li><b>Swabbie parle votre langue.</b> L’interface existe en 28 langues : elle suit votre Mac, ou choisissez-en une autre dans les Réglages.</li>
+<li><b>Clair ou sombre.</b> Choisissez l’apparence dans les Réglages, ou laissez-la suivre macOS.</li>
+<li><b>swabbie.app.</b> Le site, avec les téléchargements et l’historique des versions — dans votre langue aussi.</li>
+</ul>
+<h3>Ce que fait Swabbie</h3>
+<ul>
+<li>Vous prévient avant que le swap ne remplisse le disque système, et propose de quitter l’app la plus gourmande.</li>
+<li>Montre la mémoire réellement utilisée par chaque app et libère de l’espace sans risque : caches, installeurs oubliés, anciens téléchargements.</li>
+<li>Les widgets de bureau affichent l’espace libre, le swap et la mémoire en un coup d’œil.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="bn"><![CDATA[
+<h3>নতুন কী</h3>
+<ul>
+<li><b>Swabbie এখন আপনার ভাষায় কথা বলে।</b> ইন্টারফেস ২৮টি ভাষায়: আপনার Mac-এর ভাষা মেনে চলে, চাইলে সেটিংসে অন্য ভাষা বেছে নিন।</li>
+<li><b>হালকা বা গাঢ়।</b> সেটিংসে চেহারা বেছে নিন, অথবা macOS-এর মতোই থাকতে দিন।</li>
+<li><b>swabbie.app.</b> ডাউনলোড আর সংস্করণের ইতিহাসসহ ওয়েবসাইট — সেটাও আপনার ভাষায়।</li>
+</ul>
+<h3>Swabbie কী করে</h3>
+<ul>
+<li>সোয়াপ সিস্টেম ডিস্ক ভরিয়ে ফেলার আগেই সতর্ক করে, আর সবচেয়ে ভারী অ্যাপটি বন্ধ করার প্রস্তাব দেয়।</li>
+<li>দেখায় প্রতিটি অ্যাপ আসলে কতটা মেমরি নিচ্ছে, আর নিরাপদে জায়গা খালি করে: ক্যাশে, ভুলে যাওয়া ইনস্টলার, পুরোনো ডাউনলোড।</li>
+<li>ডেস্কটপ উইজেটে এক নজরে খালি জায়গা, সোয়াপ ও মেমরি।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+<h3>Novidades</h3>
+<ul>
+<li><b>O Swabbie fala a sua língua.</b> A interface está em 28 idiomas: segue o seu Mac, ou escolha outro em Ajustes.</li>
+<li><b>Claro ou escuro.</b> Escolha a aparência em Ajustes ou deixe que ela siga o macOS.</li>
+<li><b>swabbie.app.</b> O site com downloads e histórico de versões — também no seu idioma.</li>
+</ul>
+<h3>O que o Swabbie faz</h3>
+<ul>
+<li>Avisa antes que o swap encha o disco do sistema e sugere encerrar o app mais pesado.</li>
+<li>Mostra quanta memória cada app usa de verdade e libera espaço com segurança: caches, instaladores esquecidos, downloads antigos.</li>
+<li>Os widgets na mesa mostram espaço livre, swap e memória num relance.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<h3>Новое</h3>
+<ul>
+<li><b>Swabbie говорит на вашем языке.</b> Интерфейс переведён на 28 языков: Swabbie подхватит язык вашего Mac, а другой можно выбрать в Настройках.</li>
+<li><b>Светлая или тёмная.</b> Выберите оформление в Настройках или оставьте как в macOS.</li>
+<li><b>swabbie.app.</b> Сайт с загрузками и историей версий — тоже на вашем языке.</li>
+</ul>
+<h3>Что умеет Swabbie</h3>
+<ul>
+<li>Предупреждает, пока swap не заполнил системный диск, и предлагает закрыть самую тяжёлую программу.</li>
+<li>Показывает, сколько памяти на самом деле занимает каждая программа, и безопасно освобождает место: кэши, забытые установщики, старые загрузки.</li>
+<li>Виджеты на рабочем столе — свободное место, swap и память с первого взгляда.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="id"><![CDATA[
+<h3>Yang baru</h3>
+<ul>
+<li><b>Swabbie kini berbahasa Indonesia.</b> Tersedia dalam 28 bahasa: mengikuti bahasa Mac Anda, atau pilih bahasa lain di Pengaturan.</li>
+<li><b>Terang atau gelap.</b> Pilih tampilan di Pengaturan, atau biarkan mengikuti macOS.</li>
+<li><b>swabbie.app.</b> Situs web untuk unduhan dan riwayat rilis — juga dalam bahasa Indonesia.</li>
+</ul>
+<h3>Apa yang dilakukan Swabbie</h3>
+<ul>
+<li>Memperingatkan sebelum swap memenuhi disk sistem, dan menawarkan untuk menutup app terberat.</li>
+<li>Menunjukkan berapa banyak memori yang benar-benar dipakai tiap app, dan membebaskan ruang dengan aman: cache, penginstal yang terlupakan, unduhan lama.</li>
+<li>Widget desktop menampilkan ruang kosong, swap, dan memori sekilas pandang.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="de"><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li><b>Swabbie spricht deine Sprache.</b> Die Oberfläche gibt es in 28 Sprachen: Sie folgt deinem Mac, oder du wählst in den Einstellungen eine andere.</li>
+<li><b>Hell oder dunkel.</b> Wähle das Erscheinungsbild in den Einstellungen – oder übernimm es von macOS.</li>
+<li><b>swabbie.app.</b> Die Website mit Downloads und Versionsverlauf – auch in deiner Sprache.</li>
+</ul>
+<h3>Was Swabbie macht</h3>
+<ul>
+<li>Warnt dich, bevor der Swap das Startvolume füllt, und bietet an, die größte App zu beenden.</li>
+<li>Zeigt, wie viel Speicher jede App wirklich braucht, und gibt sicher Speicherplatz frei: Caches, vergessene Installer, alte Downloads.</li>
+<li>Widgets auf dem Schreibtisch zeigen freien Speicherplatz, Swap und Speicher auf einen Blick.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ja"><![CDATA[
+<h3>新機能</h3>
+<ul>
+<li><b>Swabbieが日本語に対応しました。</b> 28言語に対応し、Macの言語に合わせて表示されます。「設定」でほかの言語を選ぶこともできます。</li>
+<li><b>ライトもダークも。</b> 「設定」で外観を選ぶか、macOSに合わせることができます。</li>
+<li><b>swabbie.app。</b> ダウンロードとリリース履歴を掲載したWebサイトも日本語で読めます。</li>
+</ul>
+<h3>Swabbieでできること</h3>
+<ul>
+<li>スワップがシステムディスクをいっぱいにする前に知らせ、メモリ使用量が最も多いアプリの終了を提案します。</li>
+<li>各アプリが実際に使っているメモリを表示し、キャッシュ、忘れられたインストーラ、古いダウンロードを安全に削除して空き容量を確保します。</li>
+<li>デスクトップウィジェットで、空き容量、スワップ、メモリがひと目でわかります。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="mr"><![CDATA[
+<h3>नवीन काय</h3>
+<ul>
+<li><b>Swabbie आता तुमची भाषा बोलते.</b> इंटरफेस 28 भाषांमध्ये आहे: तो तुमच्या Mac ची भाषा वापरतो, किंवा सेटिंग्जमध्ये दुसरी भाषा निवडा.</li>
+<li><b>फिकट किंवा गडद.</b> सेटिंग्जमध्ये स्वरूप निवडा, किंवा ते macOS प्रमाणे राहू द्या.</li>
+<li><b>swabbie.app.</b> डाउनलोड्स आणि आवृत्त्यांच्या इतिहासासह वेबसाइट — तीही तुमच्या भाषेत.</li>
+</ul>
+<h3>Swabbie काय करते</h3>
+<ul>
+<li>स्वॅपने सिस्टम डिस्क भरण्यापूर्वीच चेतावणी देते आणि सर्वात जड ॲप बंद करण्याचा पर्याय देते.</li>
+<li>प्रत्येक ॲप प्रत्यक्षात किती मेमरी वापरते ते दाखवते आणि सुरक्षितपणे जागा मोकळी करते: कॅशे, विसरलेले इंस्टॉलर्स, जुने डाउनलोड्स.</li>
+<li>डेस्कटॉप विजेट्स मोकळी जागा, स्वॅप आणि मेमरी एका नजरेत दाखवतात.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="vi"><![CDATA[
+<h3>Có gì mới</h3>
+<ul>
+<li><b>Swabbie giờ đã nói tiếng Việt.</b> Ứng dụng có sẵn 28 ngôn ngữ: tự theo ngôn ngữ của máy Mac, hoặc bạn chọn ngôn ngữ khác trong Cài đặt.</li>
+<li><b>Sáng hoặc tối.</b> Chọn giao diện trong Cài đặt, hoặc để theo macOS.</li>
+<li><b>swabbie.app.</b> Trang web có bản tải về và lịch sử phiên bản — cũng bằng tiếng Việt.</li>
+</ul>
+<h3>Swabbie làm được gì</h3>
+<ul>
+<li>Cảnh báo trước khi bộ nhớ hoán đổi lấp đầy ổ đĩa hệ thống và đề nghị thoát ứng dụng nặng nhất.</li>
+<li>Cho biết mỗi ứng dụng thực sự dùng bao nhiêu bộ nhớ và giải phóng dung lượng an toàn: bộ nhớ đệm, trình cài đặt bị bỏ quên, tệp tải về cũ.</li>
+<li>Tiện ích trên màn hình nền cho thấy dung lượng trống, bộ nhớ hoán đổi và bộ nhớ chỉ trong nháy mắt.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="te"><![CDATA[
+<h3>కొత్తవి</h3>
+<ul>
+<li><b>Swabbie ఇప్పుడు మీ భాషలో మాట్లాడుతుంది.</b> ఇంటర్‌ఫేస్ 28 భాషల్లో ఉంది: మీ Mac భాషనే అనుసరిస్తుంది, లేదా సెట్టింగ్‌లలో వేరే భాషను ఎంచుకోండి.</li>
+<li><b>లైట్ లేదా డార్క్.</b> సెట్టింగ్‌లలో రూపాన్ని ఎంచుకోండి, లేదా macOS ప్రకారమే ఉండనివ్వండి.</li>
+<li><b>swabbie.app.</b> డౌన్‌లోడ్‌లు, వెర్షన్‌ల చరిత్రతో వెబ్‌సైట్ — అది కూడా మీ భాషలోనే.</li>
+</ul>
+<h3>Swabbie ఏం చేస్తుంది</h3>
+<ul>
+<li>స్వాప్ సిస్టమ్ డిస్క్‌ను నింపేయకముందే హెచ్చరిస్తుంది, అత్యంత భారీ యాప్‌ను మూసివేయమని సూచిస్తుంది.</li>
+<li>ప్రతి యాప్ నిజంగా ఎంత మెమరీ వాడుతోందో చూపిస్తుంది, సురక్షితంగా స్థలాన్ని ఖాళీ చేస్తుంది: కాష్‌లు, మర్చిపోయిన ఇన్‌స్టాలర్‌లు, పాత డౌన్‌లోడ్‌లు.</li>
+<li>డెస్క్‌టాప్ విడ్జెట్‌లు ఖాళీ స్థలం, స్వాప్, మెమరీని ఒక్క చూపులో చూపిస్తాయి.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="tr"><![CDATA[
+<h3>Yenilikler</h3>
+<ul>
+<li><b>Swabbie artık sizin dilinizi konuşuyor.</b> Arayüz 28 dilde: Mac’inizin dilini kullanır, dilerseniz Ayarlar’dan başka bir dil seçebilirsiniz.</li>
+<li><b>Açık veya koyu.</b> Görünümü Ayarlar’dan seçin ya da macOS’e bırakın.</li>
+<li><b>swabbie.app.</b> İndirmeler ve sürüm geçmişiyle web sitesi — o da sizin dilinizde.</li>
+</ul>
+<h3>Swabbie neler yapar</h3>
+<ul>
+<li>Takas alanı sistem diskini doldurmadan önce uyarır ve en ağır uygulamadan çıkmayı önerir.</li>
+<li>Her uygulamanın gerçekte ne kadar bellek kullandığını gösterir ve güvenle yer açar: önbellekler, unutulmuş yükleyiciler, eski indirmeler.</li>
+<li>Masaüstü widget’ları boş alanı, takas alanını ve belleği bir bakışta gösterir.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ta"><![CDATA[
+<h3>புதியவை</h3>
+<ul>
+<li><b>Swabbie இப்போது உங்கள் மொழியில் பேசுகிறது.</b> இடைமுகம் 28 மொழிகளில்: உங்கள் Mac-இன் மொழியைப் பின்பற்றும், அல்லது அமைப்புகளில் வேறு மொழியைத் தேர்வுசெய்யலாம்.</li>
+<li><b>லைட் அல்லது டார்க்.</b> அமைப்புகளில் தோற்றத்தைத் தேர்வுசெய்யுங்கள், அல்லது macOS போலவே இருக்கட்டும்.</li>
+<li><b>swabbie.app.</b> பதிவிறக்கங்களும் பதிப்பு வரலாறும் கொண்ட இணையதளம் — அதுவும் உங்கள் மொழியில்.</li>
+</ul>
+<h3>Swabbie என்ன செய்கிறது</h3>
+<ul>
+<li>ஸ்வாப் சிஸ்டம் டிஸ்க்கை நிரப்புவதற்கு முன்பே எச்சரிக்கிறது, மிகக் கனமான ஆப்பை மூடப் பரிந்துரைக்கிறது.</li>
+<li>ஒவ்வொரு ஆப்பும் உண்மையில் எவ்வளவு நினைவகம் பயன்படுத்துகிறது என்று காட்டுகிறது, பாதுகாப்பாக இடத்தை விடுவிக்கிறது: கேஷ்கள், மறந்துபோன நிறுவிகள், பழைய பதிவிறக்கங்கள்.</li>
+<li>டெஸ்க்டாப் விட்ஜெட்கள் காலி இடம், ஸ்வாப், நினைவகத்தை ஒரே பார்வையில் காட்டுகின்றன.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>Swabbie 會說中文了。</b> 介面提供 28 種語言：預設跟隨你的 Mac，也可以在「設定」中另選一種。</li>
+<li><b>淺色或深色。</b> 在「設定」中選擇外觀，或讓它跟隨 macOS。</li>
+<li><b>swabbie.app。</b> 提供下載與版本紀錄的網站，也有中文版。</li>
+</ul>
+<h3>Swabbie 能做什麼</h3>
+<ul>
+<li>在置換填滿系統磁碟之前提醒你，並建議結束最耗記憶體的 App。</li>
+<li>顯示每個 App 實際用了多少記憶體，並安全地釋放空間：快取、被遺忘的安裝程式、舊的下載檔案。</li>
+<li>桌面小工具讓你一眼看到可用空間、置換與記憶體。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ko"><![CDATA[
+<h3>새로운 기능</h3>
+<ul>
+<li><b>Swabbie가 한국어를 지원합니다.</b> 28개 언어를 지원하며 Mac의 언어를 따릅니다. 설정에서 다른 언어를 선택할 수도 있습니다.</li>
+<li><b>밝게 또는 어둡게.</b> 설정에서 화면 모드를 선택하거나 macOS를 따르도록 할 수 있습니다.</li>
+<li><b>swabbie.app.</b> 다운로드와 릴리스 기록을 제공하는 웹사이트도 한국어로 볼 수 있습니다.</li>
+</ul>
+<h3>Swabbie로 할 수 있는 일</h3>
+<ul>
+<li>스왑이 시스템 디스크를 가득 채우기 전에 알려 주고, 가장 무거운 앱의 종료를 제안합니다.</li>
+<li>각 앱이 실제로 사용하는 메모리를 보여 주고, 캐시, 잊힌 설치 프로그램, 오래된 다운로드 파일을 정리해 안전하게 공간을 확보합니다.</li>
+<li>데스크탑 위젯으로 여유 공간, 스왑, 메모리를 한눈에 확인할 수 있습니다.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="it"><![CDATA[
+<h3>Novità</h3>
+<ul>
+<li><b>Swabbie parla la tua lingua.</b> L’interfaccia è in 28 lingue: segue il tuo Mac, oppure scegline un’altra in Impostazioni.</li>
+<li><b>Chiaro o scuro.</b> Scegli l’aspetto in Impostazioni, oppure lascia che segua macOS.</li>
+<li><b>swabbie.app.</b> Il sito con i download e la cronologia delle versioni, anche nella tua lingua.</li>
+</ul>
+<h3>Cosa fa Swabbie</h3>
+<ul>
+<li>Ti avvisa prima che lo swap riempia il disco di sistema e propone di chiudere l’app più pesante.</li>
+<li>Mostra quanta memoria usa davvero ogni app e libera spazio in sicurezza: cache, installer dimenticati, vecchi download.</li>
+<li>I widget per la scrivania mostrano spazio libero, swap e memoria a colpo d’occhio.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="th"><![CDATA[
+<h3>มีอะไรใหม่</h3>
+<ul>
+<li><b>Swabbie พูดภาษาไทยแล้ว</b> แอปมีให้ใช้ 28 ภาษา โดยจะใช้ภาษาตาม Mac ของคุณ หรือเลือกภาษาอื่นได้ในการตั้งค่า</li>
+<li><b>สว่างหรือมืด</b> เลือกลักษณะที่ปรากฏได้ในการตั้งค่า หรือให้เป็นไปตาม macOS</li>
+<li><b>swabbie.app</b> เว็บไซต์สำหรับดาวน์โหลดและดูประวัติเวอร์ชัน มีภาษาไทยด้วย</li>
+</ul>
+<h3>Swabbie ทำอะไรได้บ้าง</h3>
+<ul>
+<li>เตือนก่อนที่ swap จะใช้ดิสก์ระบบจนเต็ม และเสนอให้ออกจากแอปที่ใช้หน่วยความจำมากที่สุด</li>
+<li>แสดงว่าแต่ละแอปใช้หน่วยความจำจริงเท่าไร และช่วยเพิ่มพื้นที่ว่างอย่างปลอดภัย ทั้งแคช ตัวติดตั้งที่ลืมไว้ และไฟล์ดาวน์โหลดเก่า</li>
+<li>วิดเจ็ตบนเดสก์ท็อปแสดงพื้นที่ว่าง swap และหน่วยความจำให้เห็นได้ในพริบตา</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pl"><![CDATA[
+<h3>Nowości</h3>
+<ul>
+<li><b>Swabbie mówi w Twoim języku.</b> Interfejs jest dostępny w 28 językach: dopasowuje się do Twojego Maca, a inny język wybierzesz w Ustawieniach.</li>
+<li><b>Jasny lub ciemny.</b> Wybierz wygląd w Ustawieniach albo pozwól mu podążać za macOS.</li>
+<li><b>swabbie.app.</b> Strona z plikami do pobrania i historią wersji – również w Twoim języku.</li>
+</ul>
+<h3>Co robi Swabbie</h3>
+<ul>
+<li>Ostrzega, zanim pamięć wymiany zapełni dysk systemowy, i proponuje zakończenie najcięższej aplikacji.</li>
+<li>Pokazuje, ile pamięci naprawdę zużywa każda aplikacja, i bezpiecznie zwalnia miejsce: pamięć podręczna, zapomniane instalatory, stare pobrane pliki.</li>
+<li>Widżety na biurku pokazują wolne miejsce, pamięć wymiany i pamięć na pierwszy rzut oka.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="uk"><![CDATA[
+<h3>Нове</h3>
+<ul>
+<li><b>Swabbie говорить вашою мовою.</b> Інтерфейс доступний 28 мовами: він бере мову вашого Mac, а іншу можна вибрати в Параметрах.</li>
+<li><b>Світла або темна.</b> Виберіть вигляд у Параметрах або залиште його таким, як у macOS.</li>
+<li><b>swabbie.app.</b> Сайт із завантаженнями та історією версій — теж вашою мовою.</li>
+</ul>
+<h3>Що робить Swabbie</h3>
+<ul>
+<li>Попереджає, перш ніж підкачка заповнить системний диск, і пропонує закрити найважчу програму.</li>
+<li>Показує, скільки пам’яті насправді витрачає кожна програма, і безпечно звільняє місце: кеші, забуті інсталятори, старі завантаження.</li>
+<li>Віджети на робочому столі з першого погляду показують вільне місце, підкачку й пам’ять.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nl"><![CDATA[
+<h3>Nieuw</h3>
+<ul>
+<li><b>Swabbie spreekt jouw taal.</b> De interface is er in 28 talen en volgt je Mac — of kies zelf een andere taal in Instellingen.</li>
+<li><b>Licht of donker.</b> Kies de weergave in Instellingen, of laat macOS het bepalen.</li>
+<li><b>swabbie.app.</b> De website met downloads en versiegeschiedenis — ook in jouw taal.</li>
+</ul>
+<h3>Wat Swabbie doet</h3>
+<ul>
+<li>Waarschuwt je voordat swap de systeemschijf vult, en biedt aan de zwaarste app te stoppen.</li>
+<li>Laat zien hoeveel geheugen elke app echt gebruikt en maakt veilig ruimte vrij: caches, vergeten installatieprogramma’s, oude downloads.</li>
+<li>Widgets op je bureaublad tonen vrije ruimte, swap en geheugen in één oogopslag.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="sv"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Swabbie talar ditt språk.</b> Gränssnittet finns på 28 språk: det följer din Mac, eller så väljer du ett annat i Inställningar.</li>
+<li><b>Ljust eller mörkt.</b> Välj utseende i Inställningar eller låt det följa macOS.</li>
+<li><b>swabbie.app.</b> Webbplatsen där du hämtar appen och ser versionshistoriken – också på ditt språk.</li>
+</ul>
+<h3>Det här gör Swabbie</h3>
+<ul>
+<li>Varnar innan växlingsminnet fyller systemskivan och erbjuder att avsluta den tyngsta appen.</li>
+<li>Visar hur mycket minne varje app verkligen använder och frigör utrymme på ett säkert sätt: cacheminnen, bortglömda installationsprogram, gamla hämtade filer.</li>
+<li>Widgetar på skrivbordet visar ledigt utrymme, växlingsminne och minne i en blick.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="cs"><![CDATA[
+<h3>Novinky</h3>
+<ul>
+<li><b>Swabbie mluví vaším jazykem.</b> Rozhraní je ve 28 jazycích: řídí se nastavením vašeho Macu, nebo si jiný jazyk vyberte v Nastavení.</li>
+<li><b>Světlý, nebo tmavý.</b> Vzhled si zvolte v Nastavení, nebo ho nechte sladěný s macOS.</li>
+<li><b>swabbie.app.</b> Web se stažením a historií verzí – také ve vašem jazyce.</li>
+</ul>
+<h3>Co Swabbie umí</h3>
+<ul>
+<li>Varuje, než odkládací prostor zaplní systémový disk, a nabízí ukončení nejnáročnější aplikace.</li>
+<li>Ukazuje, kolik paměti každá aplikace skutečně spotřebovává, a bezpečně uvolňuje místo: mezipaměti, zapomenuté instalátory, staré stažené soubory.</li>
+<li>Widgety na ploše ukazují volné místo, odkládací prostor a paměť na první pohled.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="da"><![CDATA[
+<h3>Nyt</h3>
+<ul>
+<li><b>Swabbie taler dit sprog.</b> Brugerfladen findes på 28 sprog: den følger din Mac, eller du kan vælge et andet i Indstillinger.</li>
+<li><b>Lys eller mørk.</b> Vælg udseende i Indstillinger, eller lad det følge macOS.</li>
+<li><b>swabbie.app.</b> Webstedet, hvor du henter appen og ser versionshistorikken – også på dit sprog.</li>
+</ul>
+<h3>Det gør Swabbie</h3>
+<ul>
+<li>Advarer, før swap fylder systemdisken, og tilbyder at afslutte den tungeste app.</li>
+<li>Viser, hvor meget hukommelse hver app reelt bruger, og frigør plads sikkert: caches, glemte installationsfiler, gamle overførsler.</li>
+<li>Widgets på skrivebordet viser ledig plads, swap og hukommelse med ét blik.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fi"><![CDATA[
+<h3>Uutta</h3>
+<ul>
+<li><b>Swabbie puhuu kieltäsi.</b> Käyttöliittymä toimii 28 kielellä: se seuraa Macisi kieltä, tai voit valita toisen Asetuksissa.</li>
+<li><b>Vaalea tai tumma.</b> Valitse ulkoasu Asetuksissa tai anna sen seurata macOS:ää.</li>
+<li><b>swabbie.app.</b> Sivusto, jolta lataat apin ja näet versiohistorian — myös omalla kielelläsi.</li>
+</ul>
+<h3>Mitä Swabbie tekee</h3>
+<ul>
+<li>Varoittaa, ennen kuin sivutus täyttää järjestelmälevyn, ja ehdottaa raskaimman apin lopettamista.</li>
+<li>Näyttää, paljonko muistia kukin appi todella käyttää, ja vapauttaa tilaa turvallisesti: välimuistit, unohtuneet asennusohjelmat, vanhat lataukset.</li>
+<li>Työpöydän widgetit näyttävät vapaan tilan, sivutuksen ja muistin yhdellä silmäyksellä.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nb"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Swabbie snakker ditt språk.</b> Grensesnittet finnes på 28 språk: det følger Macen din, eller du kan velge et annet i Innstillinger.</li>
+<li><b>Lys eller mørk.</b> Velg utseende i Innstillinger, eller la det følge macOS.</li>
+<li><b>swabbie.app.</b> Nettstedet der du laster ned appen og ser versjonshistorikken – også på ditt språk.</li>
+</ul>
+<h3>Dette gjør Swabbie</h3>
+<ul>
+<li>Varsler før swap fyller systemdisken, og foreslår å avslutte den tyngste appen.</li>
+<li>Viser hvor mye minne hver app faktisk bruker, og frigjør plass trygt: buffere, glemte installerere, gamle nedlastinger.</li>
+<li>Widgeter på skrivebordet viser ledig plass, swap og minne med et blikk.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.0.0/Swabbie-2.0.0.zip" length="6607984" type="application/octet-stream"
+                 sparkle:edSignature="ATOmsHy2OCE02gFwx9GEA1bZK3GvzHSN39171XaPGi4OAUotF9wwp7a7RXEu75GWqGLglgDm2JUJJHpgWdqgCQ=="/>
+    </item>
   </channel>
 </rss>
