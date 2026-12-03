@@ -1,11 +1,301 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<rss xmlns:swabbie="https://swabbie.app/xml/feed" version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Swabbie for macOS</title>
     <link>https://swabbie.app/</link>
     <description>New versions of Swabbie. Read by installed apps (Sparkle) and by the website.</description>
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
+    <item>
+      <title>Swabbie 2.2.0</title>
+      <pubDate>Thu, 03 Dec 2026 17:03:21 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en"><![CDATA[
+<h3>New</h3>
+<ul>
+<li><b>Install in one click.</b> Open Swabbie right from the downloaded disk image: it offers to move itself to the Applications folder and replaces an older version, even one that is running.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Right after an install or update, widgets could show old numbers for up to two minutes. Now they catch up right away.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>一键安装。</b> 直接从下载的磁盘映像打开 Swabbie：它会主动提出移到“应用程序”文件夹，并替换旧版本，即使旧版本正在运行。</li>
+</ul>
+<h3>修复</h3>
+<ul>
+<li>安装或更新后，小组件可能会在最多两分钟内显示旧数字。现在会立即更新。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="hi"><![CDATA[
+<h3>नया क्या है</h3>
+<ul>
+<li><b>एक क्लिक में इंस्टॉल।</b> डाउनलोड की गई डिस्क इमेज से ही Swabbie खोलें: यह खुद ऐप्लिकेशन फ़ोल्डर में जाने का सुझाव देता है और पुराने संस्करण को बदल देता है, भले ही वह चल रहा हो।</li>
+</ul>
+<h3>सुधार</h3>
+<ul>
+<li>इंस्टॉल या अपडेट के ठीक बाद विजेट दो मिनट तक पुराने आँकड़े दिखा सकते थे। अब वे तुरंत अपडेट होते हैं।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="es"><![CDATA[
+<h3>Novedades</h3>
+<ul>
+<li><b>Instalación con un clic.</b> Abre Swabbie directamente desde la imagen de disco descargada: se ofrece a moverse a la carpeta Aplicaciones y sustituye una versión anterior, aunque esté abierta.</li>
+</ul>
+<h3>Correcciones</h3>
+<ul>
+<li>Justo después de instalar o actualizar, los widgets podían mostrar cifras antiguas durante hasta dos minutos. Ahora se ponen al día enseguida.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fr"><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li><b>Installation en un clic.</b> Ouvrez Swabbie directement depuis l’image disque téléchargée : elle propose de se déplacer dans le dossier Applications et remplace une version plus ancienne, même en cours d’exécution.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Juste après une installation ou une mise à jour, les widgets pouvaient afficher d’anciens chiffres pendant deux minutes. Ils se mettent désormais à jour tout de suite.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="bn"><![CDATA[
+<h3>নতুন কী</h3>
+<ul>
+<li><b>এক ক্লিকে ইনস্টল।</b> ডাউনলোড করা ডিস্ক ইমেজ থেকেই Swabbie খুলুন: এটি নিজেই অ্যাপ্লিকেশন ফোল্ডারে যাওয়ার প্রস্তাব দেয় এবং পুরোনো সংস্করণ বদলে দেয়, সেটি চালু থাকলেও।</li>
+</ul>
+<h3>সংশোধন</h3>
+<ul>
+<li>ইনস্টল বা আপডেটের ঠিক পরে উইজেট দুই মিনিট পর্যন্ত পুরোনো সংখ্যা দেখাতে পারত। এখন সেগুলো সঙ্গে সঙ্গে আপডেট হয়।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+<h3>Novidades</h3>
+<ul>
+<li><b>Instalação com um clique.</b> Abra o Swabbie direto da imagem de disco baixada: ele se oferece para ir para a pasta Aplicativos e substitui uma versão anterior, mesmo que esteja aberta.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+<li>Logo após instalar ou atualizar, os widgets podiam mostrar números antigos por até dois minutos. Agora eles se atualizam na hora.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<h3>Новое</h3>
+<ul>
+<li><b>Установка в один клик.</b> Откройте Swabbie прямо из скачанного образа — она сама предложит переместиться в папку «Программы» и заменит старую версию, даже запущенную.</li>
+</ul>
+<h3>Исправления</h3>
+<ul>
+<li>Сразу после установки или обновления виджеты могли до двух минут показывать старые цифры. Теперь они обновляются сразу.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="id"><![CDATA[
+<h3>Yang baru</h3>
+<ul>
+<li><b>Instal dengan satu klik.</b> Buka Swabbie langsung dari image disk yang diunduh: Swabbie menawarkan untuk pindah ke folder Aplikasi dan mengganti versi lama, meskipun sedang berjalan.</li>
+</ul>
+<h3>Perbaikan</h3>
+<ul>
+<li>Tepat setelah instalasi atau pembaruan, widget bisa menampilkan angka lama hingga dua menit. Kini widget langsung diperbarui.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="de"><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li><b>Installation mit einem Klick.</b> Öffne Swabbie direkt aus dem geladenen Image: Die App bietet an, sich in den Ordner „Programme“ zu bewegen, und ersetzt eine ältere Version – auch wenn diese gerade läuft.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+<li>Direkt nach einer Installation oder einem Update konnten Widgets bis zu zwei Minuten alte Werte zeigen. Jetzt sind sie sofort aktuell.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ja"><![CDATA[
+<h3>新機能</h3>
+<ul>
+<li><b>ワンクリックでインストール。</b> ダウンロードしたディスクイメージからSwabbieをそのまま開くと、「アプリケーション」フォルダへの移動を提案し、古いバージョンを実行中でも置き換えます。</li>
+</ul>
+<h3>修正</h3>
+<ul>
+<li>インストールやアップデートの直後、ウィジェットが最大2分間古い数値を表示することがありました。今はすぐに更新されます。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="mr"><![CDATA[
+<h3>नवीन काय</h3>
+<ul>
+<li><b>एका क्लिकमध्ये इंस्टॉल.</b> डाउनलोड केलेल्या डिस्क इमेजमधूनच Swabbie उघडा: ते स्वतः ॲप्लिकेशन्स फोल्डरमध्ये जाण्याचे सुचवते आणि जुनी आवृत्ती चालू असली तरी ती बदलते.</li>
+</ul>
+<h3>दुरुस्त्या</h3>
+<ul>
+<li>इंस्टॉल किंवा अपडेटनंतर लगेच विजेट्स दोन मिनिटांपर्यंत जुने आकडे दाखवू शकत होते. आता ते लगेच अपडेट होतात.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="vi"><![CDATA[
+<h3>Có gì mới</h3>
+<ul>
+<li><b>Cài đặt bằng một cú nhấp.</b> Mở Swabbie ngay từ ảnh đĩa đã tải về: ứng dụng sẽ đề nghị tự chuyển vào thư mục Ứng dụng và thay thế phiên bản cũ, kể cả khi phiên bản đó đang chạy.</li>
+</ul>
+<h3>Sửa lỗi</h3>
+<ul>
+<li>Ngay sau khi cài đặt hoặc cập nhật, widget có thể hiển thị số liệu cũ trong tối đa hai phút. Giờ đây widget được cập nhật ngay.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="te"><![CDATA[
+<h3>కొత్తవి</h3>
+<ul>
+<li><b>ఒక్క క్లిక్‌తో ఇన్‌స్టాల్.</b> డౌన్‌లోడ్ చేసిన డిస్క్ ఇమేజ్ నుండే Swabbieను తెరవండి: అది స్వయంగా అప్లికేషన్‌లు ఫోల్డర్‌కు వెళ్లాలని సూచిస్తుంది, పాత వెర్షన్ నడుస్తున్నా దాన్ని భర్తీ చేస్తుంది.</li>
+</ul>
+<h3>సవరణలు</h3>
+<ul>
+<li>ఇన్‌స్టాల్ లేదా అప్‌డేట్ అయిన వెంటనే విడ్జెట్‌లు రెండు నిమిషాల వరకు పాత సంఖ్యలను చూపవచ్చు. ఇప్పుడు అవి వెంటనే అప్‌డేట్ అవుతాయి.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="tr"><![CDATA[
+<h3>Yenilikler</h3>
+<ul>
+<li><b>Tek tıkla kurulum.</b> Swabbie’yi indirilen disk görüntüsünden doğrudan açın: Uygulamalar klasörüne taşınmayı kendisi önerir ve çalışıyor olsa bile eski sürümü değiştirir.</li>
+</ul>
+<h3>Düzeltmeler</h3>
+<ul>
+<li>Kurulumdan veya güncellemeden hemen sonra widget’lar iki dakikaya kadar eski sayıları gösterebiliyordu. Artık hemen güncelleniyorlar.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ta"><![CDATA[
+<h3>புதியவை</h3>
+<ul>
+<li><b>ஒரே கிளிக்கில் நிறுவல்.</b> பதிவிறக்கிய டிஸ்க் இமேஜிலிருந்தே Swabbie-ஐத் திறங்கள்: அது “அப்ளிகேஷன்கள்” கோப்புறைக்குச் செல்ல தானே முன்வந்து, பழைய பதிப்பு இயங்கிக்கொண்டிருந்தாலும் அதை மாற்றும்.</li>
+</ul>
+<h3>திருத்தங்கள்</h3>
+<ul>
+<li>நிறுவிய அல்லது புதுப்பித்த உடனே விட்ஜெட்கள் இரண்டு நிமிடம் வரை பழைய எண்களைக் காட்டக்கூடும். இப்போது அவை உடனே புதுப்பிக்கப்படும்.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>一鍵安裝。</b> 直接從下載的磁碟映像檔打開 Swabbie：它會主動提議移到「應用程式」檔案夾，並取代舊版本，即使舊版本正在執行。</li>
+</ul>
+<h3>修正</h3>
+<ul>
+<li>安裝或更新後，小工具可能在最多兩分鐘內顯示舊數字。現在會立即更新。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ko"><![CDATA[
+<h3>새로운 기능</h3>
+<ul>
+<li><b>클릭 한 번으로 설치.</b> 다운로드한 디스크 이미지에서 Swabbie를 바로 열면 응용 프로그램 폴더로 이동할지 묻고, 실행 중인 이전 버전도 대체합니다.</li>
+</ul>
+<h3>수정 사항</h3>
+<ul>
+<li>설치나 업데이트 직후 위젯이 최대 2분 동안 이전 수치를 표시할 수 있었습니다. 이제 바로 업데이트됩니다.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="it"><![CDATA[
+<h3>Novità</h3>
+<ul>
+<li><b>Installazione con un clic.</b> Apri Swabbie direttamente dall’immagine disco scaricata: propone di spostarsi nella cartella Applicazioni e sostituisce una versione precedente, anche se è in esecuzione.</li>
+</ul>
+<h3>Correzioni</h3>
+<ul>
+<li>Subito dopo un’installazione o un aggiornamento, i widget potevano mostrare numeri vecchi fino a due minuti. Ora si aggiornano subito.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="th"><![CDATA[
+<h3>มีอะไรใหม่</h3>
+<ul>
+<li><b>ติดตั้งได้ในคลิกเดียว</b> เปิด Swabbie จากไฟล์ดิสก์อิมเมจที่ดาวน์โหลดมาได้เลย แอปจะเสนอย้ายตัวเองไปยังโฟลเดอร์แอปพลิเคชัน และแทนที่เวอร์ชันเก่าแม้ว่ากำลังทำงานอยู่</li>
+</ul>
+<h3>การแก้ไข</h3>
+<ul>
+<li>ทันทีหลังติดตั้งหรืออัปเดต วิดเจ็ตอาจแสดงตัวเลขเก่านานถึงสองนาที ตอนนี้วิดเจ็ตอัปเดตทันที</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pl"><![CDATA[
+<h3>Nowości</h3>
+<ul>
+<li><b>Instalacja jednym kliknięciem.</b> Otwórz Swabbie prosto z pobranego obrazu dysku: aplikacja zaproponuje przeniesienie do folderu Aplikacje i zastąpi starszą wersję, nawet uruchomioną.</li>
+</ul>
+<h3>Poprawki</h3>
+<ul>
+<li>Tuż po instalacji lub uaktualnieniu widżety mogły nawet przez dwie minuty pokazywać stare liczby. Teraz odświeżają się od razu.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="uk"><![CDATA[
+<h3>Нове</h3>
+<ul>
+<li><b>Встановлення в один клік.</b> Відкрийте Swabbie просто зі завантаженого образу — програма сама запропонує переміститися до папки «Програми» й замінить стару версію, навіть запущену.</li>
+</ul>
+<h3>Виправлення</h3>
+<ul>
+<li>Одразу після встановлення чи оновлення віджети могли до двох хвилин показувати старі цифри. Тепер вони оновлюються одразу.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nl"><![CDATA[
+<h3>Nieuw</h3>
+<ul>
+<li><b>Installeren met één klik.</b> Open Swabbie direct vanuit de gedownloade schijfkopie: de app biedt aan zichzelf naar de map Apps te verplaatsen en vervangt een oudere versie, ook als die nog draait.</li>
+</ul>
+<h3>Oplossingen</h3>
+<ul>
+<li>Direct na een installatie of update konden widgets tot twee minuten oude cijfers tonen. Nu zijn ze meteen bij.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="sv"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Installera med ett klick.</b> Öppna Swabbie direkt från den hämtade skivavbilden: appen erbjuder sig att flytta sig till mappen Appar och ersätter en äldre version, även om den är igång.</li>
+</ul>
+<h3>Rättningar</h3>
+<ul>
+<li>Direkt efter en installation eller uppdatering kunde widgetar visa gamla siffror i upp till två minuter. Nu uppdateras de direkt.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="cs"><![CDATA[
+<h3>Novinky</h3>
+<ul>
+<li><b>Instalace jedním kliknutím.</b> Otevřete Swabbie přímo ze staženého obrazu disku: sama nabídne přesun do složky Aplikace a nahradí starší verzi, i když právě běží.</li>
+</ul>
+<h3>Opravy</h3>
+<ul>
+<li>Hned po instalaci nebo aktualizaci mohly widgety až dvě minuty ukazovat stará čísla. Teď se aktualizují hned.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="da"><![CDATA[
+<h3>Nyt</h3>
+<ul>
+<li><b>Installation med ét klik.</b> Åbn Swabbie direkte fra det hentede diskbillede: Appen tilbyder at flytte sig til mappen Apps og erstatter en ældre version, også selvom den kører.</li>
+</ul>
+<h3>Rettelser</h3>
+<ul>
+<li>Lige efter en installation eller opdatering kunne widgets vise gamle tal i op til to minutter. Nu er de opdateret med det samme.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fi"><![CDATA[
+<h3>Uutta</h3>
+<ul>
+<li><b>Asennus yhdellä klikkauksella.</b> Avaa Swabbie suoraan ladatusta levytiedostosta: se tarjoutuu siirtymään Ohjelmat-kansioon ja korvaa vanhemman version, vaikka se olisi käynnissä.</li>
+</ul>
+<h3>Korjaukset</h3>
+<ul>
+<li>Heti asennuksen tai päivityksen jälkeen widgetit saattoivat näyttää vanhoja lukuja jopa kaksi minuuttia. Nyt ne päivittyvät heti.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nb"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Installering med ett klikk.</b> Åpne Swabbie rett fra det nedlastede diskbildet: Appen tilbyr å flytte seg til Apper-mappen og erstatter en eldre versjon, også om den kjører.</li>
+</ul>
+<h3>Rettelser</h3>
+<ul>
+<li>Rett etter en installering eller oppdatering kunne widgeter vise gamle tall i opptil to minutter. Nå oppdateres de med en gang.</li>
+</ul>
+      ]]></description>
+      <swabbie:dmg url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.2.0/Swabbie-2.2.0.dmg" length="7319078"/>
+      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.2.0/Swabbie-2.2.0.zip" length="6661640" type="application/octet-stream"
+                 sparkle:edSignature="RgDEjJ79i2HpJF0vxhMK0YocHpN3BgIBKRSjcqyV4IiCTfXjw/5WNhfj7vuCMQ0r365Jd/I2iijzz1n+BYbGBA=="/>
+    </item>
     <item>
       <title>Swabbie 2.1.0</title>
       <pubDate>Thu, 03 Dec 2026 16:32:01 GMT</pubDate>
