@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie – wolne miejsce na Macu pod kontrolą">
 <meta property="og:description" content="Pilnuje dysku i pamięci wymiany, ostrzega z wyprzedzeniem i pomaga zwolnić miejsce. Dla macOS 14 i nowszych.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/pl/">
 <meta property="og:locale" content="pl_PL">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie dla macOS – wersje" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Kończy się miejsce? Swabbie pokaże okno i zaproponuje zakończenie najcięższej aplikacji.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/pl/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/pl/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/pl/warning-light.webp" type="image/webp">
         <img src="../assets/pl/warning-light.png" width="820" height="552" alt="Okno ostrzeżenia Swabbie: na dysku systemowym kończy się miejsce, obok propozycja zakończenia najcięższej aplikacji">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/pl/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/pl/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/pl/panel-light.webp" type="image/webp">
         <img src="../assets/pl/panel-light.png" width="640" height="780" alt="Swabbie rozwinięty z paska menu: wolne miejsce, pamięć wymiany i aplikacje zużywające najwięcej pamięci">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>Ikona na pasku menu zmienia kolor, gdy kończy się miejsce albo pamięć wymiany za bardzo rośnie. Panel pokazuje szczegóły i wykres z ostatniej godziny.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/pl/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/pl/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/pl/dashboard-light.webp" type="image/webp">
           <img src="../assets/pl/dashboard-light.png" width="2160" height="1020" alt="Panel Swabbie: dysk systemowy, pamięć wymiany, pamięć operacyjna i wykres z ostatniej godziny" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Pokazuje, co zjada pamięć</h3>
         <p>Rzeczywiste zużycie każdej aplikacji – razem ze wszystkimi jej procesami i pamięcią skompresowaną. Ciężką aplikację zakończysz prosto z menu.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/pl/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/pl/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/pl/panel-light.webp" type="image/webp">
           <img src="../assets/pl/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Widżety na biurko</h3>
         <p>Wolne miejsce, pamięć wymiany i pamięć na biurku lub w Centrum powiadomień. Prawie nie zużywają zasobów.</p>
         <picture class="shot">
+          <source srcset="../assets/pl/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/pl/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/pl/widgets-light.webp" type="image/webp">
           <img src="../assets/pl/widgets-light.png" width="1568" height="880" alt="Widżety Swabbie: przegląd, dysk, pamięć i wykres z ostatniej godziny" loading="lazy">
         </picture>
       </div>

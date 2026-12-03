@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie – håll koll på det lediga utrymmet på din Mac">
 <meta property="og:description" content="Håller koll på skivan och växlingsminnet, varnar tidigt och hjälper dig att frigöra utrymme. För macOS 14 och senare.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/sv/">
 <meta property="og:locale" content="sv_SE">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie för macOS – versioner" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Börjar utrymmet ta slut? Swabbie visar ett fönster och erbjuder att avsluta den tyngsta appen.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/sv/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/sv/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/sv/warning-light.webp" type="image/webp">
         <img src="../assets/sv/warning-light.png" width="820" height="552" alt="Varningsfönster i Swabbie: lite utrymme kvar på systemskivan och ett erbjudande att avsluta den tyngsta appen">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/sv/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/sv/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/sv/panel-light.webp" type="image/webp">
         <img src="../assets/sv/panel-light.png" width="640" height="780" alt="Swabbies panel i menyraden: ledigt utrymme, växlingsminne och apparna som använder mest minne">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>Symbolen i menyraden byter färg när utrymmet börjar ta slut eller växlingsminnet blir för stort. Instrumentpanelen visar detaljerna och ett diagram över den senaste timmen.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/sv/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/sv/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/sv/dashboard-light.webp" type="image/webp">
           <img src="../assets/sv/dashboard-light.png" width="2160" height="1020" alt="Swabbies instrumentpanel: systemskiva, växlingsminne, minne och ett diagram över den senaste timmen" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Visar vad som äter minne</h3>
         <p>Varje apps verkliga minnesanvändning – med alla dess processer och komprimerat minne. Avsluta en tung app direkt från menyn.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/sv/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/sv/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/sv/panel-light.webp" type="image/webp">
           <img src="../assets/sv/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Widgetar för skrivbordet</h3>
         <p>Ledigt utrymme, växlingsminne och minne på skrivbordet eller i Notiscenter. De drar nästan inga resurser.</p>
         <picture class="shot">
+          <source srcset="../assets/sv/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/sv/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/sv/widgets-light.webp" type="image/webp">
           <img src="../assets/sv/widgets-light.png" width="1568" height="880" alt="Swabbie-widgetar: översikt, skiva, minne och ett diagram över en timme" loading="lazy">
         </picture>
       </div>

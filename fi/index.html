@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie — Macin vapaa tila valvonnassa">
 <meta property="og:description" content="Seuraa levyä ja sivutusta, varoittaa ajoissa ja auttaa vapauttamaan tilaa. macOS 14 tai uudempi.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/fi/">
 <meta property="og:locale" content="fi_FI">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie macOS:lle — versiot" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Tila vähissä? Swabbie näyttää ikkunan ja ehdottaa raskaimman apin lopettamista.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/fi/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/fi/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/fi/warning-light.webp" type="image/webp">
         <img src="../assets/fi/warning-light.png" width="820" height="552" alt="Swabbien varoitusikkuna: järjestelmälevyllä on vähän tilaa, ja Swabbie ehdottaa raskaimman apin lopettamista">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/fi/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/fi/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/fi/panel-light.webp" type="image/webp">
         <img src="../assets/fi/panel-light.png" width="640" height="780" alt="Swabbien paneeli valikkorivillä: vapaa tila, sivutus ja eniten muistia käyttävät apit">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>Valikkorivin kuvake vaihtaa väriä, kun tila käy vähiin tai sivutus kasvaa liian suureksi. Koontinäytössä ovat yksityiskohdat ja viimeisen tunnin kaavio.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/fi/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/fi/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/fi/dashboard-light.webp" type="image/webp">
           <img src="../assets/fi/dashboard-light.png" width="2160" height="1020" alt="Swabbien koontinäyttö: järjestelmälevy, sivutus, muisti ja viimeisen tunnin kaavio" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Näyttää, mikä syö muistia</h3>
         <p>Jokaisen apin todellinen muistinkäyttö — kaikki sen prosessit ja pakattu muisti mukaan lukien. Raskaan apin voi lopettaa suoraan valikosta.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/fi/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/fi/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/fi/panel-light.webp" type="image/webp">
           <img src="../assets/fi/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Työpöytäwidgetit</h3>
         <p>Vapaa tila, sivutus ja muisti työpöydällä tai Ilmoituskeskuksessa. Ne kuluttavat tuskin lainkaan resursseja.</p>
         <picture class="shot">
+          <source srcset="../assets/fi/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/fi/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/fi/widgets-light.webp" type="image/webp">
           <img src="../assets/fi/widgets-light.png" width="1568" height="880" alt="Swabbie-widgetit: yleiskatsaus, levy, muisti ja tunnin kaavio" loading="lazy">
         </picture>
       </div>

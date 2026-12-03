@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie — 幫你看好 Mac 的可用空間">
 <meta property="og:description" content="留意磁碟與置換，提早提醒，幫你釋放空間。適用於 macOS 14 或以上版本。">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/zh-Hant/">
 <meta property="og:locale" content="zh_TW">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie macOS 版 — 版本發佈" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">空間快不夠了？Swabbie 會顯示視窗，並建議結束最耗記憶體的 App。</p>
       <picture class="warn-shot">
+        <source srcset="../assets/zh-Hant/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/zh-Hant/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/zh-Hant/warning-light.webp" type="image/webp">
         <img src="../assets/zh-Hant/warning-light.png" width="820" height="552" alt="Swabbie 警告視窗：系統磁碟空間不足，並建議結束最耗記憶體的 App">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/zh-Hant/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/zh-Hant/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/zh-Hant/panel-light.webp" type="image/webp">
         <img src="../assets/zh-Hant/panel-light.png" width="640" height="780" alt="Swabbie 選單列面板：可用空間、置換，以及佔用最多記憶體的 App">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>空間不足或置換過大時，選單列圖像會變色。儀表板裡有詳細資訊和過去一小時的圖表。</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/zh-Hant/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/zh-Hant/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/zh-Hant/dashboard-light.webp" type="image/webp">
           <img src="../assets/zh-Hant/dashboard-light.png" width="2160" height="1020" alt="Swabbie 儀表板：系統磁碟、置換、記憶體和過去一小時的圖表" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>看清誰在吃記憶體</h3>
         <p>每個 App 的實際用量，包含它所有的程序與壓縮記憶體。耗用大的 App 可以直接從選單結束。</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/zh-Hant/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/zh-Hant/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/zh-Hant/panel-light.webp" type="image/webp">
           <img src="../assets/zh-Hant/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>桌面小工具</h3>
         <p>在桌面或通知中心查看可用空間、置換與記憶體。幾乎不耗資源。</p>
         <picture class="shot">
+          <source srcset="../assets/zh-Hant/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/zh-Hant/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/zh-Hant/widgets-light.webp" type="image/webp">
           <img src="../assets/zh-Hant/widgets-light.png" width="1568" height="880" alt="Swabbie 小工具：總覽、磁碟、記憶體和一小時圖表" loading="lazy">
         </picture>
       </div>

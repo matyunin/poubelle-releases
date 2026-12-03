@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie — 替你看好 Mac 的可用空间">
 <meta property="og:description" content="留意磁盘和交换，提前提醒，帮你释放空间。适用于 macOS 14 及更高版本。">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/zh-Hans/">
 <meta property="og:locale" content="zh_CN">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie macOS 版 — 版本发布" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">空间快不够了？Swabbie 会弹出窗口，并建议退出占用最多的 App。</p>
       <picture class="warn-shot">
+        <source srcset="../assets/zh-Hans/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/zh-Hans/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/zh-Hans/warning-light.webp" type="image/webp">
         <img src="../assets/zh-Hans/warning-light.png" width="820" height="552" alt="Swabbie 警告窗口：系统磁盘空间不足，并建议退出占用最多的 App">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/zh-Hans/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/zh-Hans/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/zh-Hans/panel-light.webp" type="image/webp">
         <img src="../assets/zh-Hans/panel-light.png" width="640" height="780" alt="Swabbie 菜单栏面板：可用空间、交换和占用内存最多的 App">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>可用空间不足或交换过大时，菜单栏图标会变色。仪表盘里有详细信息和过去一小时的图表。</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/zh-Hans/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/zh-Hans/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/zh-Hans/dashboard-light.webp" type="image/webp">
           <img src="../assets/zh-Hans/dashboard-light.png" width="2160" height="1020" alt="Swabbie 仪表盘：系统磁盘、交换、内存和过去一小时的图表" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>看清谁在吃内存</h3>
         <p>每个 App 的真实占用，包括它的所有进程和压缩内存。占用大的 App 可以直接从菜单退出。</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/zh-Hans/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/zh-Hans/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/zh-Hans/panel-light.webp" type="image/webp">
           <img src="../assets/zh-Hans/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>桌面小组件</h3>
         <p>在桌面或通知中心查看可用空间、交换和内存。几乎不占资源。</p>
         <picture class="shot">
+          <source srcset="../assets/zh-Hans/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/zh-Hans/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/zh-Hans/widgets-light.webp" type="image/webp">
           <img src="../assets/zh-Hans/widgets-light.png" width="1568" height="880" alt="Swabbie 小组件：概览、磁盘、内存和一小时图表" loading="lazy">
         </picture>
       </div>

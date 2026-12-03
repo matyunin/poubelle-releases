@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie — der freie Speicherplatz deines Mac im Blick">
 <meta property="og:description" content="Überwacht Festplatte und Swap, warnt früh und hilft, Speicherplatz freizugeben. Für macOS 14 und neuer.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/de/">
 <meta property="og:locale" content="de_DE">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie für macOS — Versionen" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Wird der Platz knapp, zeigt Swabbie ein Fenster und bietet an, die größte App zu beenden.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/de/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/de/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/de/warning-light.webp" type="image/webp">
         <img src="../assets/de/warning-light.png" width="820" height="582" alt="Warnfenster von Swabbie: Auf dem Startvolume wird der Platz knapp, mit dem Angebot, die größte App zu beenden">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/de/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/de/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/de/panel-light.webp" type="image/webp">
         <img src="../assets/de/panel-light.png" width="640" height="780" alt="Swabbie in der Menüleiste: freier Speicherplatz, Swap und die Apps mit dem größten Speicherbedarf">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>Das Symbol in der Menüleiste ändert die Farbe, wenn der Platz knapp wird oder der Swap zu stark wächst. Im Dashboard findest du Details und ein Diagramm der letzten Stunde.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/de/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/de/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/de/dashboard-light.webp" type="image/webp">
           <img src="../assets/de/dashboard-light.png" width="2160" height="1020" alt="Swabbie-Dashboard: Startvolume, Swap, Arbeitsspeicher und ein Diagramm der letzten Stunde" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Zeigt, was den Speicher frisst</h3>
         <p>Der echte Speicherbedarf jeder App – mit allen Prozessen und dem komprimierten Speicher. Eine speicherhungrige App beendest du direkt im Menü.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/de/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/de/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/de/panel-light.webp" type="image/webp">
           <img src="../assets/de/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Widgets für den Schreibtisch</h3>
         <p>Freier Speicherplatz, Swap und Speicher auf dem Schreibtisch oder in der Mitteilungszentrale. Sie brauchen kaum Ressourcen.</p>
         <picture class="shot">
+          <source srcset="../assets/de/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/de/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/de/widgets-light.webp" type="image/webp">
           <img src="../assets/de/widgets-light.png" width="1568" height="880" alt="Swabbie-Widgets: Übersicht, Festplatte, Speicher und ein Diagramm für eine Stunde" loading="lazy">
         </picture>
       </div>

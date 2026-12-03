@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Сборка сайта Swabbie из текстов site/content.<язык>.json и вёрстки site/template.html.
-Только стандартная библиотека Python. Контракт для авторов текстов — site/AGENTS.md.
+Только стандартная библиотека Python; для WebP-копий скриншотов — cwebp (brew install webp).
+Контракт для авторов текстов — site/AGENTS.md.
 
-  python3 site/build.py           — проверить все тексты и собрать сайт: /<язык>/index.html, /index.html, /sitemap.xml
-  python3 site/build.py --check   — только проверить, ничего не записывая
+  python3 site/build.py           — проверить все тексты и собрать сайт: /<язык>/index.html, /index.html, /sitemap.xml;
+                                    рядом с каждым скриншотом PNG — его WebP-копия (новая или обновлённая, если PNG свежее)
+  python3 site/build.py --check   — только проверить, ничего не записывая (WebP-копии должны уже быть)
   python3 site/build.py langs     — коды языков сайта по одному в строке (порядок — как в приложении)
 
 Код выхода 1 и список ошибок, если хоть один файл не прошёл проверку; тогда ничего не записывается.
 """
-import html, json, pathlib, re, struct, sys
+import concurrent.futures, html, json, os, pathlib, re, shutil, struct, subprocess, sys
 
 SITE = pathlib.Path(__file__).resolve().parent
 ROOT = SITE.parent
@@ -113,6 +115,58 @@ def png_size(path):
     return struct.unpack(">II", head[16:24])
 
 
+def webp_size(path):
+    """Ширина и высота WebP из заголовка: VP8X (с цветовым профилем), VP8L (без потерь) или VP8 (с потерями)."""
+    with open(path, "rb") as f:
+        head = f.read(30)
+    if head[:4] != b"RIFF" or head[8:12] != b"WEBP":
+        raise ValueError(f"{path}: не WebP")
+    chunk = head[12:16]
+    if chunk == b"VP8X":
+        return (int.from_bytes(head[24:27], "little") + 1, int.from_bytes(head[27:30], "little") + 1)
+    if chunk == b"VP8L":
+        bits = int.from_bytes(head[21:25], "little")
+        return ((bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1)
+    if chunk == b"VP8 ":
+        return tuple(int.from_bytes(head[i:i + 2], "little") & 0x3FFF for i in (26, 28))
+    raise ValueError(f"{path}: непонятный WebP ({chunk!r})")
+
+
+def encode_webp(png):
+    """WebP рядом с PNG. Без потерь — пиксель в пиксель и раза в три меньше PNG; с потерями (качество 90) берётся,
+    только если он хотя бы вдвое меньше: так выходит у кадров с градиентным фоном. Профиль Display P3 сохраняется,
+    иначе цвета поплывут."""
+    # Временные имена свои у каждого запуска, на место файл встаёт целиком: параллельные сборки не мешают друг другу.
+    webp = png.with_suffix(".webp")
+    lossless, lossy = (png.with_name(f".{png.stem}.{os.getpid()}.{kind}.webp") for kind in ("lossless", "lossy"))
+    try:
+        for out, opts in ((lossless, ["-lossless", "-z", "9"]), (lossy, ["-q", "90", "-m", "6", "-sharp_yuv"])):
+            r = subprocess.run(["cwebp", "-quiet", "-metadata", "icc", str(png), *opts, "-o", str(out)],
+                               capture_output=True, text=True)   # libpng шумит про iCCP — это безвредно
+            if r.returncode:
+                raise RuntimeError(f"cwebp {png}: {r.stderr.strip()}")
+        best = lossy if lossy.stat().st_size * 2 <= lossless.stat().st_size else lossless
+        best.replace(webp)
+    finally:
+        lossless.unlink(missing_ok=True)
+        lossy.unlink(missing_ok=True)
+    return webp
+
+
+def update_webp():
+    """Перекодирует в WebP скриншоты, у которых копии нет или она старше PNG."""
+    stale = [png for code in CODES for png in sorted((ROOT / "assets" / code).glob("*.png"))
+             if not png.with_suffix(".webp").exists() or png.with_suffix(".webp").stat().st_mtime < png.stat().st_mtime]
+    if not stale:
+        return
+    if not shutil.which("cwebp"):
+        warnings.append(f"нет cwebp (brew install webp) — не обновлено WebP-копий: {len(stale)}")
+        return
+    with concurrent.futures.ThreadPoolExecutor(os.cpu_count()) as pool:
+        list(pool.map(encode_webp, stale))
+    print(f"  WebP: обновлено {len(stale)}")
+
+
 def screenshot(lang, name, alt, errs, where):
     """Пара светлый/тёмный: assets/<язык>/<имя>-<тема>.png; если её нет — английская, затем любая другая
     (с предупреждением при сборке)."""
@@ -124,10 +178,18 @@ def screenshot(lang, name, alt, errs, where):
             w, h = png_size(files["light"])
             if png_size(files["dark"]) != (w, h):
                 errs.append(f"{where}: у assets/{folder}/{name}-light.png и -dark.png разные размеры")
-            return {"alt": alt, "light": f"../assets/{folder}/{name}-light.png",
-                    "dark": f"../assets/{folder}/{name}-dark.png", "width": w, "height": h}
+            for p in files.values():
+                webp = p.with_suffix(".webp")
+                if not webp.exists():
+                    errs.append(f"{where}: нет assets/{folder}/{webp.name} — запустите python3 site/build.py")
+                elif webp_size(webp) != (w, h):
+                    errs.append(f"{where}: assets/{folder}/{webp.name} не совпадает по размеру с PNG — "
+                                "удалите его и запустите python3 site/build.py")
+            base = f"../assets/{folder}/{name}"
+            return {"alt": alt, "light": f"{base}-light.png", "dark": f"{base}-dark.png",
+                    "light_webp": f"{base}-light.webp", "dark_webp": f"{base}-dark.webp", "width": w, "height": h}
     errs.append(f"{where}: нет assets/<язык>/{name}-light.png и -dark.png ни для одного языка")
-    return {"alt": alt, "light": "", "dark": "", "width": 0, "height": 0}
+    return {"alt": alt, "light": "", "dark": "", "light_webp": "", "dark_webp": "", "width": 0, "height": 0}
 
 
 # ---------- Шаблон: {{путь}} — текст (экранируется, \n → <br>), {{{путь}}} — готовый HTML,
@@ -247,8 +309,10 @@ def page_context(code, data, built, errs):
     }
 
 
-def redirect_page(built):
-    """Корень сайта: выбор языка — сохранённый на сайте, иначе по языкам браузера, иначе английский."""
+def redirect_page(built, meta):
+    """Корень сайта: выбор языка — сохранённый на сайте, иначе по языкам браузера, иначе английский.
+    meta — тексты исходного языка: по ним мессенджеры строят превью ссылки на swabbie.app."""
+    e = html.escape
     links = "\n".join(f'<li><a href="{c}/" hreflang="{c}" lang="{c}">{html.escape(n)}</a></li>'
                       for c, n, _ in LANGUAGES if c in built)
     alternates = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/">' for c in built)
@@ -258,8 +322,18 @@ def redirect_page(built):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Swabbie</title>
+<meta name="description" content="{e(meta["description"])}">
 <meta name="color-scheme" content="dark light">
-<link rel="icon" href="assets/favicon.png">
+<meta property="og:title" content="{e(meta["title"])}">
+<meta property="og:description" content="{e(meta["share_description"])}">
+<meta property="og:image" content="{BASE_URL}assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{BASE_URL}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 {alternates}
 <link rel="alternate" hreflang="x-default" href="{BASE_URL}">
 <script>
@@ -313,6 +387,8 @@ def main(argv):
         print("\n".join(CODES))
         return 0
     check = "--check" in argv
+    if not check:
+        update_webp()
     contents, errs = load_all()
     built = [c for c in CODES if c in contents]
     tree = parse((SITE / "template.html").read_text().replace("/*PICK_JS*/", PICK_JS))
@@ -338,7 +414,7 @@ def main(argv):
     for code, page in pages.items():
         (ROOT / code).mkdir(exist_ok=True)
         (ROOT / code / "index.html").write_text(page)
-    (ROOT / "index.html").write_text(redirect_page(built))
+    (ROOT / "index.html").write_text(redirect_page(built, contents[SOURCE]["meta"]))
     (ROOT / "sitemap.xml").write_text(sitemap(built))
     print(f"  сайт собран: {' '.join(built)}")
     return 0

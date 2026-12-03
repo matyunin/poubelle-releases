@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie — свободное место на Mac под присмотром">
 <meta property="og:description" content="Следит за диском и swap, предупреждает заранее и помогает освободить место. Для macOS 14 и новее.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/ru/">
 <meta property="og:locale" content="ru_RU">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie для macOS — версии" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Места мало — Swabbie сам покажет окно и предложит закрыть самую тяжёлую программу.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/ru/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/ru/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/ru/warning-light.webp" type="image/webp">
         <img src="../assets/ru/warning-light.png" width="820" height="582" alt="Окно предупреждения Swabbie: на системном диске мало места, предложение закрыть самую тяжёлую программу">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/ru/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/ru/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/ru/panel-light.webp" type="image/webp">
         <img src="../assets/ru/panel-light.png" width="640" height="780" alt="Панель Swabbie в строке меню: свободное место, swap и программы, которые занимают больше всего памяти">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>Значок в строке меню меняет цвет, когда места становится мало или swap разрастается. В дашборде — подробности и график за последний час.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/ru/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/ru/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/ru/dashboard-light.webp" type="image/webp">
           <img src="../assets/ru/dashboard-light.png" width="2160" height="1020" alt="Дашборд Swabbie: системный диск, swap, оперативная память и график за последний час" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Показывает, кто съедает память</h3>
         <p>Честный расход каждой программы — вместе со всеми её процессами и сжатой памятью. Закрыть тяжёлую программу можно прямо из меню.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/ru/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/ru/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/ru/panel-light.webp" type="image/webp">
           <img src="../assets/ru/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Виджеты для рабочего стола</h3>
         <p>Свободное место, swap и память — на рабочем столе или в Центре уведомлений. Почти не тратят ресурсы.</p>
         <picture class="shot">
+          <source srcset="../assets/ru/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/ru/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/ru/widgets-light.webp" type="image/webp">
           <img src="../assets/ru/widgets-light.png" width="1568" height="880" alt="Виджеты Swabbie: сводка, диск, память и график за час" loading="lazy">
         </picture>
       </div>

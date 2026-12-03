@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie – følg med på den ledige plassen på Macen">
 <meta property="og:description" content="Følger med på disk og swap, varsler tidlig og hjelper deg å frigjøre plass. For macOS 14 og nyere.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/nb/">
 <meta property="og:locale" content="nb_NO">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie for macOS – versjoner" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Begynner plassen å ta slutt? Swabbie viser et vindu og foreslår å avslutte den tyngste appen.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/nb/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/nb/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/nb/warning-light.webp" type="image/webp">
         <img src="../assets/nb/warning-light.png" width="820" height="552" alt="Advarselsvindu i Swabbie: lite plass igjen på systemdisken og et forslag om å avslutte den tyngste appen">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/nb/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/nb/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/nb/panel-light.webp" type="image/webp">
         <img src="../assets/nb/panel-light.png" width="640" height="780" alt="Swabbie-panelet i menylinjen: ledig plass, swap og appene som bruker mest minne">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>Symbolet i menylinjen skifter farge når plassen blir knapp eller swap blir for stor. Dashbordet viser detaljene og et diagram over den siste timen.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/nb/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/nb/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/nb/dashboard-light.webp" type="image/webp">
           <img src="../assets/nb/dashboard-light.png" width="2160" height="1020" alt="Swabbie-dashbordet: systemdisk, swap, minne og et diagram over den siste timen" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Viser hva som sluker minnet</h3>
         <p>Det faktiske forbruket til hver app – med alle prosessene og det komprimerte minnet. Avslutt en tung app rett fra menyen.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/nb/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/nb/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/nb/panel-light.webp" type="image/webp">
           <img src="../assets/nb/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Widgeter for skrivebordet</h3>
         <p>Ledig plass, swap og minne på skrivebordet eller i Varslingssenter. De bruker nesten ingen ressurser.</p>
         <picture class="shot">
+          <source srcset="../assets/nb/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/nb/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/nb/widgets-light.webp" type="image/webp">
           <img src="../assets/nb/widgets-light.png" width="1568" height="880" alt="Swabbie-widgeter: oversikt, disk, minne og et diagram over én time" loading="lazy">
         </picture>
       </div>

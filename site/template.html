@@ -15,11 +15,15 @@
 {{{alternates}}}
 <meta property="og:title" content="{{meta.title}}">
 <meta property="og:description" content="{{meta.share_description}}">
-<meta property="og:image" content="{{base_url}}assets/icon.png">
+<meta property="og:image" content="{{base_url}}assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{url}}">
 <meta property="og:locale" content="{{og_locale}}">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="{{meta.feed_title}}" href="../macos/feed.xml">
 <style>
 :root {
@@ -412,11 +416,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">{{stage.caption}}</p>
       <picture class="warn-shot">
+        <source srcset="{{shots.warning.dark_webp}}" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="{{shots.warning.dark}}" media="(prefers-color-scheme: dark)">
+        <source srcset="{{shots.warning.light_webp}}" type="image/webp">
         <img src="{{shots.warning.light}}" width="{{shots.warning.width}}" height="{{shots.warning.height}}" alt="{{shots.warning.alt}}">
       </picture>
       <picture class="panel-shot">
+        <source srcset="{{shots.panel.dark_webp}}" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="{{shots.panel.dark}}" media="(prefers-color-scheme: dark)">
+        <source srcset="{{shots.panel.light_webp}}" type="image/webp">
         <img src="{{shots.panel.light}}" width="{{shots.panel.width}}" height="{{shots.panel.height}}" alt="{{shots.panel.alt}}">
       </picture>
     </div>
@@ -453,7 +461,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>{{features.overview.text}}</p>
         </div>
         <picture class="shot">
+          <source srcset="{{shots.dashboard.dark_webp}}" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="{{shots.dashboard.dark}}" media="(prefers-color-scheme: dark)">
+          <source srcset="{{shots.dashboard.light_webp}}" type="image/webp">
           <img src="{{shots.dashboard.light}}" width="{{shots.dashboard.width}}" height="{{shots.dashboard.height}}" alt="{{shots.dashboard.alt}}" loading="lazy">
         </picture>
       </div>
@@ -477,7 +487,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>{{features.memory.title}}</h3>
         <p>{{features.memory.text}}</p>
         <picture class="shot shot-narrow">
+          <source srcset="{{shots.panel.dark_webp}}" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="{{shots.panel.dark}}" media="(prefers-color-scheme: dark)">
+          <source srcset="{{shots.panel.light_webp}}" type="image/webp">
           <img src="{{shots.panel.light}}" width="{{shots.panel.width}}" height="{{shots.panel.height}}" alt="" loading="lazy">
         </picture>
       </div>
@@ -487,7 +499,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>{{features.widgets.title}}</h3>
         <p>{{features.widgets.text}}</p>
         <picture class="shot">
+          <source srcset="{{shots.widgets.dark_webp}}" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="{{shots.widgets.dark}}" media="(prefers-color-scheme: dark)">
+          <source srcset="{{shots.widgets.light_webp}}" type="image/webp">
           <img src="{{shots.widgets.light}}" width="{{shots.widgets.width}}" height="{{shots.widgets.height}}" alt="{{shots.widgets.alt}}" loading="lazy">
         </picture>
       </div>

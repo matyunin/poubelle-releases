@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie – volné místo na Macu pod dohledem">
 <meta property="og:description" content="Hlídá disk a odkládací prostor, varuje s předstihem a pomáhá uvolnit místo. Pro macOS 14 a novější.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/cs/">
 <meta property="og:locale" content="cs_CZ">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie pro macOS – verze" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Dochází místo? Swabbie zobrazí okno a nabídne ukončení nejnáročnější aplikace.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/cs/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/cs/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/cs/warning-light.webp" type="image/webp">
         <img src="../assets/cs/warning-light.png" width="820" height="552" alt="Okno s varováním Swabbie: na systémovém disku dochází místo, s nabídkou ukončit nejnáročnější aplikaci">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/cs/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/cs/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/cs/panel-light.webp" type="image/webp">
         <img src="../assets/cs/panel-light.png" width="640" height="780" alt="Panel Swabbie v řádku nabídek: volné místo, odkládací prostor a aplikace, které spotřebují nejvíc paměti">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>Ikona v řádku nabídek změní barvu, když dochází místo nebo odkládací prostor příliš naroste. V přehledu najdete podrobnosti a graf za poslední hodinu.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/cs/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/cs/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/cs/dashboard-light.webp" type="image/webp">
           <img src="../assets/cs/dashboard-light.png" width="2160" height="1020" alt="Přehled Swabbie: systémový disk, odkládací prostor, paměť a graf za poslední hodinu" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Ukáže, co ujídá paměť</h3>
         <p>Skutečná spotřeba každé aplikace – včetně všech jejích procesů a komprimované paměti. Náročnou aplikaci ukončíte přímo z nabídky.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/cs/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/cs/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/cs/panel-light.webp" type="image/webp">
           <img src="../assets/cs/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Widgety na plochu</h3>
         <p>Volné místo, odkládací prostor a paměť na ploše nebo v Oznamovacím centru. Systém skoro nezatěžují.</p>
         <picture class="shot">
+          <source srcset="../assets/cs/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/cs/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/cs/widgets-light.webp" type="image/webp">
           <img src="../assets/cs/widgets-light.png" width="1568" height="880" alt="Widgety Swabbie: souhrn, disk, paměť a graf za hodinu" loading="lazy">
         </picture>
       </div>

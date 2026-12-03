@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie — Macの空き容量を見守るアプリ">
 <meta property="og:description" content="ディスクとスワップを見守り、早めに知らせて、空き容量の確保を手伝います。macOS 14以降に対応。">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/ja/">
 <meta property="og:locale" content="ja_JP">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="macOS版Swabbie — リリース" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">空き容量が足りなくなると、Swabbieがウインドウを表示して、メモリ使用量が最も多いアプリの終了を提案します。</p>
       <picture class="warn-shot">
+        <source srcset="../assets/ja/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/ja/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/ja/warning-light.webp" type="image/webp">
         <img src="../assets/ja/warning-light.png" width="820" height="582" alt="Swabbieの警告ウインドウ：システムディスクの空き容量が少なく、メモリ使用量が最も多いアプリの終了を提案している">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/ja/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/ja/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/ja/panel-light.webp" type="image/webp">
         <img src="../assets/ja/panel-light.png" width="640" height="780" alt="Swabbieのメニューバーパネル：空き容量、スワップ、メモリ使用量の多いアプリ">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>空き容量が少なくなったりスワップが増えすぎたりすると、メニューバーのアイコンの色が変わります。ダッシュボードでは詳細と過去1時間のグラフを確認できます。</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/ja/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/ja/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/ja/dashboard-light.webp" type="image/webp">
           <img src="../assets/ja/dashboard-light.png" width="2160" height="1020" alt="Swabbieのダッシュボード：システムディスク、スワップ、メモリ、過去1時間のグラフ" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>メモリを食っているアプリがわかる</h3>
         <p>各アプリの実際の使用量を、すべてのプロセスと圧縮メモリを含めて表示します。重いアプリはメニューから直接終了できます。</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/ja/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/ja/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/ja/panel-light.webp" type="image/webp">
           <img src="../assets/ja/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>デスクトップウィジェット</h3>
         <p>空き容量、スワップ、メモリをデスクトップや通知センターに表示。リソースはほとんど使いません。</p>
         <picture class="shot">
+          <source srcset="../assets/ja/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/ja/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/ja/widgets-light.webp" type="image/webp">
           <img src="../assets/ja/widgets-light.png" width="1568" height="880" alt="Swabbieのウィジェット：概要、ディスク、メモリ、1時間のグラフ" loading="lazy">
         </picture>
       </div>

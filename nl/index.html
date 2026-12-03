@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie — houd de vrije ruimte op je Mac in de gaten">
 <meta property="og:description" content="Bewaakt je schijf en swap, waarschuwt vroeg en helpt je ruimte vrij te maken. Voor macOS 14 en nieuwer.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/nl/">
 <meta property="og:locale" content="nl_NL">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie voor macOS — versies" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Raakt de ruimte op? Swabbie toont een venster en biedt aan de zwaarste app te stoppen.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/nl/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/nl/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/nl/warning-light.webp" type="image/webp">
         <img src="../assets/nl/warning-light.png" width="820" height="552" alt="Waarschuwingsvenster van Swabbie: weinig ruimte op de systeemschijf, met het aanbod de zwaarste app te stoppen">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/nl/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/nl/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/nl/panel-light.webp" type="image/webp">
         <img src="../assets/nl/panel-light.png" width="640" height="780" alt="Swabbie-paneel in de menubalk: vrije ruimte, swap en de apps die het meeste geheugen gebruiken">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>Het symbool in de menubalk verandert van kleur als de ruimte krap wordt of swap te groot wordt. Het dashboard toont de details en een grafiek van het afgelopen uur.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/nl/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/nl/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/nl/dashboard-light.webp" type="image/webp">
           <img src="../assets/nl/dashboard-light.png" width="2160" height="1020" alt="Swabbie-dashboard: systeemschijf, swap, geheugen en een grafiek van het afgelopen uur" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Laat zien wat geheugen opslokt</h3>
         <p>Het echte gebruik van elke app — inclusief al zijn processen en gecomprimeerd geheugen. Stop een zware app direct vanuit het menu.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/nl/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/nl/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/nl/panel-light.webp" type="image/webp">
           <img src="../assets/nl/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Widgets voor je bureaublad</h3>
         <p>Vrije ruimte, swap en geheugen op je bureaublad of in het berichtencentrum. Ze gebruiken nauwelijks systeembronnen.</p>
         <picture class="shot">
+          <source srcset="../assets/nl/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/nl/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/nl/widgets-light.webp" type="image/webp">
           <img src="../assets/nl/widgets-light.png" width="1568" height="880" alt="Swabbie-widgets: overzicht, schijf, geheugen en een grafiek van een uur" loading="lazy">
         </picture>
       </div>

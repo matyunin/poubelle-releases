@@ -43,11 +43,15 @@
 <link rel="alternate" hreflang="x-default" href="https://swabbie.app/">
 <meta property="og:title" content="Swabbie — keep an eye on your Mac’s free space">
 <meta property="og:description" content="Watches your disk and swap, warns you early and helps you free up space. For macOS 14 and later.">
-<meta property="og:image" content="https://swabbie.app/assets/icon.png">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://swabbie.app/en/">
 <meta property="og:locale" content="en_US">
-<link rel="icon" href="../assets/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Swabbie for macOS — releases" href="../macos/feed.xml">
 <style>
 :root {
@@ -467,11 +471,15 @@ footer .lang-list a[aria-current] { color: var(--text); }
       </div>
       <p class="desk-caption">Running low on space? Swabbie shows a window and offers to quit the heaviest app.</p>
       <picture class="warn-shot">
+        <source srcset="../assets/en/warning-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/en/warning-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/en/warning-light.webp" type="image/webp">
         <img src="../assets/en/warning-light.png" width="820" height="552" alt="Swabbie warning window: the system disk is low on space, with an offer to quit the heaviest app">
       </picture>
       <picture class="panel-shot">
+        <source srcset="../assets/en/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
         <source srcset="../assets/en/panel-dark.png" media="(prefers-color-scheme: dark)">
+        <source srcset="../assets/en/panel-light.webp" type="image/webp">
         <img src="../assets/en/panel-light.png" width="640" height="780" alt="Swabbie menu bar panel: free space, swap and the apps using the most memory">
       </picture>
     </div>
@@ -510,7 +518,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
           <p>The menu bar icon changes color when space runs low or swap grows too large. The dashboard has the details and a chart for the last hour.</p>
         </div>
         <picture class="shot">
+          <source srcset="../assets/en/dashboard-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/en/dashboard-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/en/dashboard-light.webp" type="image/webp">
           <img src="../assets/en/dashboard-light.png" width="2160" height="1020" alt="Swabbie dashboard: system disk, swap, memory and a chart for the last hour" loading="lazy">
         </picture>
       </div>
@@ -537,7 +547,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Shows what’s eating memory</h3>
         <p>The real footprint of each app — all its processes and compressed memory included. Quit a heavy app right from the menu.</p>
         <picture class="shot shot-narrow">
+          <source srcset="../assets/en/panel-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/en/panel-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/en/panel-light.webp" type="image/webp">
           <img src="../assets/en/panel-light.png" width="640" height="780" alt="" loading="lazy">
         </picture>
       </div>
@@ -547,7 +559,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
         <h3>Desktop widgets</h3>
         <p>Free space, swap and memory on your desktop or in Notification Center. They barely use any resources.</p>
         <picture class="shot">
+          <source srcset="../assets/en/widgets-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
           <source srcset="../assets/en/widgets-dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="../assets/en/widgets-light.webp" type="image/webp">
           <img src="../assets/en/widgets-light.png" width="1568" height="880" alt="Swabbie widgets: overview, disk, memory and a one-hour chart" loading="lazy">
         </picture>
       </div>
