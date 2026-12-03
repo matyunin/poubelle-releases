@@ -585,8 +585,8 @@ footer .lang-list a[aria-current] { color: var(--text); }
       <h2>1분이면 준비 끝</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h3>다운로드</h3><p>‘다운로드’ 버튼으로 앱 압축 파일을 받은 다음, 이중 클릭해 엽니다.</p></div>
-      <div class="step reveal"><h3>응용 프로그램으로 드래그</h3><p>Swabbie.app을 응용 프로그램 폴더로 옮기세요. 그래야 로그인 시 실행과 업데이트가 작동합니다.</p></div>
+      <div class="step reveal"><h3>다운로드</h3><p>‘다운로드’ 버튼으로 설치 파일을 받은 다음, 이중 클릭해 엽니다.</p></div>
+      <div class="step reveal"><h3>응용 프로그램으로 드래그</h3><p>열린 윈도우에서 Swabbie를 응용 프로그램으로 드래그하세요. 그래야 로그인 시 실행과 업데이트가 작동합니다. 그냥 열어도 됩니다. Swabbie가 직접 이동을 제안하고 이전 버전을 대체합니다.</p></div>
       <div class="step reveal"><h3>실행</h3><p>메뉴 막대 오른쪽에 디스크 아이콘이 나타납니다. 클릭하면 모든 것을 한눈에 파악할 수 있습니다.</p></div>
       
     </div>
@@ -695,7 +695,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
   // Последняя версия и история — из той же ленты, по которой обновляется приложение.
   // Описание — на языке страницы (<description xml:lang>), иначе английское.
+  // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
   const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
+  const SW = "https://swabbie.app/xml/feed";
   const one = new Intl.NumberFormat(L, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const fmtSize = (b) => b >= 1048576 ? fill(S.size_mb, { n: one.format(b / 1048576) }) : fill(S.size_kb, { n: num.format(Math.round(b / 1024)) });
   const notesFor = (it) => {
@@ -710,7 +712,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");
       const items = [...xml.getElementsByTagName("item")].map((it) => {
-        const enc = it.getElementsByTagName("enclosure")[0];
+        const enc = it.getElementsByTagNameNS(SW, "dmg")[0] || it.getElementsByTagName("enclosure")[0];
         const v = it.getElementsByTagNameNS(SP, "shortVersionString")[0];
         return {
           version: v ? v.textContent.trim() : it.getElementsByTagName("title")[0]?.textContent,

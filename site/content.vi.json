@@ -91,8 +91,8 @@
     "eyebrow": "Cài đặt",
     "title": "Sẵn sàng trong một phút",
     "steps": [
-      { "title": "Tải về", "text": "Tải tệp nén của ứng dụng bằng nút Tải về. Bấm đúp để mở." },
-      { "title": "Kéo vào Ứng dụng", "text": "Di chuyển Swabbie.app vào thư mục Ứng dụng để tính năng mở khi đăng nhập và cập nhật hoạt động." },
+      { "title": "Tải về", "text": "Tải trình cài đặt bằng nút Tải về. Bấm đúp để mở." },
+      { "title": "Kéo vào Ứng dụng", "text": "Trong cửa sổ vừa mở, kéo Swabbie vào Ứng dụng để tính năng mở khi đăng nhập và cập nhật hoạt động. Hoặc chỉ cần mở ứng dụng: Swabbie sẽ tự đề nghị chuyển vào đó và thay thế phiên bản cũ." },
       { "title": "Mở ứng dụng", "text": "Biểu tượng ổ đĩa xuất hiện ở bên phải thanh menu. Bấm vào đó — và mọi thứ nằm trong tầm kiểm soát." }
     ],
     "note": "Ứng dụng được Apple ký và công chứng nên mở ra mà không có cảnh báo. Yêu cầu macOS 14 Sonoma trở lên."

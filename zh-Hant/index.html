@@ -585,8 +585,8 @@ footer .lang-list a[aria-current] { color: var(--text); }
       <h2>一分鐘就搞定</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h3>下載</h3><p>按一下「下載」按鈕取得 App 壓縮檔，再點兩下打開它。</p></div>
-      <div class="step reveal"><h3>拖到「應用程式」</h3><p>將 Swabbie.app 移到「應用程式」檔案夾，登入時打開與更新功能才能正常運作。</p></div>
+      <div class="step reveal"><h3>下載</h3><p>按一下「下載」按鈕取得安裝程式，再點兩下打開它。</p></div>
+      <div class="step reveal"><h3>拖到「應用程式」</h3><p>在打開的視窗中將 Swabbie 拖到「應用程式」，登入時打開與更新功能才能正常運作。也可以直接打開它：Swabbie 會主動提議移到那裡，並取代舊版本。</p></div>
       <div class="step reveal"><h3>打開它</h3><p>選單列右側會出現一個磁碟圖像。按一下它，一切就在你的掌握之中。</p></div>
       
     </div>
@@ -695,7 +695,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
   // Последняя версия и история — из той же ленты, по которой обновляется приложение.
   // Описание — на языке страницы (<description xml:lang>), иначе английское.
+  // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
   const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
+  const SW = "https://swabbie.app/xml/feed";
   const one = new Intl.NumberFormat(L, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const fmtSize = (b) => b >= 1048576 ? fill(S.size_mb, { n: one.format(b / 1048576) }) : fill(S.size_kb, { n: num.format(Math.round(b / 1024)) });
   const notesFor = (it) => {
@@ -710,7 +712,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");
       const items = [...xml.getElementsByTagName("item")].map((it) => {
-        const enc = it.getElementsByTagName("enclosure")[0];
+        const enc = it.getElementsByTagNameNS(SW, "dmg")[0] || it.getElementsByTagName("enclosure")[0];
         const v = it.getElementsByTagNameNS(SP, "shortVersionString")[0];
         return {
           version: v ? v.textContent.trim() : it.getElementsByTagName("title")[0]?.textContent,

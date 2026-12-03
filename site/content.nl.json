@@ -91,8 +91,8 @@
     "eyebrow": "Installeren",
     "title": "Binnen een minuut klaar",
     "steps": [
-      { "title": "Download", "text": "Download het archief met de app via de knop ‘Download’. Dubbelklik erop om het te openen." },
-      { "title": "Sleep naar Apps", "text": "Zet Swabbie.app in de map Apps, zodat openen bij inloggen en updates werken." },
+      { "title": "Download", "text": "Download het installatieprogramma via de knop ‘Download’. Dubbelklik erop om het te openen." },
+      { "title": "Sleep naar Apps", "text": "Sleep Swabbie in het venster dat opent naar Apps, zodat openen bij inloggen en updates werken. Of open het gewoon: Swabbie biedt zelf aan om daarheen te gaan en vervangt een oudere versie." },
       { "title": "Open het", "text": "Rechts in de menubalk verschijnt een schijfsymbool. Klik erop — en je hebt alles onder controle." }
     ],
     "note": "De app is ondertekend en genotariseerd door Apple, dus hij opent zonder waarschuwingen. Vereist macOS 14 Sonoma of nieuwer."

@@ -585,8 +585,8 @@ footer .lang-list a[aria-current] { color: var(--text); }
       <h2>一分钟就好</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h3>下载</h3><p>点按“下载”按钮获取 App 压缩包，连按两下打开它。</p></div>
-      <div class="step reveal"><h3>拖到“应用程序”</h3><p>把 Swabbie.app 移到“应用程序”文件夹，这样登录时打开和更新才能正常工作。</p></div>
+      <div class="step reveal"><h3>下载</h3><p>点按“下载”按钮获取安装器，连按两下打开它。</p></div>
+      <div class="step reveal"><h3>拖到“应用程序”</h3><p>在打开的窗口中把 Swabbie 拖到“应用程序”，这样登录时打开和更新才能正常工作。也可以直接打开它：Swabbie 会主动提出移到那里，并替换旧版本。</p></div>
       <div class="step reveal"><h3>打开它</h3><p>菜单栏右侧会出现一个磁盘图标。点按它，一切就在你的掌握之中。</p></div>
       
     </div>
@@ -695,7 +695,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
   // Последняя версия и история — из той же ленты, по которой обновляется приложение.
   // Описание — на языке страницы (<description xml:lang>), иначе английское.
+  // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
   const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
+  const SW = "https://swabbie.app/xml/feed";
   const one = new Intl.NumberFormat(L, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const fmtSize = (b) => b >= 1048576 ? fill(S.size_mb, { n: one.format(b / 1048576) }) : fill(S.size_kb, { n: num.format(Math.round(b / 1024)) });
   const notesFor = (it) => {
@@ -710,7 +712,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");
       const items = [...xml.getElementsByTagName("item")].map((it) => {
-        const enc = it.getElementsByTagName("enclosure")[0];
+        const enc = it.getElementsByTagNameNS(SW, "dmg")[0] || it.getElementsByTagName("enclosure")[0];
         const v = it.getElementsByTagNameNS(SP, "shortVersionString")[0];
         return {
           version: v ? v.textContent.trim() : it.getElementsByTagName("title")[0]?.textContent,

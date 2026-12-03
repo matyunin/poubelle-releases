@@ -91,8 +91,8 @@
     "eyebrow": "Installation",
     "title": "Klar på et minut",
     "steps": [
-      { "title": "Hent", "text": "Hent arkivet med appen med knappen Hent. Dobbeltklik for at åbne det." },
-      { "title": "Træk til Apps", "text": "Flyt Swabbie.app til mappen Apps, så Åbn ved login og opdateringer virker." },
+      { "title": "Hent", "text": "Hent installationsprogrammet med knappen Hent. Dobbeltklik for at åbne det." },
+      { "title": "Træk til Apps", "text": "Træk Swabbie til Apps i det vindue, der åbnes, så Åbn ved login og opdateringer virker. Eller åbn bare appen: Swabbie tilbyder selv at flytte derhen og erstatter en ældre version." },
       { "title": "Åbn den", "text": "Et disksymbol vises yderst til højre i menulinjen. Klik på det – og du har styr på det hele." }
     ],
     "note": "Appen er signeret og notariseret af Apple, så den åbner uden advarsler. Kræver macOS 14 Sonoma eller nyere."

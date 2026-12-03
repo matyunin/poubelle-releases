@@ -91,8 +91,8 @@
     "eyebrow": "Instal",
     "title": "Siap dalam semenit",
     "steps": [
-      { "title": "Unduh", "text": "Dapatkan arsip app dengan tombol Unduh. Klik dua kali untuk membukanya." },
-      { "title": "Seret ke Aplikasi", "text": "Pindahkan Swabbie.app ke folder Aplikasi agar fitur buka saat masuk dan pembaruan berfungsi." },
+      { "title": "Unduh", "text": "Dapatkan penginstal dengan tombol Unduh. Klik dua kali untuk membukanya." },
+      { "title": "Seret ke Aplikasi", "text": "Di jendela yang terbuka, seret Swabbie ke Aplikasi agar fitur buka saat masuk dan pembaruan berfungsi. Atau cukup buka app-nya: Swabbie akan menawarkan untuk pindah ke sana sendiri dan mengganti versi lama." },
       { "title": "Buka", "text": "Ikon disk muncul di sisi kanan bar menu. Klik ikon itu — dan semuanya terkendali." }
     ],
     "note": "App ini ditandatangani dan dinotarisasi oleh Apple, jadi terbuka tanpa peringatan. Memerlukan macOS 14 Sonoma atau yang lebih baru."

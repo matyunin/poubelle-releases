@@ -91,8 +91,8 @@
     "eyebrow": "Installering",
     "title": "Klar på et minutt",
     "steps": [
-      { "title": "Last ned", "text": "Last ned arkivet med appen med knappen Last ned. Dobbeltklikk for å åpne det." },
-      { "title": "Flytt til Apper", "text": "Flytt Swabbie.app til Apper-mappen, slik at åpning ved pålogging og oppdateringer fungerer." },
+      { "title": "Last ned", "text": "Last ned installeringsprogrammet med knappen Last ned. Dobbeltklikk for å åpne det." },
+      { "title": "Flytt til Apper", "text": "Dra Swabbie til Apper i vinduet som åpnes, slik at åpning ved pålogging og oppdateringer fungerer. Eller bare åpne appen: Swabbie tilbyr selv å flytte seg dit og erstatter en eldre versjon." },
       { "title": "Åpne den", "text": "Et disksymbol dukker opp til høyre i menylinjen. Klikk på det – så har du kontrollen." }
     ],
     "note": "Appen er signert og notarisert av Apple, så den åpnes uten advarsler. Krever macOS 14 Sonoma eller nyere."

@@ -585,8 +585,8 @@ footer .lang-list a[aria-current] { color: var(--text); }
       <h2>Hotovo za minutu</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h3>Stáhněte</h3><p>Tlačítkem „Stáhnout“ získáte archiv s aplikací. Otevřete ho dvojím kliknutím.</p></div>
-      <div class="step reveal"><h3>Přetáhněte do Aplikací</h3><p>Přesuňte Swabbie.app do složky Aplikace, aby fungovalo spouštění při přihlášení a aktualizace.</p></div>
+      <div class="step reveal"><h3>Stáhněte</h3><p>Tlačítkem „Stáhnout“ získáte instalační obraz. Otevřete ho dvojím kliknutím.</p></div>
+      <div class="step reveal"><h3>Přetáhněte do Aplikací</h3><p>V okně, které se otevře, přetáhněte Swabbie na Aplikace, aby fungovalo spouštění při přihlášení a aktualizace. Nebo ji prostě otevřete: Swabbie sama nabídne přesun a nahradí starší verzi.</p></div>
       <div class="step reveal"><h3>Otevřete</h3><p>Vpravo v řádku nabídek se objeví ikona disku. Klikněte na ni – a máte vše pod kontrolou.</p></div>
       
     </div>
@@ -695,7 +695,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
   // Последняя версия и история — из той же ленты, по которой обновляется приложение.
   // Описание — на языке страницы (<description xml:lang>), иначе английское.
+  // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
   const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
+  const SW = "https://swabbie.app/xml/feed";
   const one = new Intl.NumberFormat(L, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const fmtSize = (b) => b >= 1048576 ? fill(S.size_mb, { n: one.format(b / 1048576) }) : fill(S.size_kb, { n: num.format(Math.round(b / 1024)) });
   const notesFor = (it) => {
@@ -710,7 +712,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");
       const items = [...xml.getElementsByTagName("item")].map((it) => {
-        const enc = it.getElementsByTagName("enclosure")[0];
+        const enc = it.getElementsByTagNameNS(SW, "dmg")[0] || it.getElementsByTagName("enclosure")[0];
         const v = it.getElementsByTagNameNS(SP, "shortVersionString")[0];
         return {
           version: v ? v.textContent.trim() : it.getElementsByTagName("title")[0]?.textContent,

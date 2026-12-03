@@ -91,8 +91,8 @@
     "eyebrow": "Installera",
     "title": "Klart på en minut",
     "steps": [
-      { "title": "Hämta", "text": "Hämta arkivet med appen med knappen Hämta. Dubbelklicka för att öppna det." },
-      { "title": "Dra till Appar", "text": "Flytta Swabbie.app till mappen Appar så att Öppna vid inloggning och uppdateringar fungerar." },
+      { "title": "Hämta", "text": "Hämta installationsprogrammet med knappen Hämta. Dubbelklicka för att öppna det." },
+      { "title": "Dra till Appar", "text": "I fönstret som öppnas drar du Swabbie till Appar så att Öppna vid inloggning och uppdateringar fungerar. Eller öppna bara appen: Swabbie erbjuder sig att flytta dit själv och ersätter en äldre version." },
       { "title": "Öppna", "text": "En skivsymbol visas till höger i menyraden. Klicka på den – så har du kontrollen." }
     ],
     "note": "Appen är signerad och notariserad av Apple och öppnas utan varningar. Kräver macOS 14 Sonoma eller senare."

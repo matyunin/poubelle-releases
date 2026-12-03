@@ -91,8 +91,8 @@
     "eyebrow": "Installation",
     "title": "Prêt en une minute",
     "steps": [
-      { "title": "Téléchargez", "text": "Récupérez l’archive de l’app avec le bouton Télécharger. Double-cliquez dessus pour l’ouvrir." },
-      { "title": "Glissez dans Applications", "text": "Déplacez Swabbie.app dans le dossier Applications pour que l’ouverture à la connexion et les mises à jour fonctionnent." },
+      { "title": "Téléchargez", "text": "Récupérez le programme d’installation avec le bouton Télécharger. Double-cliquez dessus pour l’ouvrir." },
+      { "title": "Glissez dans Applications", "text": "Dans la fenêtre qui s’ouvre, glissez Swabbie sur Applications pour que l’ouverture à la connexion et les mises à jour fonctionnent. Ou ouvrez-la simplement : Swabbie proposera de s’y déplacer et remplacera une version plus ancienne." },
       { "title": "Ouvrez-la", "text": "Une icône de disque apparaît à droite de la barre des menus. Cliquez dessus, et vous avez la main." }
     ],
     "note": "L’app est signée et notarisée par Apple : elle s’ouvre sans avertissement. Nécessite macOS 14 Sonoma ou ultérieur."

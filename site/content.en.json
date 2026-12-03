@@ -91,8 +91,8 @@
     "eyebrow": "Install",
     "title": "Ready in a minute",
     "steps": [
-      { "title": "Download", "text": "Get the app archive with the Download button. Double-click to open it." },
-      { "title": "Drag to Applications", "text": "Move Swabbie.app to the Applications folder, so that launch at login and updates work." },
+      { "title": "Download", "text": "Get the installer with the Download button and double-click it." },
+      { "title": "Drag to Applications", "text": "In the window that opens, drag Swabbie onto Applications, so that launch at login and updates work. Or just open it: Swabbie will offer to move there itself and replace an older version." },
       { "title": "Open it", "text": "A disk icon appears on the right of the menu bar. Click it — and you’re in control." }
     ],
     "note": "The app is signed and notarized by Apple, so it opens without warnings. Requires macOS 14 Sonoma or later."

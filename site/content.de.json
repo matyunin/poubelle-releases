@@ -91,8 +91,8 @@
     "eyebrow": "Installation",
     "title": "In einer Minute startklar",
     "steps": [
-      { "title": "Herunterladen", "text": "Lade das Archiv mit der App über die Taste „Herunterladen“. Öffne es per Doppelklick." },
-      { "title": "In „Programme“ ziehen", "text": "Bewege Swabbie.app in den Ordner „Programme“, damit der Start beim Anmelden und die Updates funktionieren." },
+      { "title": "Herunterladen", "text": "Lade das Installationsprogramm über die Taste „Herunterladen“. Öffne es per Doppelklick." },
+      { "title": "In „Programme“ ziehen", "text": "Ziehe Swabbie im geöffneten Fenster auf „Programme“, damit der Start beim Anmelden und die Updates funktionieren. Oder öffne es einfach: Swabbie bietet selbst an, sich dorthin zu bewegen, und ersetzt eine ältere Version." },
       { "title": "Öffnen", "text": "Rechts in der Menüleiste erscheint ein Festplattensymbol. Klicke darauf – und du hast alles im Griff." }
     ],
     "note": "Die App ist von Apple signiert und notarisiert und öffnet sich daher ohne Warnungen. Erfordert macOS 14 Sonoma oder neuer."

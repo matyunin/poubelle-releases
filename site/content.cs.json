@@ -91,8 +91,8 @@
     "eyebrow": "Instalace",
     "title": "Hotovo za minutu",
     "steps": [
-      { "title": "Stáhněte", "text": "Tlačítkem „Stáhnout“ získáte archiv s aplikací. Otevřete ho dvojím kliknutím." },
-      { "title": "Přetáhněte do Aplikací", "text": "Přesuňte Swabbie.app do složky Aplikace, aby fungovalo spouštění při přihlášení a aktualizace." },
+      { "title": "Stáhněte", "text": "Tlačítkem „Stáhnout“ získáte instalační obraz. Otevřete ho dvojím kliknutím." },
+      { "title": "Přetáhněte do Aplikací", "text": "V okně, které se otevře, přetáhněte Swabbie na Aplikace, aby fungovalo spouštění při přihlášení a aktualizace. Nebo ji prostě otevřete: Swabbie sama nabídne přesun a nahradí starší verzi." },
       { "title": "Otevřete", "text": "Vpravo v řádku nabídek se objeví ikona disku. Klikněte na ni – a máte vše pod kontrolou." }
     ],
     "note": "Aplikace je podepsaná a ověřená společností Apple, takže se otevře bez varování. Vyžaduje macOS 14 Sonoma nebo novější."

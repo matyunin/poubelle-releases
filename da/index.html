@@ -585,8 +585,8 @@ footer .lang-list a[aria-current] { color: var(--text); }
       <h2>Klar på et minut</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h3>Hent</h3><p>Hent arkivet med appen med knappen Hent. Dobbeltklik for at åbne det.</p></div>
-      <div class="step reveal"><h3>Træk til Apps</h3><p>Flyt Swabbie.app til mappen Apps, så Åbn ved login og opdateringer virker.</p></div>
+      <div class="step reveal"><h3>Hent</h3><p>Hent installationsprogrammet med knappen Hent. Dobbeltklik for at åbne det.</p></div>
+      <div class="step reveal"><h3>Træk til Apps</h3><p>Træk Swabbie til Apps i det vindue, der åbnes, så Åbn ved login og opdateringer virker. Eller åbn bare appen: Swabbie tilbyder selv at flytte derhen og erstatter en ældre version.</p></div>
       <div class="step reveal"><h3>Åbn den</h3><p>Et disksymbol vises yderst til højre i menulinjen. Klik på det – og du har styr på det hele.</p></div>
       
     </div>
@@ -695,7 +695,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
   // Последняя версия и история — из той же ленты, по которой обновляется приложение.
   // Описание — на языке страницы (<description xml:lang>), иначе английское.
+  // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
   const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
+  const SW = "https://swabbie.app/xml/feed";
   const one = new Intl.NumberFormat(L, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const fmtSize = (b) => b >= 1048576 ? fill(S.size_mb, { n: one.format(b / 1048576) }) : fill(S.size_kb, { n: num.format(Math.round(b / 1024)) });
   const notesFor = (it) => {
@@ -710,7 +712,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");
       const items = [...xml.getElementsByTagName("item")].map((it) => {
-        const enc = it.getElementsByTagName("enclosure")[0];
+        const enc = it.getElementsByTagNameNS(SW, "dmg")[0] || it.getElementsByTagName("enclosure")[0];
         const v = it.getElementsByTagNameNS(SP, "shortVersionString")[0];
         return {
           version: v ? v.textContent.trim() : it.getElementsByTagName("title")[0]?.textContent,

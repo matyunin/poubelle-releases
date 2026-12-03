@@ -91,8 +91,8 @@
     "eyebrow": "Yükleme",
     "title": "Bir dakikada hazır",
     "steps": [
-      { "title": "İndirin", "text": "İndir düğmesiyle uygulama arşivini alın. Açmak için çift tıklayın." },
-      { "title": "Uygulamalar’a sürükleyin", "text": "Girişte başlatmanın ve güncellemelerin çalışması için Swabbie.app’i Uygulamalar klasörüne taşıyın." },
+      { "title": "İndirin", "text": "İndir düğmesiyle yükleyiciyi alın. Açmak için çift tıklayın." },
+      { "title": "Uygulamalar’a sürükleyin", "text": "Açılan pencerede Swabbie’yi Uygulamalar’a sürükleyin; böylece girişte başlatma ve güncellemeler çalışır. Ya da uygulamayı açmanız yeterli: Swabbie oraya taşınmayı kendisi önerir ve eski sürümü değiştirir." },
       { "title": "Açın", "text": "Menü çubuğunun sağında bir disk simgesi belirir. Tıklayın — artık kontrol sizde." }
     ],
     "note": "Uygulama Apple tarafından imzalanmış ve onaylanmıştır, bu yüzden uyarı olmadan açılır. macOS 14 Sonoma veya sonrası gerekir."

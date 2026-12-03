@@ -91,8 +91,8 @@
     "eyebrow": "Instalação",
     "title": "Pronto em um minuto",
     "steps": [
-      { "title": "Baixe", "text": "Baixe o arquivo do app com o botão Baixar. Clique duas vezes para abri-lo." },
-      { "title": "Arraste para Aplicativos", "text": "Mova o Swabbie.app para a pasta Aplicativos, para que a abertura ao iniciar sessão e as atualizações funcionem." },
+      { "title": "Baixe", "text": "Baixe o instalador com o botão Baixar. Clique duas vezes para abri-lo." },
+      { "title": "Arraste para Aplicativos", "text": "Na janela que se abre, arraste o Swabbie para Aplicativos, para que a abertura ao iniciar sessão e as atualizações funcionem. Ou simplesmente abra o app: o Swabbie vai se oferecer para ir até lá e substituir uma versão anterior." },
       { "title": "Abra", "text": "Um ícone de disco aparece à direita da barra de menus. Clique nele — e o controle é seu." }
     ],
     "note": "O app é assinado e notarizado pela Apple, então abre sem avisos. Requer macOS 14 Sonoma ou posterior."

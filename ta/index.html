@@ -585,8 +585,8 @@ footer .lang-list a[aria-current] { color: var(--text); }
       <h2>ஒரே நிமிடத்தில் தயார்</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h3>பதிவிறக்கவும்</h3><p>“பதிவிறக்கு” பொத்தானைக் கொண்டு ஆப்பின் ஆர்க்கைவைப் பெறுங்கள். திறக்க அதை இருமுறை கிளிக் செய்யுங்கள்.</p></div>
-      <div class="step reveal"><h3>Applications-க்கு இழுக்கவும்</h3><p>Swabbie.app-ஐ Applications ஃபோல்டருக்கு நகர்த்துங்கள் — அப்போதுதான் உள்நுழையும்போது தொடங்குவதும் புதுப்பிப்புகளும் வேலை செய்யும்.</p></div>
+      <div class="step reveal"><h3>பதிவிறக்கவும்</h3><p>“பதிவிறக்கு” பொத்தானைக் கொண்டு நிறுவியைப் பெறுங்கள். திறக்க அதை இருமுறை கிளிக் செய்யுங்கள்.</p></div>
+      <div class="step reveal"><h3>Applications-க்கு இழுக்கவும்</h3><p>திறக்கும் சாளரத்தில் Swabbie-ஐ Applications-க்கு இழுங்கள் — அப்போதுதான் உள்நுழையும்போது தொடங்குவதும் புதுப்பிப்புகளும் வேலை செய்யும். அல்லது அதைத் திறந்தாலே போதும்: Swabbie தானே அங்கு செல்ல முன்வந்து பழைய பதிப்பை மாற்றும்.</p></div>
       <div class="step reveal"><h3>திறக்கவும்</h3><p>மெனு பாரின் வலது பக்கத்தில் ஒரு டிஸ்க் ஐகான் தோன்றும். அதைக் கிளிக் செய்யுங்கள் — எல்லாம் உங்கள் கட்டுப்பாட்டில்.</p></div>
       
     </div>
@@ -695,7 +695,9 @@ footer .lang-list a[aria-current] { color: var(--text); }
 
   // Последняя версия и история — из той же ленты, по которой обновляется приложение.
   // Описание — на языке страницы (<description xml:lang>), иначе английское.
+  // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
   const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
+  const SW = "https://swabbie.app/xml/feed";
   const one = new Intl.NumberFormat(L, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const fmtSize = (b) => b >= 1048576 ? fill(S.size_mb, { n: one.format(b / 1048576) }) : fill(S.size_kb, { n: num.format(Math.round(b / 1024)) });
   const notesFor = (it) => {
@@ -710,7 +712,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");
       const items = [...xml.getElementsByTagName("item")].map((it) => {
-        const enc = it.getElementsByTagName("enclosure")[0];
+        const enc = it.getElementsByTagNameNS(SW, "dmg")[0] || it.getElementsByTagName("enclosure")[0];
         const v = it.getElementsByTagNameNS(SP, "shortVersionString")[0];
         return {
           version: v ? v.textContent.trim() : it.getElementsByTagName("title")[0]?.textContent,

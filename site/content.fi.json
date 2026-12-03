@@ -91,8 +91,8 @@
     "eyebrow": "Asennus",
     "title": "Valmista minuutissa",
     "steps": [
-      { "title": "Lataa", "text": "Lataa apin arkisto Lataa-painikkeella. Avaa se kaksoisklikkaamalla." },
-      { "title": "Vedä Ohjelmat-kansioon", "text": "Siirrä Swabbie.app Ohjelmat-kansioon, jotta avaaminen kirjautuessa ja päivitykset toimivat." },
+      { "title": "Lataa", "text": "Lataa asennusohjelma Lataa-painikkeella. Avaa se kaksoisklikkaamalla." },
+      { "title": "Vedä Ohjelmat-kansioon", "text": "Vedä avautuvassa ikkunassa Swabbie Ohjelmat-kansioon, jotta avaaminen kirjautuessa ja päivitykset toimivat. Tai avaa se vain: Swabbie tarjoutuu siirtymään sinne itse ja korvaa vanhemman version." },
       { "title": "Avaa", "text": "Valikkorivin oikeaan reunaan ilmestyy levyn kuvake. Klikkaa sitä — ja kaikki on hallinnassa." }
     ],
     "note": "Appi on Applen allekirjoittama ja notarisoima, joten se avautuu ilman varoituksia. Vaatii macOS 14 Sonoman tai uudemman."
