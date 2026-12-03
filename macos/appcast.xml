@@ -20,7 +20,7 @@
 <li>У Poubelle появился сайт: история версий и ссылка на скачивание всегда там.</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/untagged-3a8b0075d836ae57b5e8/Poubelle-1.3.0.zip" length="3195705" type="application/octet-stream"
+      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-1.3.0/Poubelle-1.3.0.zip" length="3195705" type="application/octet-stream"
                  sparkle:edSignature="lYQfXxOscD/kkCtPO4YLgOOErd2KGjPAR0LKECRjn9/5P3025JTfUthObnJ7H5wVPLHjfEb4di3UMamwW5qtBg=="/>
     </item>
   </channel>
