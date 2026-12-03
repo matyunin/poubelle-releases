@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Poubelle для macOS</title>
+    <link>https://matyunin.github.io/poubelle-releases/</link>
+    <description>Новые версии Poubelle. Эту ленту читают установленные приложения (Sparkle) и сайт.</description>
+    <language>ru</language>
+    <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
+  </channel>
+</rss>
