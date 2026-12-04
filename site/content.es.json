@@ -87,6 +87,39 @@
       "text": "Sin registro, sin anuncios, sin recogida de datos."
     }
   },
+  "pricing": {
+      "eyebrow": "Precio",
+      "title": "Descarga gratis.\nTodo incluido durante 14 días.",
+      "lead": "Tras la prueba, Swabbie pasa a ser Swabbie Lite: la supervisión, los avisos, los widgets y toda la limpieza manual siguen siendo gratis para siempre. El Swabbie completo es un pago único.",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "Gratis",
+        "price_note": "Tras la prueba de 14 días, para siempre",
+        "items": [
+          "Espacio libre y swap en la barra de menús",
+          "Avisos antes de que se llene el disco",
+          "Toda la limpieza manual",
+          "Widgets en el escritorio"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "9,99 US$",
+        "price_note": "Pago único · impuestos incluidos · en tu moneda al pagar",
+        "items": [
+          "Todo lo de Lite",
+          "Detalles de apps: procesos, memoria, red",
+          "Eliminar apps junto con sus restos",
+          "Todas las funciones nuevas de Swabbie 2"
+        ],
+        "devices": "Funciona en todos tus Mac con una misma cuenta de Apple",
+        "buy": "Comprar Swabbie",
+        "no_subscription": "Sin suscripción"
+      },
+      "already": "¿Ya lo compraste? No hace falta volver a comprarlo para un Mac nuevo.",
+      "already_link": "Cómo activarlo",
+      "payment_note": "Los pagos los gestiona Stripe. En el recibo y en el extracto bancario aparece Link (LINK.COM* SWABBIE); guardar tu tarjeta en Link es opcional. Apple Pay funciona en Safari."
+    },
   "install": {
     "eyebrow": "Instalación",
     "title": "Lista en un minuto",
@@ -102,6 +135,44 @@
     "title": "Historial de versiones",
     "empty": "La primera versión aparecerá aquí muy pronto."
   },
+  "faq": {
+      "eyebrow": "FAQ",
+      "title": "Preguntas y respuestas",
+      "items": [
+        {
+          "q": "¿Es una suscripción?",
+          "a": "No. Pagas una vez y te quedas con el Swabbie completo, con todas las actualizaciones de Swabbie 2."
+        },
+        {
+          "q": "¿Qué pasa cuando termina la prueba?",
+          "a": "Swabbie pasa a ser Swabbie Lite. No se borra nada y tus ajustes se conservan; la supervisión, los avisos, los widgets y toda la limpieza manual siguen funcionando gratis. Compra Swabbie cuando quieras para recuperar las funciones completas."
+        },
+        {
+          "q": "¿En cuántos Mac puedo usarlo?",
+          "a": "En todos tus Mac con sesión iniciada en la misma cuenta de Apple: pasan solos a la versión completa. En un Mac sin sesión de iCloud, la compra funciona en ese Mac."
+        },
+        {
+          "q": "Tengo un Mac nuevo o reinstalé macOS",
+          "a": "Inicia sesión con la misma cuenta de Apple y Swabbie encontrará tu compra. ¿Sin iCloud? Abre el correo más reciente de Swabbie en el Mac nuevo y haz clic en «Open app and redeem»."
+        },
+        {
+          "q": "¿Quién es Link en mi recibo?",
+          "a": "Los pagos de Swabbie los gestiona Stripe a través de Link. En tu extracto aparece LINK.COM* SWABBIE. No necesitas una cuenta de Link."
+        },
+        {
+          "q": "¿Puedo pedir un reembolso?",
+          "a": "Sí. Escribe a support@swabbie.app o responde al recibo de Link. Tras el reembolso, Swabbie pasa a ser Swabbie Lite."
+        },
+        {
+          "q": "¿Swabbie comprueba mi compra por internet?",
+          "a": "Una vez al día, y al comprar, Swabbie pregunta al servicio de compras si esta cuenta de Apple compró la versión completa. Envía un ID anónimo, las versiones de la app y de macOS y tu idioma; nada sobre tus archivos."
+        },
+        {
+          "q": "¿En Familia o dos usuarios en un Mac?",
+          "a": "Una compra pertenece a una cuenta de Apple. En Familia no es compatible, y cada usuario de macOS con su propia cuenta de Apple tiene su propia prueba."
+        }
+      ]
+    },
   "final": {
     "title": "Haz sitio para tu trabajo",
     "text": "En inglés, un swabbie es el marinero que friega la cubierta. Tu cubierta es el disco.",
@@ -111,6 +182,100 @@
     "all_versions": "Todas las versiones",
     "feed": "RSS de actualizaciones"
   },
+  "thanks": {
+      "meta_title": "Gracias — Swabbie",
+      "app": {
+        "title": "Gracias. Swabbie se está activando",
+        "lead": "Vuelve a Swabbie: en unos segundos pasará a la versión completa. Puedes cerrar esta página.",
+        "button": "Abrir Swabbie"
+      },
+      "web": {
+        "title": "Gracias. Solo falta un paso",
+        "lead": "En el Mac donde está instalado Swabbie, haz clic en el botón para activar la versión completa.",
+        "button": "Abrir en Swabbie",
+        "fallback_title": "¿No pasó nada?",
+        "no_app": {
+          "title": "Swabbie aún no está en este Mac",
+          "text": "Descárgalo y ábrelo; después vuelve a esta página y haz clic otra vez en «Abrir en Swabbie».",
+          "button": "Descargar Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie está en otro Mac",
+          "text": "Abre el correo de «Swabbie» en ese Mac y haz clic en «Open app and redeem»."
+        }
+      },
+      "mobile": {
+        "title": "Gracias. Termina en tu Mac",
+        "text": "Swabbie se activa desde un Mac. Abre el correo de «Swabbie» en el Mac donde está instalado Swabbie y haz clic en «Open app and redeem»; en este dispositivo no funcionará."
+      },
+      "emails": {
+        "title": "Lo que te llegará al correo",
+        "receipt": "Un recibo de Link con una factura en PDF.",
+        "activation": "Un correo de «Swabbie» (noreply@revenuecat.com) con el enlace de activación. Está en inglés y habla de un dispositivo móvil; en un Mac, simplemente haz clic en «Open app and redeem». El enlace funciona durante una hora; si caduca, llega uno nuevo solo."
+      },
+      "statement": "En tu extracto bancario, el pago aparece como LINK.COM* SWABBIE.",
+      "help": "¿Algo no funciona?",
+      "support": "¿Preguntas? support@swabbie.app: respondemos en 2 días hábiles."
+    },
+  "activate": {
+      "meta_title": "Activar Swabbie",
+      "eyebrow": "Activación",
+      "title": "Activa el Swabbie completo",
+      "lead": "Casi siempre ocurre solo. Si no, busca tu caso más abajo.",
+      "steps_title": "Cómo funciona",
+      "steps": [
+        {
+          "title": "Lo compraste en la app",
+          "text": "Swabbie se activa solo en unos segundos."
+        },
+        {
+          "title": "Lo compraste en esta web",
+          "text": "Abre el correo de «Swabbie» (noreply@revenuecat.com) en tu Mac y haz clic en «Open app and redeem»."
+        },
+        {
+          "title": "Tus otros Mac",
+          "text": "Los Mac con la misma cuenta de Apple pasan solos a la versión completa."
+        }
+      ],
+      "cases": [
+        {
+          "q": "El enlace no abrió nada o el navegador muestra un error",
+          "a": "El enlace solo funciona en un Mac con Swabbie instalado. Si lo abriste en un teléfono, un PC con Windows o un Mac sin Swabbie, abre el mismo correo en tu Mac con Swabbie. ¿Aún no tienes Swabbie? Descárgalo, ábrelo una vez y vuelve a hacer clic en el enlace."
+        },
+        {
+          "q": "Swabbie dice «Este enlace ya no funciona»",
+          "a": "Cada enlace funciona una vez y durante una hora. Swabbie ya pidió uno nuevo: está en tu bandeja de entrada. Abre el correo más reciente de «Swabbie» en este Mac."
+        },
+        {
+          "q": "No me llegó el correo",
+          "a": "Revisa las carpetas de spam, correo no deseado o promociones buscando un correo de noreply@revenuecat.com. Si escribiste mal tu correo al pagar, escríbenos con la fecha de compra, el importe y los últimos 4 dígitos de la tarjeta: encontraremos tu pago y activaremos Swabbie por ti."
+        },
+        {
+          "q": "Un Mac nuevo o una reinstalación",
+          "a": "Misma cuenta de Apple: abre Swabbie y encontrará la compra. El Asistente de Migración y Time Machine también traen la compra. Instalación limpia sin iCloud: usa el enlace del correo más reciente de Swabbie."
+        },
+        {
+          "q": "Un Mac con otra cuenta de Apple",
+          "a": "Una compra pertenece a una cuenta de Apple, o a un Mac sin iCloud. Usar el enlace del correo en un Mac con otra cuenta de Apple traslada allí la versión completa; el Mac anterior pasa a Swabbie Lite y explica por qué."
+        },
+        {
+          "q": "Quiero pasar la versión completa a otro Mac",
+          "a": "En el Mac nuevo, abre el correo más reciente de Swabbie y haz clic en «Open app and redeem». Cada vez que usas un enlace, llega uno nuevo para la próxima vez."
+        },
+        {
+          "q": "Swabbie dice que la compra pertenece a otra cuenta de Apple",
+          "a": "Escríbenos desde Swabbie (Ajustes → Licencia → Contactar…): el correo ya incluye tu ID de Swabbie, y trasladaremos la compra."
+        },
+        {
+          "q": "Reembolsos",
+          "a": "Escribe a support@swabbie.app o responde al recibo de Link. Tras el reembolso, Swabbie pasa a ser Swabbie Lite; tus ajustes se quedan."
+        }
+      ],
+      "contact": {
+        "title": "¿Sigues sin poder?",
+        "text": "Escribe a support@swabbie.app: respondemos en 2 días hábiles. Si puedes, escribe desde Swabbie: Ajustes → Licencia → Contactar… añade tu ID de Swabbie, que nos ayuda a encontrar tu compra."
+      }
+    },
   "script": {
     "version": "Versión {version}",
     "latest": "Última",

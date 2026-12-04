@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swabbie</title>
+<meta name="description" content="Swabbie lives in the macOS menu bar: it watches free disk space and swap, warns you in time and helps you free up gigabytes.">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Swabbie — keep an eye on your Mac’s free space">
+<meta property="og:description" content="Watches your disk and swap, warns you early and helps you free up space. For macOS 14 and later.">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swabbie.app/thanks/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="https://swabbie.app/en/thanks/">
+<link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/thanks/">
+<link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/thanks/">
+<link rel="alternate" hreflang="es" href="https://swabbie.app/es/thanks/">
+<link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/thanks/">
+<link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/thanks/">
+<link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/thanks/">
+<link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/thanks/">
+<link rel="alternate" hreflang="id" href="https://swabbie.app/id/thanks/">
+<link rel="alternate" hreflang="de" href="https://swabbie.app/de/thanks/">
+<link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/thanks/">
+<link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/thanks/">
+<link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/thanks/">
+<link rel="alternate" hreflang="te" href="https://swabbie.app/te/thanks/">
+<link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/thanks/">
+<link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/thanks/">
+<link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/thanks/">
+<link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/thanks/">
+<link rel="alternate" hreflang="it" href="https://swabbie.app/it/thanks/">
+<link rel="alternate" hreflang="th" href="https://swabbie.app/th/thanks/">
+<link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/thanks/">
+<link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/thanks/">
+<link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/thanks/">
+<link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/thanks/">
+<link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/thanks/">
+<link rel="alternate" hreflang="da" href="https://swabbie.app/da/thanks/">
+<link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/thanks/">
+<link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/thanks/">
+<link rel="alternate" hreflang="x-default" href="https://swabbie.app/thanks/">
+<script>
+(() => {
+  const langs = ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"];
+  const pick = (prefs, langs) => {
+    const has = (c) => langs.includes(c) ? c : null;
+    for (const raw of prefs) {
+      const t = String(raw).toLowerCase(), base = t.split("-")[0];
+      const exact = langs.find((c) => c.toLowerCase() === t);
+      if (exact) return exact;
+      if (base === "zh") { const c = /hant|-tw|-hk|-mo/.test(t) ? "zh-Hant" : "zh-Hans"; if (has(c)) return c; continue; }
+      if (base === "pt") { if (has("pt-BR")) return "pt-BR"; continue; }
+      if (base === "no" || base === "nn" || base === "nb") { if (has("nb")) return "nb"; continue; }
+      const prefix = langs.find((c) => c.toLowerCase().split("-")[0] === base);
+      if (prefix) return prefix;
+    }
+    return null;
+  };
+  let saved = null;
+  try { saved = localStorage.getItem("swabbie.lang"); } catch (e) {}
+  const lang = langs.includes(saved) ? saved : pick(navigator.languages || [navigator.language], langs) || "en";
+  location.replace("../" + lang + "/thanks/" + location.search + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=../en/thanks/"></noscript>
+<style>body{font:16px/1.5 -apple-system,system-ui,sans-serif;margin:40px;color:#55556a}a{color:inherit}</style>
+</head>
+<body>
+<ul>
+<li><a href="../en/thanks/" hreflang="en" lang="en">English</a></li>
+<li><a href="../zh-Hans/thanks/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+<li><a href="../hi/thanks/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="../es/thanks/" hreflang="es" lang="es">Español</a></li>
+<li><a href="../fr/thanks/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="../bn/thanks/" hreflang="bn" lang="bn">বাংলা</a></li>
+<li><a href="../pt-BR/thanks/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="../ru/thanks/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="../id/thanks/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../de/thanks/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="../ja/thanks/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="../mr/thanks/" hreflang="mr" lang="mr">मराठी</a></li>
+<li><a href="../vi/thanks/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="../te/thanks/" hreflang="te" lang="te">తెలుగు</a></li>
+<li><a href="../tr/thanks/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="../ta/thanks/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="../zh-Hant/thanks/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+<li><a href="../ko/thanks/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="../it/thanks/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="../th/thanks/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="../pl/thanks/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="../uk/thanks/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="../nl/thanks/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="../sv/thanks/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="../cs/thanks/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="../da/thanks/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="../fi/thanks/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="../nb/thanks/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+</ul>
+</body>
+</html>

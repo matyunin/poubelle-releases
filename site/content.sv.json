@@ -87,6 +87,39 @@
       "text": "Ingen registrering, ingen reklam, ingen datainsamling."
     }
   },
+  "pricing": {
+      "eyebrow": "Pris",
+      "title": "Gratis att ladda ned.\nAllt ingår i 14 dagar.",
+      "lead": "Efter provperioden blir Swabbie Swabbie Lite: övervakning, varningar, widgetar och all manuell rensning förblir gratis för alltid. Hela Swabbie är ett engångsköp.",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "Gratis",
+        "price_note": "Efter provperioden på 14 dagar – för alltid",
+        "items": [
+          "Ledigt utrymme och swap i menyraden",
+          "Varningar innan disken blir full",
+          "All manuell rensning",
+          "Widgetar på skrivbordet"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "9,99 USD",
+        "price_note": "Engångsköp · inklusive skatt · i din valuta i kassan",
+        "items": [
+          "Allt i Lite",
+          "Appinfo: processer, minne, nätverk",
+          "Ta bort appar med deras rester",
+          "Alla nya funktioner i Swabbie 2"
+        ],
+        "devices": "Fungerar på alla dina Mac-datorer med ett Apple-konto",
+        "buy": "Köp Swabbie",
+        "no_subscription": "Ingen prenumeration"
+      },
+      "already": "Redan köpt? Du behöver inte köpa igen för en ny Mac.",
+      "already_link": "Så aktiverar du",
+      "payment_note": "Betalningar hanteras av Stripe. På kvittot och kontoutdraget står Link (LINK.COM* SWABBIE); du behöver inte spara kortet hos Link. Apple Pay fungerar i Safari."
+    },
   "install": {
     "eyebrow": "Installera",
     "title": "Klart på en minut",
@@ -102,6 +135,44 @@
     "title": "Versionshistorik",
     "empty": "Den första versionen dyker snart upp här."
   },
+  "faq": {
+      "eyebrow": "Frågor",
+      "title": "Frågor och svar",
+      "items": [
+        {
+          "q": "Är det en prenumeration?",
+          "a": "Nej. Du betalar en gång och behåller hela Swabbie, inklusive alla uppdateringar i Swabbie 2."
+        },
+        {
+          "q": "Vad händer när provperioden tar slut?",
+          "a": "Swabbie blir Swabbie Lite. Inget raderas och dina inställningar finns kvar; övervakning, varningar, widgetar och all manuell rensning fortsätter att fungera gratis. Köp Swabbie när du vill för att få tillbaka alla funktioner."
+        },
+        {
+          "q": "På hur många Mac-datorer kan jag använda den?",
+          "a": "På alla dina Mac-datorer som är inloggade med samma Apple-konto – de blir fullversionen av sig själva. På en Mac som inte är inloggad i iCloud gäller köpet den enda datorn."
+        },
+        {
+          "q": "Jag har en ny Mac eller har installerat om macOS",
+          "a": "Logga in med samma Apple-konto så hittar Swabbie ditt köp. Ingen iCloud? Öppna det senaste mejlet från Swabbie på den nya datorn och klicka på ”Open app and redeem”."
+        },
+        {
+          "q": "Vem är Link på mitt kvitto?",
+          "a": "Betalningar för Swabbie hanteras av Stripe via Link. På kontoutdraget står LINK.COM* SWABBIE. Du behöver inget Link-konto."
+        },
+        {
+          "q": "Kan jag få pengarna tillbaka?",
+          "a": "Ja. Skriv till support@swabbie.app eller svara på kvittot från Link. Efter en återbetalning blir Swabbie Swabbie Lite."
+        },
+        {
+          "q": "Kontrollerar Swabbie mitt köp online?",
+          "a": "En gång om dagen, och när du köper, frågar Swabbie köptjänsten om det här Apple-kontot har köpt fullversionen. Den skickar ett anonymt ID, app- och macOS-versionen och ditt språk – inget om dina filer."
+        },
+        {
+          "q": "Familjedelning eller två användare på samma Mac?",
+          "a": "Ett köp hör till ett Apple-konto. Familjedelning stöds inte, och varje macOS-användare med eget Apple-konto har sin egen provperiod."
+        }
+      ]
+    },
   "final": {
     "title": "Gör plats för ditt arbete",
     "text": "En swabbie är matrosen som håller däcket rent med svabben. Ditt däck är skivan.",
@@ -111,6 +182,100 @@
     "all_versions": "Alla versioner",
     "feed": "Uppdateringar via RSS"
   },
+  "thanks": {
+      "meta_title": "Tack – Swabbie",
+      "app": {
+        "title": "Tack. Swabbie aktiveras",
+        "lead": "Gå tillbaka till Swabbie – om några sekunder blir den fullversionen. Du kan stänga den här sidan.",
+        "button": "Öppna Swabbie"
+      },
+      "web": {
+        "title": "Tack. Ett sista steg",
+        "lead": "Klicka på knappen på den Mac där Swabbie är installerad för att aktivera fullversionen.",
+        "button": "Öppna i Swabbie",
+        "fallback_title": "Hände ingenting?",
+        "no_app": {
+          "title": "Swabbie finns inte på den här datorn än",
+          "text": "Ladda ned och öppna den, kom sedan tillbaka hit och klicka på ”Öppna i Swabbie” igen.",
+          "button": "Ladda ned Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie finns på en annan Mac",
+          "text": "Öppna mejlet från ”Swabbie” på den datorn och klicka på ”Open app and redeem”."
+        }
+      },
+      "mobile": {
+        "title": "Tack. Gör klart på din Mac",
+        "text": "Swabbie aktiveras från en Mac. Öppna mejlet från ”Swabbie” på den Mac där Swabbie är installerad och klicka på ”Open app and redeem” – det fungerar inte på den här enheten."
+      },
+      "emails": {
+        "title": "Det här kommer i din inkorg",
+        "receipt": "Ett kvitto från Link med en PDF-faktura.",
+        "activation": "Ett mejl från ”Swabbie” (noreply@revenuecat.com) med aktiveringslänken. Det är på engelska och talar om en mobil enhet – på en Mac klickar du bara på ”Open app and redeem”. Länken fungerar i en timme; går den ut kommer en ny av sig själv."
+      },
+      "statement": "På kontoutdraget visas betalningen som LINK.COM* SWABBIE.",
+      "help": "Fungerar något inte?",
+      "support": "Frågor? support@swabbie.app – vi svarar inom 2 arbetsdagar."
+    },
+  "activate": {
+      "meta_title": "Aktivera Swabbie",
+      "eyebrow": "Aktivering",
+      "title": "Aktivera hela Swabbie",
+      "lead": "Oftast sker det av sig självt. Om inte, hitta din situation nedan.",
+      "steps_title": "Så fungerar det",
+      "steps": [
+        {
+          "title": "Köpt i appen",
+          "text": "Swabbie aktiveras av sig själv inom några sekunder."
+        },
+        {
+          "title": "Köpt på den här webbplatsen",
+          "text": "Öppna mejlet från ”Swabbie” (noreply@revenuecat.com) på din Mac och klicka på ”Open app and redeem”."
+        },
+        {
+          "title": "Dina andra Mac-datorer",
+          "text": "Mac-datorer med samma Apple-konto blir fullversionen av sig själva."
+        }
+      ],
+      "cases": [
+        {
+          "q": "Länken öppnade ingenting eller webbläsaren visar ett fel",
+          "a": "Länken fungerar bara på en Mac där Swabbie är installerad. Om du öppnade den på en telefon, en Windows-dator eller en Mac utan Swabbie, öppna samma mejl på din Mac med Swabbie. Har du inte Swabbie än? Ladda ned den, öppna den en gång och klicka sedan på länken igen."
+        },
+        {
+          "q": "Swabbie säger ”Den här länken fungerar inte längre”",
+          "a": "Varje länk fungerar en gång och i en timme. Swabbie har redan bett om en ny – den finns i din inkorg. Öppna det senaste mejlet från ”Swabbie” på den här datorn."
+        },
+        {
+          "q": "Det har inte kommit något mejl",
+          "a": "Titta i mapparna Skräppost eller Kampanjer efter ett mejl från noreply@revenuecat.com. Om du skrev fel mejladress vid betalningen, skriv till oss med köpdatum, belopp och kortets 4 sista siffror – vi hittar betalningen och aktiverar Swabbie åt dig."
+        },
+        {
+          "q": "En ny Mac eller en ominstallation",
+          "a": "Samma Apple-konto: öppna bara Swabbie, den hittar köpet. Även Flyttassistent och Time Machine tar med köpet. Ren installation utan iCloud: använd länken i det senaste mejlet från Swabbie."
+        },
+        {
+          "q": "En Mac med ett annat Apple-konto",
+          "a": "Ett köp hör till ett Apple-konto – eller till en Mac utan iCloud. Om du använder länken i mejlet på en Mac med ett annat Apple-konto flyttas fullversionen dit; den tidigare datorn blir Swabbie Lite och säger varför."
+        },
+        {
+          "q": "Jag vill flytta fullversionen till en annan Mac",
+          "a": "Öppna det senaste mejlet från Swabbie på den nya datorn och klicka på ”Open app and redeem”. Varje gång du använder en länk kommer en ny till nästa gång."
+        },
+        {
+          "q": "Swabbie säger att köpet hör till ett annat Apple-konto",
+          "a": "Skriv till oss från Swabbie (Inställningar → Licens → Kontakta oss …) – mejlet innehåller redan ditt Swabbie-ID, och vi flyttar köpet."
+        },
+        {
+          "q": "Återbetalningar",
+          "a": "Skriv till support@swabbie.app eller svara på kvittot från Link. Efter en återbetalning blir Swabbie Swabbie Lite; dina inställningar finns kvar."
+        }
+      ],
+      "contact": {
+        "title": "Kommer du inte vidare?",
+        "text": "Skriv till support@swabbie.app – vi svarar inom 2 arbetsdagar. Skriv gärna från Swabbie: Inställningar → Licens → Kontakta oss … lägger till ditt Swabbie-ID, som hjälper oss att hitta köpet."
+      }
+    },
   "script": {
     "version": "Version {version}",
     "latest": "Senaste",

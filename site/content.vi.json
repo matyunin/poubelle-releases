@@ -87,6 +87,39 @@
       "text": "Không đăng ký, không quảng cáo, không thu thập dữ liệu."
     }
   },
+  "pricing": {
+      "eyebrow": "Giá",
+      "title": "Tải về miễn phí.\nĐầy đủ mọi tính năng trong 14 ngày.",
+      "lead": "Sau thời gian dùng thử, Swabbie trở thành Swabbie Lite: theo dõi, cảnh báo, tiện ích và toàn bộ tính năng dọn dẹp thủ công vẫn miễn phí mãi mãi. Swabbie bản đầy đủ chỉ cần mua một lần.",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "Miễn phí",
+        "price_note": "Sau 14 ngày dùng thử — mãi mãi",
+        "items": [
+          "Dung lượng trống và swap trên thanh menu",
+          "Cảnh báo trước khi ổ đĩa đầy",
+          "Toàn bộ tính năng dọn dẹp thủ công",
+          "Tiện ích trên màn hình nền"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "9,99 US$",
+        "price_note": "Một lần · đã gồm thuế · theo đơn vị tiền tệ của bạn khi thanh toán",
+        "items": [
+          "Mọi thứ của Lite",
+          "Chi tiết ứng dụng: tiến trình, bộ nhớ, mạng",
+          "Xóa ứng dụng cùng các tệp còn sót lại",
+          "Mọi tính năng mới trong Swabbie 2"
+        ],
+        "devices": "Dùng được trên mọi máy Mac của bạn với một Tài khoản Apple",
+        "buy": "Mua Swabbie",
+        "no_subscription": "Không cần đăng ký gói"
+      },
+      "already": "Đã mua rồi? Không cần mua lại cho máy Mac mới.",
+      "already_link": "Cách kích hoạt",
+      "payment_note": "Thanh toán do Stripe xử lý. Trên biên lai và sao kê ngân hàng sẽ ghi Link (LINK.COM* SWABBIE); bạn không bắt buộc lưu thẻ trong Link. Apple Pay dùng được trong Safari."
+    },
   "install": {
     "eyebrow": "Cài đặt",
     "title": "Sẵn sàng trong một phút",
@@ -102,6 +135,44 @@
     "title": "Lịch sử phiên bản",
     "empty": "Phiên bản đầu tiên sẽ sớm xuất hiện ở đây."
   },
+  "faq": {
+      "eyebrow": "Hỏi đáp",
+      "title": "Câu hỏi thường gặp",
+      "items": [
+        {
+          "q": "Đây có phải gói đăng ký không?",
+          "a": "Không. Bạn trả một lần và giữ Swabbie bản đầy đủ, kèm mọi bản cập nhật trong Swabbie 2."
+        },
+        {
+          "q": "Điều gì xảy ra khi hết thời gian dùng thử?",
+          "a": "Swabbie trở thành Swabbie Lite. Không có gì bị xóa và cài đặt của bạn vẫn được giữ; theo dõi, cảnh báo, tiện ích và toàn bộ tính năng dọn dẹp thủ công vẫn hoạt động miễn phí. Bạn có thể mua Swabbie bất cứ lúc nào để có lại đầy đủ tính năng."
+        },
+        {
+          "q": "Tôi dùng được trên bao nhiêu máy Mac?",
+          "a": "Trên mọi máy Mac của bạn đăng nhập cùng một Tài khoản Apple — chúng tự trở thành bản đầy đủ. Trên máy Mac chưa đăng nhập iCloud, giao dịch mua chỉ áp dụng cho máy Mac đó."
+        },
+        {
+          "q": "Tôi có máy Mac mới hoặc đã cài lại macOS",
+          "a": "Đăng nhập cùng Tài khoản Apple và Swabbie sẽ tìm thấy giao dịch mua. Không dùng iCloud? Mở email mới nhất từ Swabbie trên máy Mac mới và bấm “Open app and redeem”."
+        },
+        {
+          "q": "Link trên biên lai của tôi là ai?",
+          "a": "Thanh toán cho Swabbie do Stripe xử lý qua Link. Sao kê ngân hàng của bạn ghi LINK.COM* SWABBIE. Bạn không cần tài khoản Link."
+        },
+        {
+          "q": "Tôi có được hoàn tiền không?",
+          "a": "Có. Hãy viết tới support@swabbie.app hoặc trả lời biên lai từ Link. Sau khi hoàn tiền, Swabbie trở thành Swabbie Lite."
+        },
+        {
+          "q": "Swabbie có kiểm tra giao dịch mua qua mạng không?",
+          "a": "Mỗi ngày một lần và khi bạn mua, Swabbie hỏi dịch vụ mua hàng xem Tài khoản Apple này đã mua bản đầy đủ chưa. Ứng dụng chỉ gửi một ID ẩn danh, phiên bản ứng dụng và macOS cùng ngôn ngữ của bạn — không gửi gì về tệp của bạn."
+        },
+        {
+          "q": "Chia sẻ trong gia đình hoặc hai người dùng trên một máy Mac?",
+          "a": "Một giao dịch mua thuộc về một Tài khoản Apple. Chia sẻ trong gia đình không được hỗ trợ, và mỗi người dùng macOS có Tài khoản Apple riêng sẽ có thời gian dùng thử riêng."
+        }
+      ]
+    },
   "final": {
     "title": "Dành chỗ cho công việc của bạn",
     "text": "Swabbie là anh thủy thủ giữ cho boong tàu luôn sạch sẽ. Boong tàu của bạn chính là ổ đĩa.",
@@ -111,6 +182,100 @@
     "all_versions": "Tất cả phiên bản",
     "feed": "RSS bản cập nhật"
   },
+  "thanks": {
+      "meta_title": "Cảm ơn bạn — Swabbie",
+      "app": {
+        "title": "Cảm ơn bạn. Swabbie đang được bật",
+        "lead": "Hãy quay lại Swabbie — sau vài giây ứng dụng sẽ chuyển thành bản đầy đủ. Bạn có thể đóng trang này.",
+        "button": "Mở Swabbie"
+      },
+      "web": {
+        "title": "Cảm ơn bạn. Chỉ còn một bước",
+        "lead": "Trên máy Mac đã cài Swabbie, hãy bấm nút để bật bản đầy đủ.",
+        "button": "Mở trong Swabbie",
+        "fallback_title": "Không có gì xảy ra?",
+        "no_app": {
+          "title": "Máy Mac này chưa có Swabbie",
+          "text": "Hãy tải về và mở ứng dụng, rồi quay lại trang này và bấm “Mở trong Swabbie” một lần nữa.",
+          "button": "Tải Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie ở trên máy Mac khác",
+          "text": "Mở email từ “Swabbie” trên máy Mac đó và bấm “Open app and redeem”."
+        }
+      },
+      "mobile": {
+        "title": "Cảm ơn bạn. Hãy hoàn tất trên máy Mac",
+        "text": "Swabbie được bật từ máy Mac. Mở email từ “Swabbie” trên máy Mac đã cài Swabbie và bấm “Open app and redeem” — trên thiết bị này sẽ không dùng được."
+      },
+      "emails": {
+        "title": "Hộp thư của bạn sẽ nhận được",
+        "receipt": "Biên lai từ Link kèm hóa đơn PDF.",
+        "activation": "Email từ “Swabbie” (noreply@revenuecat.com) có liên kết kích hoạt. Email bằng tiếng Anh và nói về thiết bị di động — trên máy Mac, chỉ cần bấm “Open app and redeem”. Liên kết dùng được trong một giờ; nếu hết hạn, liên kết mới sẽ tự được gửi đến."
+      },
+      "statement": "Trên sao kê ngân hàng, khoản thanh toán hiển thị là LINK.COM* SWABBIE.",
+      "help": "Có gì đó không hoạt động?",
+      "support": "Có câu hỏi? support@swabbie.app — chúng tôi trả lời trong vòng 2 ngày làm việc."
+    },
+  "activate": {
+      "meta_title": "Kích hoạt Swabbie",
+      "eyebrow": "Kích hoạt",
+      "title": "Bật Swabbie bản đầy đủ",
+      "lead": "Hầu hết trường hợp, việc này tự diễn ra. Nếu không, hãy tìm trường hợp của bạn bên dưới.",
+      "steps_title": "Cách hoạt động",
+      "steps": [
+        {
+          "title": "Mua trong ứng dụng",
+          "text": "Swabbie tự bật trong vài giây."
+        },
+        {
+          "title": "Mua trên trang web này",
+          "text": "Mở email từ “Swabbie” (noreply@revenuecat.com) trên máy Mac và bấm “Open app and redeem”."
+        },
+        {
+          "title": "Các máy Mac khác của bạn",
+          "text": "Máy Mac dùng cùng Tài khoản Apple sẽ tự trở thành bản đầy đủ."
+        }
+      ],
+      "cases": [
+        {
+          "q": "Liên kết không mở được gì hoặc trình duyệt báo lỗi",
+          "a": "Liên kết chỉ dùng được trên máy Mac đã cài Swabbie. Nếu bạn mở nó trên điện thoại, máy tính Windows hoặc máy Mac chưa có Swabbie, hãy mở cùng email đó trên máy Mac có Swabbie. Chưa có Swabbie? Tải về, mở một lần rồi bấm lại liên kết."
+        },
+        {
+          "q": "Swabbie báo “Liên kết này không còn dùng được”",
+          "a": "Mỗi liên kết chỉ dùng được một lần và trong một giờ. Swabbie đã yêu cầu liên kết mới — nó đang ở trong hộp thư của bạn. Hãy mở email mới nhất từ “Swabbie” trên máy Mac này."
+        },
+        {
+          "q": "Không nhận được email",
+          "a": "Hãy xem thư mục Thư rác hoặc Quảng cáo để tìm email từ noreply@revenuecat.com. Nếu bạn nhập sai email khi thanh toán, hãy gửi cho chúng tôi ngày mua, số tiền và 4 số cuối của thẻ — chúng tôi sẽ tìm khoản thanh toán và bật Swabbie cho bạn."
+        },
+        {
+          "q": "Máy Mac mới hoặc cài lại",
+          "a": "Cùng Tài khoản Apple: chỉ cần mở Swabbie, ứng dụng sẽ tìm thấy giao dịch mua. Trợ lý di chuyển và Time Machine cũng mang theo giao dịch mua. Cài mới hoàn toàn không dùng iCloud: hãy dùng liên kết trong email mới nhất từ Swabbie."
+        },
+        {
+          "q": "Máy Mac dùng Tài khoản Apple khác",
+          "a": "Một giao dịch mua thuộc về một Tài khoản Apple — hoặc một máy Mac không dùng iCloud. Dùng liên kết trong email trên máy Mac có Tài khoản Apple khác sẽ chuyển bản đầy đủ sang đó; máy Mac trước sẽ trở thành Swabbie Lite và cho biết lý do."
+        },
+        {
+          "q": "Tôi muốn chuyển bản đầy đủ sang máy Mac khác",
+          "a": "Trên máy Mac mới, mở email mới nhất từ Swabbie và bấm “Open app and redeem”. Mỗi lần bạn dùng một liên kết, một liên kết mới sẽ được gửi đến cho lần sau."
+        },
+        {
+          "q": "Swabbie báo giao dịch mua thuộc về Tài khoản Apple khác",
+          "a": "Hãy viết cho chúng tôi từ Swabbie (Cài đặt → Giấy phép → Liên hệ…) — email đã có sẵn Swabbie ID của bạn, và chúng tôi sẽ chuyển giao dịch mua."
+        },
+        {
+          "q": "Hoàn tiền",
+          "a": "Hãy viết tới support@swabbie.app hoặc trả lời biên lai từ Link. Sau khi hoàn tiền, Swabbie trở thành Swabbie Lite; cài đặt của bạn vẫn giữ nguyên."
+        }
+      ],
+      "contact": {
+        "title": "Vẫn chưa được?",
+        "text": "Hãy viết tới support@swabbie.app — chúng tôi trả lời trong vòng 2 ngày làm việc. Nếu được, hãy viết từ Swabbie: Cài đặt → Giấy phép → Liên hệ… sẽ thêm Swabbie ID của bạn, giúp chúng tôi tìm giao dịch mua."
+      }
+    },
   "script": {
     "version": "Phiên bản {version}",
     "latest": "Mới nhất",

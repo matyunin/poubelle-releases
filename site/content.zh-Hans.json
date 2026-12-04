@@ -128,6 +128,39 @@
       "text": "无需注册，没有广告，不收集数据。"
     }
   },
+  "pricing": {
+      "eyebrow": "价格",
+      "title": "免费下载。\n14 天内所有功能都可用。",
+      "lead": "试用期结束后，Swabbie 会变为 Swabbie Lite：监控、警告、小组件和所有手动清理永久免费。完整版 Swabbie 只需一次性购买。",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "免费",
+        "price_note": "14 天试用期之后——永久免费",
+        "items": [
+          "菜单栏显示可用空间和交换内存",
+          "磁盘快满之前发出警告",
+          "所有手动清理",
+          "桌面小组件"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "US$9.99",
+        "price_note": "一次性付款 · 含税 · 付款时以你的货币显示",
+        "items": [
+          "Lite 的全部功能",
+          "App 详细信息：进程、内存、网络",
+          "移除 App 及其残留文件",
+          "Swabbie 2 的所有新功能"
+        ],
+        "devices": "使用同一个 Apple 账户的所有 Mac 均可使用",
+        "buy": "购买 Swabbie",
+        "no_subscription": "无需订阅"
+      },
+      "already": "已经购买？换新 Mac 无需再次购买。",
+      "already_link": "如何激活",
+      "payment_note": "付款由 Stripe 处理。收据和银行账单上显示为 Link（LINK.COM* SWABBIE）；无需在 Link 中保存银行卡。Apple Pay 可在 Safari 中使用。"
+    },
   "install": {
     "eyebrow": "安装",
     "title": "一分钟就好",
@@ -152,6 +185,44 @@
     "title": "版本历史",
     "empty": "第一个版本很快就会出现在这里。"
   },
+  "faq": {
+      "eyebrow": "常见问题",
+      "title": "问题与解答",
+      "items": [
+        {
+          "q": "这是订阅吗？",
+          "a": "不是。一次付款，即可永久使用完整版 Swabbie，包括 Swabbie 2 的所有更新。"
+        },
+        {
+          "q": "试用期结束后会怎样？",
+          "a": "Swabbie 会变为 Swabbie Lite。不会删除任何内容，你的设置都会保留；监控、警告、小组件和所有手动清理仍可免费使用。随时购买 Swabbie 即可恢复全部功能。"
+        },
+        {
+          "q": "可以在几台 Mac 上使用？",
+          "a": "所有登录同一个 Apple 账户的 Mac 都可以使用，它们会自动变为完整版。在未登录 iCloud 的 Mac 上，购买仅对这一台 Mac 有效。"
+        },
+        {
+          "q": "我换了新 Mac 或重新安装了 macOS",
+          "a": "登录同一个 Apple 账户，Swabbie 会自动找到你的购买记录。没有 iCloud？在新 Mac 上打开 Swabbie 发来的最新邮件并点按“Open app and redeem”。"
+        },
+        {
+          "q": "收据上的 Link 是什么？",
+          "a": "Swabbie 的付款由 Stripe 通过 Link 处理。你的银行账单上显示为 LINK.COM* SWABBIE。你不需要 Link 账户。"
+        },
+        {
+          "q": "可以退款吗？",
+          "a": "可以。请写信至 support@swabbie.app 或回复 Link 收据。退款后，Swabbie 会变为 Swabbie Lite。"
+        },
+        {
+          "q": "Swabbie 会联网检查我的购买吗？",
+          "a": "每天一次以及购买时，Swabbie 会向购买服务查询此 Apple 账户是否已购买完整版。它只发送匿名 ID、App 和 macOS 版本以及你的语言，不涉及你的任何文件。"
+        },
+        {
+          "q": "家人共享或一台 Mac 上有两个用户？",
+          "a": "一次购买属于一个 Apple 账户。不支持家人共享；拥有各自 Apple 账户的每个 macOS 用户都有自己的试用期。"
+        }
+      ]
+    },
   "final": {
     "title": "为工作腾出空间",
     "text": "Swabbie 是船上负责擦洗甲板的水手。你的甲板，就是磁盘。",
@@ -161,6 +232,100 @@
     "all_versions": "所有版本",
     "feed": "更新 RSS"
   },
+  "thanks": {
+      "meta_title": "感谢购买 — Swabbie",
+      "app": {
+        "title": "谢谢。Swabbie 正在开启",
+        "lead": "回到 Swabbie——几秒钟后它就会变为完整版。你可以关闭此页面。",
+        "button": "打开 Swabbie"
+      },
+      "web": {
+        "title": "谢谢。还差最后一步",
+        "lead": "在安装了 Swabbie 的 Mac 上点按按钮，开启完整版。",
+        "button": "在 Swabbie 中打开",
+        "fallback_title": "没有反应？",
+        "no_app": {
+          "title": "这台 Mac 上还没有 Swabbie",
+          "text": "下载并打开它，然后回到此页面，再次点按“在 Swabbie 中打开”。",
+          "button": "下载 Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie 在另一台 Mac 上",
+          "text": "在那台 Mac 上打开“Swabbie”发来的邮件，并点按“Open app and redeem”。"
+        }
+      },
+      "mobile": {
+        "title": "谢谢。请在 Mac 上完成",
+        "text": "Swabbie 需要在 Mac 上开启。请在安装了 Swabbie 的 Mac 上打开“Swabbie”发来的邮件，并点按“Open app and redeem”——在此设备上无法完成。"
+      },
+      "emails": {
+        "title": "你将收到的邮件",
+        "receipt": "来自 Link 的收据，附 PDF 发票。",
+        "activation": "来自“Swabbie”（noreply@revenuecat.com）的激活链接邮件。邮件是英文的，并提到移动设备——在 Mac 上只需点按“Open app and redeem”。链接有效期为一小时；过期后会自动发来新链接。"
+      },
+      "statement": "你的银行账单上，这笔付款显示为 LINK.COM* SWABBIE。",
+      "help": "遇到问题？",
+      "support": "有疑问？请写信至 support@swabbie.app——我们会在 2 个工作日内回复。"
+    },
+  "activate": {
+      "meta_title": "激活 Swabbie",
+      "eyebrow": "激活",
+      "title": "开启完整版 Swabbie",
+      "lead": "大多数情况下会自动开启。如果没有，请在下面找到你的情况。",
+      "steps_title": "工作方式",
+      "steps": [
+        {
+          "title": "在 App 中购买",
+          "text": "Swabbie 会在几秒钟内自动开启。"
+        },
+        {
+          "title": "在本网站购买",
+          "text": "在 Mac 上打开“Swabbie”（noreply@revenuecat.com）发来的邮件，并点按“Open app and redeem”。"
+        },
+        {
+          "title": "你的其他 Mac",
+          "text": "使用同一个 Apple 账户的 Mac 会自动变为完整版。"
+        }
+      ],
+      "cases": [
+        {
+          "q": "链接打不开，或浏览器显示错误",
+          "a": "链接只能在安装了 Swabbie 的 Mac 上使用。如果你在手机、Windows 电脑或没有 Swabbie 的 Mac 上打开了它，请在装有 Swabbie 的 Mac 上打开同一封邮件。还没有 Swabbie？下载并打开一次，然后再次点按链接。"
+        },
+        {
+          "q": "Swabbie 提示“此链接已失效”",
+          "a": "每个链接只能使用一次，且有效期为一小时。Swabbie 已经申请了新链接——它就在你的收件箱里。请在这台 Mac 上打开“Swabbie”发来的最新邮件。"
+        },
+        {
+          "q": "没有收到邮件",
+          "a": "请在垃圾邮件或推广邮件文件夹中查找来自 noreply@revenuecat.com 的邮件。如果你在付款时输错了邮箱地址，请把购买日期、金额和银行卡号后 4 位发给我们——我们会找到你的付款并为你开启 Swabbie。"
+        },
+        {
+          "q": "新 Mac 或重新安装",
+          "a": "同一个 Apple 账户：直接打开 Swabbie，它会找到购买记录。“迁移助理”和“时间机器”也会一并迁移购买。不使用 iCloud 的全新安装：请使用 Swabbie 最新邮件中的链接。"
+        },
+        {
+          "q": "使用其他 Apple 账户的 Mac",
+          "a": "一次购买属于一个 Apple 账户——或一台未使用 iCloud 的 Mac。在使用其他 Apple 账户的 Mac 上使用邮件中的链接，会把完整版移到那台 Mac；原来的 Mac 会变为 Swabbie Lite 并说明原因。"
+        },
+        {
+          "q": "我想把完整版移到另一台 Mac",
+          "a": "在新 Mac 上打开 Swabbie 发来的最新邮件，并点按“Open app and redeem”。每使用一次链接，都会收到一个供下次使用的新链接。"
+        },
+        {
+          "q": "Swabbie 提示购买属于另一个 Apple 账户",
+          "a": "请在 Swabbie 中给我们写信（设置 → 许可证 → 联系我们…）——邮件中已包含你的 Swabbie ID，我们会帮你转移购买。"
+        },
+        {
+          "q": "退款",
+          "a": "请写信至 support@swabbie.app 或回复 Link 收据。退款后，Swabbie 会变为 Swabbie Lite；你的设置会保留。"
+        }
+      ],
+      "contact": {
+        "title": "仍然无法解决？",
+        "text": "请写信至 support@swabbie.app——我们会在 2 个工作日内回复。如果可以，请在 Swabbie 中写信：设置 → 许可证 → 联系我们… 会附上你的 Swabbie ID，帮助我们找到你的购买记录。"
+      }
+    },
   "script": {
     "version": "版本 {version}",
     "latest": "最新",

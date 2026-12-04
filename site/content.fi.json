@@ -87,6 +87,39 @@
       "text": "Ei rekisteröitymistä, ei mainoksia, ei tiedonkeruuta."
     }
   },
+  "pricing": {
+      "eyebrow": "Hinta",
+      "title": "Ilmainen ladata.\nKaikki mukana 14 päivän ajan.",
+      "lead": "Kokeilun jälkeen Swabbiesta tulee Swabbie Lite: seuranta, varoitukset, widgetit ja kaikki manuaalinen siivous pysyvät ilmaisina pysyvästi. Täysi Swabbie on kertaosto.",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "Ilmainen",
+        "price_note": "14 päivän kokeilun jälkeen – pysyvästi",
+        "items": [
+          "Vapaa tila ja sivutus valikkorivillä",
+          "Varoitukset ennen kuin levy täyttyy",
+          "Kaikki manuaalinen siivous",
+          "Widgetit työpöydällä"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "9,99 USD",
+        "price_note": "Kertamaksu · sisältää verot · omassa valuutassasi maksaessa",
+        "items": [
+          "Kaikki Liten ominaisuudet",
+          "Apin tiedot: prosessit, muisti, verkko",
+          "Poista apit jäänteineen",
+          "Kaikki Swabbie 2:n uudet ominaisuudet"
+        ],
+        "devices": "Toimii kaikilla Maceillasi samalla Apple-tilillä",
+        "buy": "Osta Swabbie",
+        "no_subscription": "Ei tilausta"
+      },
+      "already": "Ostettu jo? Uudelle Macille ei tarvitse ostaa uudelleen.",
+      "already_link": "Näin aktivoit",
+      "payment_note": "Maksut käsittelee Stripe. Kuitissa ja tiliotteella lukee Link (LINK.COM* SWABBIE); kortin tallentaminen Linkiin on vapaaehtoista. Apple Pay toimii Safarissa."
+    },
   "install": {
     "eyebrow": "Asennus",
     "title": "Valmista minuutissa",
@@ -102,6 +135,44 @@
     "title": "Versiohistoria",
     "empty": "Ensimmäinen versio ilmestyy tähän pian."
   },
+  "faq": {
+      "eyebrow": "UKK",
+      "title": "Kysymyksiä ja vastauksia",
+      "items": [
+        {
+          "q": "Onko tämä tilaus?",
+          "a": "Ei. Maksat kerran ja täysi Swabbie jää sinulle, kaikkine Swabbie 2:n päivityksineen."
+        },
+        {
+          "q": "Mitä tapahtuu, kun kokeilu päättyy?",
+          "a": "Swabbiesta tulee Swabbie Lite. Mitään ei poisteta ja asetuksesi säilyvät; seuranta, varoitukset, widgetit ja kaikki manuaalinen siivous toimivat edelleen ilmaiseksi. Osta Swabbie milloin tahansa, niin täydet ominaisuudet palaavat."
+        },
+        {
+          "q": "Monella Macilla voin käyttää sitä?",
+          "a": "Kaikilla Maceillasi, joilla on kirjauduttu samalle Apple-tilille – niistä tulee täysversio itsestään. Macilla, jolla ei ole kirjauduttu iCloudiin, osto toimii vain sillä yhdellä Macilla."
+        },
+        {
+          "q": "Sain uuden Macin tai asensin macOS:n uudelleen",
+          "a": "Kirjaudu samalle Apple-tilille, niin Swabbie löytää ostosi. Ei iCloudia? Avaa uusin Swabbien sähköposti uudella Macilla ja klikkaa ”Open app and redeem”."
+        },
+        {
+          "q": "Kuka on Link kuitissani?",
+          "a": "Swabbien maksut käsittelee Stripe Linkin kautta. Tiliotteellasi lukee LINK.COM* SWABBIE. Et tarvitse Link-tiliä."
+        },
+        {
+          "q": "Saanko rahat takaisin?",
+          "a": "Kyllä. Kirjoita osoitteeseen support@swabbie.app tai vastaa Linkin kuittiin. Hyvityksen jälkeen Swabbiesta tulee Swabbie Lite."
+        },
+        {
+          "q": "Tarkistaako Swabbie ostoni verkossa?",
+          "a": "Kerran päivässä ja ostaessasi Swabbie kysyy ostopalvelulta, onko tämä Apple-tili ostanut täysversion. Se lähettää anonyymin tunnuksen, apin ja macOS:n versiot sekä kielesi – ei mitään tiedostoistasi."
+        },
+        {
+          "q": "Perhejako tai kaksi käyttäjää samalla Macilla?",
+          "a": "Osto kuuluu yhdelle Apple-tilille. Perhejakoa ei tueta, ja jokaisella macOS-käyttäjällä, jolla on oma Apple-tili, on oma kokeilunsa."
+        }
+      ]
+    },
   "final": {
     "title": "Tee tilaa työllesi",
     "text": "Swabbie on englanniksi moppia heiluttava kansimies, joka pitää kannen puhtaana. Sinun kantesi on levy.",
@@ -111,6 +182,100 @@
     "all_versions": "Kaikki versiot",
     "feed": "Päivitysten RSS"
   },
+  "thanks": {
+      "meta_title": "Kiitos – Swabbie",
+      "app": {
+        "title": "Kiitos. Swabbie otetaan käyttöön",
+        "lead": "Palaa Swabbieen – siitä tulee täysversio muutamassa sekunnissa. Voit sulkea tämän sivun.",
+        "button": "Avaa Swabbie"
+      },
+      "web": {
+        "title": "Kiitos. Vielä yksi vaihe",
+        "lead": "Klikkaa painiketta Macilla, jolle Swabbie on asennettu, niin täysversio otetaan käyttöön.",
+        "button": "Avaa Swabbiessa",
+        "fallback_title": "Eikö mitään tapahtunut?",
+        "no_app": {
+          "title": "Swabbie ei ole vielä tällä Macilla",
+          "text": "Lataa ja avaa se, palaa sitten tälle sivulle ja klikkaa uudelleen ”Avaa Swabbiessa”.",
+          "button": "Lataa Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie on toisella Macilla",
+          "text": "Avaa ”Swabbien” sähköposti sillä Macilla ja klikkaa ”Open app and redeem”."
+        }
+      },
+      "mobile": {
+        "title": "Kiitos. Viimeistele Macilla",
+        "text": "Swabbie otetaan käyttöön Macilta. Avaa ”Swabbien” sähköposti Macilla, jolle Swabbie on asennettu, ja klikkaa ”Open app and redeem” – tällä laitteella se ei toimi."
+      },
+      "emails": {
+        "title": "Mitä saat sähköpostiisi",
+        "receipt": "Linkin kuitin ja PDF-laskun.",
+        "activation": "Sähköpostin lähettäjältä ”Swabbie” (noreply@revenuecat.com) aktivointilinkin kanssa. Se on englanniksi ja puhuu mobiililaitteesta – Macilla klikkaa vain ”Open app and redeem”. Linkki toimii tunnin; jos se vanhenee, uusi tulee itsestään."
+      },
+      "statement": "Tiliotteellasi maksu näkyy nimellä LINK.COM* SWABBIE.",
+      "help": "Eikö jokin toimi?",
+      "support": "Kysyttävää? support@swabbie.app – vastaamme 2 arkipäivän kuluessa."
+    },
+  "activate": {
+      "meta_title": "Aktivoi Swabbie",
+      "eyebrow": "Aktivointi",
+      "title": "Ota täysi Swabbie käyttöön",
+      "lead": "Yleensä se tapahtuu itsestään. Jos ei, etsi tilanteesi alta.",
+      "steps_title": "Näin se toimii",
+      "steps": [
+        {
+          "title": "Ostettu apissa",
+          "text": "Swabbie aktivoituu itsestään muutamassa sekunnissa."
+        },
+        {
+          "title": "Ostettu tältä sivustolta",
+          "text": "Avaa ”Swabbien” sähköposti (noreply@revenuecat.com) Macillasi ja klikkaa ”Open app and redeem”."
+        },
+        {
+          "title": "Muut Macisi",
+          "text": "Macit, joilla on sama Apple-tili, muuttuvat täysversioksi itsestään."
+        }
+      ],
+      "cases": [
+        {
+          "q": "Linkki ei avannut mitään tai selain näyttää virheen",
+          "a": "Linkki toimii vain Macilla, jolle Swabbie on asennettu. Jos avasit sen puhelimella, Windows-tietokoneella tai Macilla ilman Swabbieta, avaa sama sähköposti Macillasi, jolla on Swabbie. Eikö sinulla ole vielä Swabbieta? Lataa se, avaa kerran ja klikkaa linkkiä uudelleen."
+        },
+        {
+          "q": "Swabbie sanoo ”Tämä linkki ei enää toimi”",
+          "a": "Jokainen linkki toimii kerran ja tunnin ajan. Swabbie on jo pyytänyt uuden – se on postilaatikossasi. Avaa uusin ”Swabbien” sähköposti tällä Macilla."
+        },
+        {
+          "q": "Sähköpostia ei tullut",
+          "a": "Katso Roskaposti- tai Kampanjat-kansiosta viestiä osoitteesta noreply@revenuecat.com. Jos kirjoitit sähköpostiosoitteen väärin maksaessa, kirjoita meille ostopäivä, summa ja kortin 4 viimeistä numeroa – löydämme maksusi ja otamme Swabbien käyttöön puolestasi."
+        },
+        {
+          "q": "Uusi Mac tai uudelleenasennus",
+          "a": "Sama Apple-tili: avaa vain Swabbie, niin se löytää oston. Myös Siirtymisapuri ja Time Machine tuovat oston mukanaan. Puhdas asennus ilman iCloudia: käytä Swabbien uusimman sähköpostin linkkiä."
+        },
+        {
+          "q": "Mac, jossa on toinen Apple-tili",
+          "a": "Osto kuuluu yhdelle Apple-tilille – tai yhdelle Macille ilman iCloudia. Kun käytät sähköpostin linkkiä Macilla, jossa on toinen Apple-tili, täysversio siirtyy sinne; aiemmasta Macista tulee Swabbie Lite, ja se kertoo syyn."
+        },
+        {
+          "q": "Haluan siirtää täysversion toiselle Macille",
+          "a": "Avaa uudella Macilla Swabbien uusin sähköposti ja klikkaa ”Open app and redeem”. Joka kerta kun käytät linkkiä, uusi tulee seuraavaa kertaa varten."
+        },
+        {
+          "q": "Swabbie sanoo, että osto kuuluu toiselle Apple-tilille",
+          "a": "Kirjoita meille Swabbiesta (Asetukset → Lisenssi → Ota yhteyttä…) – viestissä on jo Swabbie-tunnuksesi, ja siirrämme oston."
+        },
+        {
+          "q": "Hyvitykset",
+          "a": "Kirjoita osoitteeseen support@swabbie.app tai vastaa Linkin kuittiin. Hyvityksen jälkeen Swabbiesta tulee Swabbie Lite; asetuksesi säilyvät."
+        }
+      ],
+      "contact": {
+        "title": "Etkö vieläkään pääse eteenpäin?",
+        "text": "Kirjoita osoitteeseen support@swabbie.app – vastaamme 2 arkipäivän kuluessa. Kirjoita mieluiten Swabbiesta: Asetukset → Lisenssi → Ota yhteyttä… lisää Swabbie-tunnuksesi, jonka avulla löydämme ostosi."
+      }
+    },
   "script": {
     "version": "Versio {version}",
     "latest": "Uusin",

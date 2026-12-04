@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<!-- Вёрстка сайта Swabbie. Тексты — в site/content.<язык>.json, сборка — python3 site/build.py, правила — site/AGENTS.md.
+     Подстановки в двойных фигурных скобках — текст из файла языка, в тройных — готовый HTML от build.py,
+     #each и #if — блоки; синтаксис описан в build.py. -->
+<html lang="ta" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swabbie-ஐச் செயல்படுத்து</title>
+<meta name="description" content="Swabbie macOS மெனு பாரில் இருக்கிறது: காலி டிஸ்க் இடத்தையும் ஸ்வாப்பையும் கவனித்து, சரியான நேரத்தில் எச்சரித்து, ஜிகாபைட்கள் இடத்தை விடுவிக்க உதவுகிறது.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0b12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f6fb" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://swabbie.app/ta/activate/">
+
+<link rel="alternate" hreflang="en" href="https://swabbie.app/en/activate/">
+<link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/activate/">
+<link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/activate/">
+<link rel="alternate" hreflang="es" href="https://swabbie.app/es/activate/">
+<link rel="alternate" hreflang="fr" href="https://swabbie.app/fr/activate/">
+<link rel="alternate" hreflang="bn" href="https://swabbie.app/bn/activate/">
+<link rel="alternate" hreflang="pt-BR" href="https://swabbie.app/pt-BR/activate/">
+<link rel="alternate" hreflang="ru" href="https://swabbie.app/ru/activate/">
+<link rel="alternate" hreflang="id" href="https://swabbie.app/id/activate/">
+<link rel="alternate" hreflang="de" href="https://swabbie.app/de/activate/">
+<link rel="alternate" hreflang="ja" href="https://swabbie.app/ja/activate/">
+<link rel="alternate" hreflang="mr" href="https://swabbie.app/mr/activate/">
+<link rel="alternate" hreflang="vi" href="https://swabbie.app/vi/activate/">
+<link rel="alternate" hreflang="te" href="https://swabbie.app/te/activate/">
+<link rel="alternate" hreflang="tr" href="https://swabbie.app/tr/activate/">
+<link rel="alternate" hreflang="ta" href="https://swabbie.app/ta/activate/">
+<link rel="alternate" hreflang="zh-Hant" href="https://swabbie.app/zh-Hant/activate/">
+<link rel="alternate" hreflang="ko" href="https://swabbie.app/ko/activate/">
+<link rel="alternate" hreflang="it" href="https://swabbie.app/it/activate/">
+<link rel="alternate" hreflang="th" href="https://swabbie.app/th/activate/">
+<link rel="alternate" hreflang="pl" href="https://swabbie.app/pl/activate/">
+<link rel="alternate" hreflang="uk" href="https://swabbie.app/uk/activate/">
+<link rel="alternate" hreflang="nl" href="https://swabbie.app/nl/activate/">
+<link rel="alternate" hreflang="sv" href="https://swabbie.app/sv/activate/">
+<link rel="alternate" hreflang="cs" href="https://swabbie.app/cs/activate/">
+<link rel="alternate" hreflang="da" href="https://swabbie.app/da/activate/">
+<link rel="alternate" hreflang="fi" href="https://swabbie.app/fi/activate/">
+<link rel="alternate" hreflang="nb" href="https://swabbie.app/nb/activate/">
+<link rel="alternate" hreflang="x-default" href="https://swabbie.app/activate/">
+<meta property="og:title" content="Swabbie — உங்கள் Mac-இன் காலி இடத்தைக் கவனிக்கிறது">
+<meta property="og:description" content="டிஸ்க்கையும் ஸ்வாப்பையும் கவனிக்கிறது, முன்கூட்டியே எச்சரிக்கிறது, இடத்தை விடுவிக்க உதவுகிறது. macOS 14 மற்றும் பிந்தைய பதிப்புகளுக்கு.">
+<meta property="og:image" content="https://swabbie.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swabbie.app/ta/activate/">
+<meta property="og:locale" content="ta_IN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="macOS-க்கான Swabbie — பதிப்புகள்" href="../../macos/feed.xml">
+<style>
+:root {
+  --bg: #0b0b12;
+  --bg-2: #11111b;
+  --text: #f3f3f8;
+  --muted: #a3a3b8;
+  --faint: #6e6e85;
+  --card: rgba(255,255,255,.035);
+  --card-hover: rgba(255,255,255,.06);
+  --line: rgba(255,255,255,.08);
+  --violet: #7b61ff;
+  --blue: #3b82f6;
+  --cyan: #22c3ee;
+  --grad: linear-gradient(120deg, #9b87ff 0%, #5b8cff 45%, #3fd0f2 100%);
+  --btn-text: #fff;
+  --shadow: 0 30px 80px -20px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.06);
+  --glow-a: rgba(123,97,255,.35);
+  --glow-b: rgba(34,195,238,.22);
+  --radius: 22px;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f6fb;
+    --bg-2: #ffffff;
+    --text: #12121c;
+    --muted: #55556a;
+    --faint: #8a8aa0;
+    --card: rgba(255,255,255,.7);
+    --card-hover: #ffffff;
+    --line: rgba(18,18,40,.09);
+    --grad: linear-gradient(120deg, #6b4dff 0%, #3c6cf6 45%, #0ea5d8 100%);
+    --shadow: 0 30px 70px -25px rgba(40,40,90,.35), 0 0 0 1px rgba(18,18,40,.07);
+    --glow-a: rgba(123,97,255,.22);
+    --glow-b: rgba(34,195,238,.16);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+
+/* Фон: мягкое «северное сияние» в цветах иконки */
+.aurora { position: absolute; inset: 0 0 auto 0; height: 1100px; pointer-events: none; overflow: hidden; z-index: 0; }
+.aurora::before, .aurora::after {
+  content: ""; position: absolute; border-radius: 50%; filter: blur(90px);
+}
+.aurora::before { width: 780px; height: 520px; left: 50%; top: -160px; transform: translateX(-75%); background: var(--glow-a); animation: drift 18s ease-in-out infinite alternate; }
+.aurora::after { width: 680px; height: 460px; left: 50%; top: -60px; transform: translateX(-10%); background: var(--glow-b); animation: drift 22s ease-in-out infinite alternate-reverse; }
+@keyframes drift { to { translate: 60px 40px; } }
+.grid-bg {
+  position: absolute; inset: 0 0 auto 0; height: 900px; pointer-events: none; z-index: 0;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 75%);
+  opacity: .55;
+}
+
+/* Навигация */
+nav {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: saturate(180%) blur(18px); -webkit-backdrop-filter: saturate(180%) blur(18px);
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+  border-bottom: 1px solid transparent;
+  transition: border-color .25s;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+nav .wrap { display: flex; align-items: center; gap: 28px; height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: -.01em; }
+.brand img { width: 30px; height: 30px; }
+nav .links { display: flex; gap: 24px; margin-left: auto; font-size: 15px; }
+nav .links a { color: var(--muted); text-decoration: none; transition: color .2s; }
+nav .links a:hover { color: var(--text); }
+@media (max-width: 720px) { nav .links { display: none; } nav .wrap { justify-content: space-between; } }
+
+/* Кнопки */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 14px 24px; border-radius: 14px;
+  font: 600 16px/1 var(--font); text-decoration: none; cursor: pointer; border: 0;
+  transition: transform .15s ease, box-shadow .25s ease, background .25s;
+}
+.btn:active { transform: scale(.98); }
+.btn-primary {
+  color: var(--btn-text);
+  background: linear-gradient(135deg, #7b61ff, #3b82f6 60%, #22b8e8);
+  box-shadow: 0 10px 30px -8px rgba(91,110,255,.65), inset 0 1px 0 rgba(255,255,255,.25);
+}
+.btn-primary:hover { box-shadow: 0 16px 40px -8px rgba(91,110,255,.8), inset 0 1px 0 rgba(255,255,255,.3); transform: translateY(-1px); }
+.btn-ghost { color: var(--text); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.btn-ghost:hover { background: var(--card-hover); }
+.btn-sm { padding: 9px 16px; font-size: 14px; border-radius: 11px; }
+.btn small { font-weight: 500; opacity: .8; font-size: 13px; }
+
+/* Первый экран */
+header.hero { position: relative; z-index: 1; padding: 84px 0 40px; text-align: center; }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px 6px 8px; border-radius: 999px;
+  background: var(--card); box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 14px; color: var(--muted); text-decoration: none;
+}
+.pill b { color: var(--text); font-weight: 600; }
+.pill .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; color: #fff; font-size: 12px; }
+h1 {
+  margin: 26px auto 18px; max-width: 900px;
+  font-size: clamp(40px, 7vw, 78px); line-height: 1.02; letter-spacing: -.035em; font-weight: 800;
+}
+.grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lead { max-width: 680px; margin: 0 auto; font-size: clamp(17px, 2.1vw, 20px); color: var(--muted); }
+.cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
+.meta { margin-top: 18px; display: flex; gap: 8px 18px; justify-content: center; flex-wrap: wrap; font-size: 14px; color: var(--faint); }
+.meta span { display: inline-flex; align-items: center; gap: 6px; }
+.meta svg { width: 15px; height: 15px; }
+
+/* Сцена: строка меню и открытая панель */
+.stage { position: relative; z-index: 1; margin: 64px auto 0; max-width: 1060px; }
+.desk {
+  position: relative; border-radius: 26px; overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 15% 10%, rgba(123,97,255,.55), transparent 60%),
+    radial-gradient(90% 80% at 90% 30%, rgba(34,195,238,.45), transparent 60%),
+    linear-gradient(160deg, #1b1745, #0e2a4a 60%, #0b3a50);
+  box-shadow: var(--shadow);
+  min-height: 510px;
+}
+.menubar {
+  height: 34px; display: flex; align-items: center; justify-content: flex-end; gap: 18px; padding: 0 18px;
+  background: rgba(20,20,35,.35); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  color: rgba(255,255,255,.92); font-size: 13.5px; font-weight: 500;
+}
+.menubar svg { width: 17px; height: 17px; opacity: .92; }
+.menubar .ours { display: grid; place-items: center; width: 30px; height: 24px; border-radius: 6px; background: rgba(255,255,255,.22); }
+.menubar .ours::after { content: ""; position: absolute; }
+.panel-shot, .warn-shot { display: block; }
+.panel-shot {
+  position: absolute; right: 70px; top: 42px; width: 340px;
+  border-radius: 14px; overflow: hidden;
+  box-shadow: 0 30px 60px -12px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.12);
+  animation: drop .9s cubic-bezier(.2,.8,.2,1) both .2s;
+}
+@keyframes drop { from { opacity: 0; transform: translateY(-14px) scale(.98); } }
+.warn-shot {
+  position: absolute; left: 70px; top: 150px; width: 430px;
+  border-radius: 20px; overflow: hidden;
+  box-shadow: 0 40px 80px -16px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.1);
+  animation: rise 1s cubic-bezier(.2,.8,.2,1) both .5s;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+.desk-caption { position: absolute; left: 70px; top: 82px; color: rgba(255,255,255,.75); font-size: 14px; max-width: 420px; }
+@media (max-width: 900px) {
+  .desk { min-height: 0; padding-bottom: 28px; }
+  .panel-shot, .warn-shot, .desk-caption { position: relative; inset: auto; margin: 24px auto 0; animation: none; }
+  .panel-shot { width: min(320px, 82%); margin-top: 22px; }
+  .warn-shot { width: min(430px, 88%); }
+  .hide-sm { display: none; }
+  .desk-caption { text-align: center; padding: 0 20px; }
+}
+
+/* Секции */
+section { position: relative; z-index: 1; padding: 110px 0 0; }
+.eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); }
+@media (prefers-color-scheme: dark) { .eyebrow { color: #8ea6ff; } }
+h2 { margin: 12px 0 14px; font-size: clamp(30px, 4.4vw, 50px); line-height: 1.06; letter-spacing: -.03em; font-weight: 800; }
+.section-lead { max-width: 640px; color: var(--muted); font-size: 18px; margin: 0; }
+.center { text-align: center; }
+.center .section-lead { margin: 0 auto; }
+
+/* Проблема */
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+.fact { padding: 26px; border-radius: var(--radius); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.fact .n { font-size: 15px; font-weight: 700; color: var(--faint); font-variant-numeric: tabular-nums; }
+.fact h3 { margin: 10px 0 6px; font-size: 20px; letter-spacing: -.01em; }
+.fact p { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 860px) { .facts { grid-template-columns: 1fr; } }
+
+/* Бенто-сетка возможностей */
+.bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; margin-top: 48px; }
+.tile {
+  position: relative; overflow: hidden;
+  border-radius: var(--radius); padding: 30px;
+  background: var(--card); box-shadow: inset 0 0 0 1px var(--line);
+  transition: background .25s, transform .25s;
+}
+.tile:hover { background: var(--card-hover); }
+.tile h3 { margin: 16px 0 8px; font-size: 22px; letter-spacing: -.015em; }
+.tile p { margin: 0; color: var(--muted); font-size: 16px; }
+.icon {
+  width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 8px 20px -8px currentColor;
+}
+.icon svg { width: 24px; height: 24px; }
+.i-blue { background: linear-gradient(140deg, #5b8cff, #2563eb); }
+.i-teal { background: linear-gradient(140deg, #3fd0f2, #0891b2); }
+.i-violet { background: linear-gradient(140deg, #a78bfa, #7c3aed); }
+.i-orange { background: linear-gradient(140deg, #fdba74, #f97316); }
+.i-pink { background: linear-gradient(140deg, #f9a8d4, #db2777); }
+.i-green { background: linear-gradient(140deg, #86efac, #16a34a); }
+.span-6 { grid-column: span 6; }
+.span-4 { grid-column: span 4; }
+.span-3 { grid-column: span 3; }
+.span-2 { grid-column: span 2; }
+.tile .shot { margin-top: 26px; border-radius: 14px; overflow: hidden; box-shadow: 0 20px 50px -20px rgba(0,0,0,.5), 0 0 0 1px var(--line); }
+.tile.wide { display: grid; grid-template-columns: 1fr 1.7fr; gap: 34px; align-items: center; }
+.tile.wide .shot { margin-top: 0; }
+@media (max-width: 960px) {
+  .bento { grid-template-columns: 1fr; }
+  .span-6, .span-4, .span-3, .span-2 { grid-column: auto; }
+  .tile.wide { grid-template-columns: 1fr; }
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.mini { margin-top: 26px; border-radius: 16px; padding: 16px 18px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
+.mini-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; color: var(--muted); padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.mini-head b { font-size: 24px; letter-spacing: -.02em; }
+.mini-row { display: flex; align-items: center; gap: 12px; padding: 10px 0 0; font-size: 15px; }
+.mini-row i { width: 26px; height: 26px; border-radius: 8px; flex: none; }
+.mini-row span { flex: 1; }
+.mini-row em { font-style: normal; color: var(--muted); font-variant-numeric: tabular-nums; }
+.mini-head b, .mini-row em { white-space: nowrap; }
+.mini-head span { margin-right: 12px; }
+@media (max-width: 520px) { .mini-row button { display: none; } .mini { padding: 14px; } }
+.mini-row button { font: 600 12px/1 var(--font); color: var(--text); background: var(--card-hover); border: 0; box-shadow: inset 0 0 0 1px var(--line); padding: 7px 11px; border-radius: 8px; }
+.chip { padding: 7px 13px; border-radius: 999px; font-size: 14px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); color: var(--muted); }
+
+/* Установка */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; counter-reset: step; }
+.step { padding: 28px; border-radius: var(--radius); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.step::before {
+  counter-increment: step; content: counter(step);
+  display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--grad); color: #fff; font-weight: 700;
+}
+.step h3 { margin: 18px 0 6px; font-size: 19px; }
+.step p { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+.note { margin-top: 22px; color: var(--faint); font-size: 15px; text-align: center; }
+
+/* Что нового */
+.releases { margin-top: 40px; display: grid; gap: 14px; max-width: 820px; }
+.rel { padding: 24px 28px; border-radius: var(--radius); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.rel header { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.rel h3 { margin: 0; font-size: 20px; }
+.rel time { color: var(--faint); font-size: 14px; }
+.rel .latest { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--grad); color: #fff; }
+.rel .body { color: var(--muted); font-size: 16px; }
+.rel .body h3, .rel .body h4 { font-size: 15px; color: var(--text); margin: 14px 0 4px; }
+.rel .body ul { margin: 8px 0 0; padding-left: 20px; }
+.rel .body li { margin: 3px 0; }
+.rel .body p { margin: 8px 0 0; }
+.empty { color: var(--faint); }
+
+/* Финальный призыв */
+.final {
+  margin-top: 110px; padding: 70px 30px; border-radius: 30px; text-align: center; position: relative; overflow: hidden;
+  background:
+    radial-gradient(80% 120% at 20% 0%, rgba(123,97,255,.35), transparent 60%),
+    radial-gradient(70% 120% at 85% 100%, rgba(34,195,238,.3), transparent 60%),
+    var(--card);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.final img { width: 96px; height: 96px; margin: 0 auto 10px; }
+.final h2 { margin-top: 6px; }
+
+footer { padding: 60px 0 50px; color: var(--faint); font-size: 14px; }
+footer .wrap { display: flex; gap: 16px 28px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 28px; }
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--text); }
+footer .links { display: flex; gap: 22px; }
+
+/* Появление при прокрутке */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* Переключатель языка */
+nav .wrap { gap: 20px; }
+.lang { position: relative; }
+.lang summary {
+  display: flex; align-items: center; gap: 6px; padding: 7px 10px; border-radius: 10px;
+  list-style: none; cursor: pointer; color: var(--muted); font-size: 14px; white-space: nowrap;
+  transition: color .2s, background .2s;
+}
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:hover, .lang[open] summary { color: var(--text); background: var(--card); }
+.lang summary svg { width: 17px; height: 17px; flex: none; }
+.lang summary .chev { width: 13px; height: 13px; opacity: .7; }
+.lang-menu {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 60;
+  width: 320px; max-height: min(70vh, 540px); overflow: auto; margin: 0; padding: 6px; list-style: none;
+  background: var(--bg-2); border-radius: 14px; box-shadow: var(--shadow);
+}
+.lang-menu a {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  padding: 8px 12px; border-radius: 8px; text-decoration: none; font-size: 15px;
+}
+.lang-menu a:hover { background: rgba(18,18,40,.05); }
+@media (prefers-color-scheme: dark) { .lang-menu a:hover { background: rgba(255,255,255,.07); } }
+.lang-menu a[aria-current] { font-weight: 600; }
+.lang-menu a[aria-current]::after { content: "✓"; color: var(--blue); }
+.lang-menu small { color: var(--faint); font-size: 13px; text-align: right; margin-left: auto; }
+.lang-menu small:empty { display: none; }
+.lang-menu .lang-sep { border-bottom: 1px solid var(--line); margin-bottom: 4px; padding-bottom: 4px; }
+@media (max-width: 720px) {
+  .lang { margin-left: auto; }
+  .lang .lang-current, .lang .chev { display: none; }
+  .lang-menu { position: fixed; left: 12px; right: 12px; top: 64px; width: auto; }
+}
+footer .lang-list { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 6px 0 0; padding: 0; list-style: none; font-size: 13px; }
+footer .lang-list a[aria-current] { color: var(--text); }
+
+/* Номера фактов и цвета строк в примере очистки */
+.facts { counter-reset: fact; }
+.fact .n::before { counter-increment: fact; content: counter(fact, decimal-leading-zero); }
+.mini-row:nth-child(2) i { background: linear-gradient(140deg, #5b8cff, #2563eb); }
+.mini-row:nth-child(3) i { background: linear-gradient(140deg, #3fd0f2, #0891b2); }
+.mini-row:nth-child(4) i { background: linear-gradient(140deg, #fdba74, #f97316); }
+.mini-row:nth-child(5) i { background: linear-gradient(140deg, #a78bfa, #7c3aed); }
+.tile .shot-narrow { display: block; max-width: 320px; margin-left: auto; margin-right: auto; }
+/* Цена (F-003) */
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 401px)); gap: 18px; justify-content: center; margin-top: 44px; align-items: start; }
+.plan { display: flex; flex-direction: column; gap: 22px; padding: 32px; border-radius: var(--radius); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.plan-full { box-shadow: inset 0 0 0 2px var(--blue); }
+.plan h3 { margin: 0 0 -16px; font-size: 20px; letter-spacing: -.01em; }
+.plan-price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: -16px; }
+.plan-price .amount { font-size: 30px; font-weight: 800; letter-spacing: -.03em; line-height: 1.06; }
+.plan-price .badge { font-size: 14px; font-weight: 600; color: var(--muted); }
+.plan-note { margin: 0; font-size: 14px; color: var(--muted); }
+.plan-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.plan-items li { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; }
+.plan-items svg { width: 20px; height: 20px; flex: none; color: var(--blue); margin-top: 2px; }
+.plan-action { display: grid; gap: 12px; justify-items: start; }
+.plan-action p { margin: 0; font-size: 15px; color: var(--muted); }
+.already { margin: 26px 0 0; text-align: center; color: var(--muted); font-size: 16px; }
+.already a, a.more { color: var(--blue); font-weight: 700; text-decoration: none; }
+.payment-note { margin: 14px auto 0; max-width: 640px; text-align: center; color: var(--faint); font-size: 15px; }
+@media (max-width: 860px) { .plans { grid-template-columns: minmax(0, 1fr); } .plan { padding: 26px; } }
+
+/* Вопросы и ответы (F-003): главная и /activate */
+.qa-list { display: grid; gap: 12px; max-width: 820px; margin: 40px auto 0; }
+.qa { border-radius: 16px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); padding: 20px 24px; }
+.qa summary { display: flex; align-items: center; gap: 16px; cursor: pointer; list-style: none; font-size: 19px; font-weight: 700; line-height: 1.55; }
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary span { flex: 1; }
+.qa .chev { width: 20px; height: 20px; flex: none; color: var(--muted); transition: transform .2s; }
+.qa[open] .chev { transform: rotate(180deg); }
+.qa p { margin: 10px 0 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 600px) { .qa { padding: 18px 20px; } }
+
+/* /thanks и /activate (F-003) */
+.page { position: relative; z-index: 1; padding: 70px 0 0; }
+.thanks { max-width: 560px; margin: 0 auto; padding: 44px 40px; border-radius: 30px; text-align: center; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.thanks-icon { width: 96px; height: 96px; margin: 0 auto; }
+.thanks h1 { margin: 18px 0 12px; font-size: clamp(30px, 3vw, 32px); line-height: 1.06; letter-spacing: -.03em; }
+.thanks .lead { font-size: 18px; }
+.thanks .cta { margin-top: 28px; }
+.thanks:not([data-variant="app"]) .v-app, .thanks:not([data-variant="web"]) .v-web, .thanks:not([data-variant="mobile"]) .v-mobile { display: none; }
+.fallback { margin-top: 30px; animation: fade .4s ease both; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } }
+.fallback h2 { margin: 0 0 14px; font-size: 16px; letter-spacing: 0; }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; text-align: left; align-items: start; }
+.option { padding: 20px; border-radius: 16px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); display: grid; gap: 10px; justify-items: start; }
+.option .ic { width: 24px; height: 24px; color: var(--blue); }
+.option h3 { margin: 0; font-size: 16px; }
+.option p { margin: 0; font-size: 15px; color: var(--muted); }
+.devices { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 22px; color: var(--faint); font-size: 18px; }
+.devices .ic-phone { width: 22px; height: 22px; }
+.devices .ic-mac { width: 26px; height: 26px; color: var(--blue); }
+.after { max-width: 560px; margin: 0 auto; }
+.inbox { margin-top: 36px; display: grid; gap: 14px; }
+.inbox h2 { margin: 0; font-size: 16px; letter-spacing: 0; }
+.inbox p { margin: 0; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: var(--muted); }
+.inbox svg { width: 20px; height: 20px; flex: none; margin-top: 1px; }
+.notes { margin-top: 26px; display: grid; gap: 8px; font-size: 15px; color: var(--faint); }
+.notes p { margin: 0; }
+a.more { font-weight: 600; }
+.page-activate { padding-top: 80px; }
+.steps-title { margin: 40px 0 0; text-align: center; font-size: 20px; }
+.page-activate .steps { margin-top: 18px; }
+.page-activate .qa-list { margin-top: 44px; }
+.contact { max-width: 820px; margin: 30px auto 0; padding: 28px; border-radius: var(--radius); background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
+.contact h3 { margin: 0 0 8px; font-size: 20px; }
+.contact p { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 600px) {
+  .page { padding-top: 44px; }
+  .thanks { padding: 32px 22px; }
+  .thanks h1 { font-size: 22px; }
+  .options { grid-template-columns: 1fr; }
+  .contact { padding: 22px; }
+}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="brand" href="../../ta/"><img src="../../assets/icon.png" alt="">Swabbie</a>
+    
+    <details class="lang js-lang">
+      <summary aria-label="மொழி" title="மொழி">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+        <span class="lang-current">தமிழ்</span>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <ul class="lang-menu">
+        <li><a href="../../en/activate/" hreflang="en" lang="en" data-lang="en"><span>English</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../zh-Hans/activate/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans"><span>简体中文</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../hi/activate/" hreflang="hi" lang="hi" data-lang="hi"><span>हिन्दी</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../es/activate/" hreflang="es" lang="es" data-lang="es"><span>Español</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../fr/activate/" hreflang="fr" lang="fr" data-lang="fr"><span>Français</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../bn/activate/" hreflang="bn" lang="bn" data-lang="bn"><span>বাংলা</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../pt-BR/activate/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR"><span>Português (Brasil)</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../ru/activate/" hreflang="ru" lang="ru" data-lang="ru"><span>Русский</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../id/activate/" hreflang="id" lang="id" data-lang="id"><span>Bahasa Indonesia</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../de/activate/" hreflang="de" lang="de" data-lang="de"><span>Deutsch</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../ja/activate/" hreflang="ja" lang="ja" data-lang="ja"><span>日本語</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../mr/activate/" hreflang="mr" lang="mr" data-lang="mr"><span>मराठी</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../vi/activate/" hreflang="vi" lang="vi" data-lang="vi"><span>Tiếng Việt</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../te/activate/" hreflang="te" lang="te" data-lang="te"><span>తెలుగు</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../tr/activate/" hreflang="tr" lang="tr" data-lang="tr"><span>Türkçe</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../ta/activate/" hreflang="ta" lang="ta" data-lang="ta" aria-current="page"><span>தமிழ்</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../zh-Hant/activate/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant"><span>繁體中文</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../ko/activate/" hreflang="ko" lang="ko" data-lang="ko"><span>한국어</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../it/activate/" hreflang="it" lang="it" data-lang="it"><span>Italiano</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../th/activate/" hreflang="th" lang="th" data-lang="th"><span>ไทย</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../pl/activate/" hreflang="pl" lang="pl" data-lang="pl"><span>Polski</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../uk/activate/" hreflang="uk" lang="uk" data-lang="uk"><span>Українська</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../nl/activate/" hreflang="nl" lang="nl" data-lang="nl"><span>Nederlands</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../sv/activate/" hreflang="sv" lang="sv" data-lang="sv"><span>Svenska</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../cs/activate/" hreflang="cs" lang="cs" data-lang="cs"><span>Čeština</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../da/activate/" hreflang="da" lang="da" data-lang="da"><span>Dansk</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../fi/activate/" hreflang="fi" lang="fi" data-lang="fi"><span>Suomi</span><small class="js-lang-local"></small></a></li>
+        <li><a href="../../nb/activate/" hreflang="nb" lang="nb" data-lang="nb"><span>Norsk bokmål</span><small class="js-lang-local"></small></a></li>
+        
+      </ul>
+    </details>
+    <a class="btn btn-primary btn-sm js-download" href="https://github.com/matyunin/poubelle-releases/releases">பதிவிறக்கு</a>
+  </div>
+</nav>
+
+
+
+
+<main class="page page-activate" id="top">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">செயல்படுத்துதல்</div>
+      <h2>முழு Swabbie-ஐ இயக்குங்கள்</h2>
+      <p class="section-lead">பெரும்பாலும் இது தானாகவே நடக்கும். இல்லையென்றால், கீழே உங்கள் நிலையைக் கண்டறியுங்கள்.</p>
+    </div>
+    <h3 class="steps-title">இது எப்படி வேலை செய்கிறது</h3>
+    <div class="steps">
+      <div class="step"><h3>ஆப்பில் வாங்கினீர்கள்</h3><p>Swabbie சில வினாடிகளில் தானாகவே இயங்கும்.</p></div>
+      <div class="step"><h3>இந்த இணையதளத்தில் வாங்கினீர்கள்</h3><p>உங்கள் Mac-இல் “Swabbie” (noreply@revenuecat.com) அனுப்பிய மின்னஞ்சலைத் திறந்து “Open app and redeem” என்பதைக் கிளிக் செய்யவும்.</p></div>
+      <div class="step"><h3>உங்கள் பிற Mac-கள்</h3><p>அதே Apple கணக்குள்ள Mac-கள் தானாகவே முழுப் பதிப்பாகிவிடும்.</p></div>
+      
+    </div>
+    <div class="qa-list">
+      <details class="qa"><summary><span>இணைப்பு எதையும் திறக்கவில்லை, அல்லது உலாவி பிழையைக் காட்டுகிறது</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Swabbie நிறுவப்பட்ட Mac-இல் மட்டுமே இணைப்பு வேலை செய்யும். அதை ஃபோன், Windows PC அல்லது Swabbie இல்லாத Mac-இல் திறந்திருந்தால், அதே மின்னஞ்சலை Swabbie உள்ள Mac-இல் திறக்கவும். இன்னும் Swabbie இல்லையா? பதிவிறக்கி ஒருமுறை திறந்து, மீண்டும் இணைப்பைக் கிளிக் செய்யவும்.</p></details>
+      <details class="qa"><summary><span>Swabbie “இந்த இணைப்பு இனி வேலை செய்யாது” எனச் சொல்கிறது</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>ஒவ்வொரு இணைப்பும் ஒருமுறை, ஒரு மணிநேரத்திற்கு மட்டுமே வேலை செய்யும். Swabbie ஏற்கெனவே புதியதைக் கேட்டுள்ளது — அது உங்கள் இன்பாக்ஸில் உள்ளது. இந்த Mac-இல் “Swabbie” அனுப்பிய மிகச் சமீபத்திய மின்னஞ்சலைத் திறக்கவும்.</p></details>
+      <details class="qa"><summary><span>மின்னஞ்சல் வரவில்லை</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>noreply@revenuecat.com அனுப்பிய மின்னஞ்சலுக்கு ஸ்பேம், ஜங்க் அல்லது விளம்பரங்கள் கோப்புறையைப் பாருங்கள். பணம் செலுத்தும்போது மின்னஞ்சல் முகவரியைத் தவறாகத் தட்டச்சு செய்திருந்தால், வாங்கிய தேதி, தொகை, அட்டையின் கடைசி 4 இலக்கங்களுடன் எங்களுக்கு எழுதுங்கள் — உங்கள் பணத்தைக் கண்டறிந்து நாங்களே Swabbie-ஐ இயக்குவோம்.</p></details>
+      <details class="qa"><summary><span>புதிய Mac அல்லது மீண்டும் நிறுவுதல்</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>அதே Apple கணக்கு: Swabbie-ஐத் திறந்தால் போதும், அது வாங்குதலைக் கண்டுபிடிக்கும். இடமாற்ற உதவியும் Time Machine-உம் வாங்குதலைக் கொண்டுவரும். iCloud இல்லாமல் புதிதாக நிறுவினால்: Swabbie அனுப்பிய மிகச் சமீபத்திய மின்னஞ்சலில் உள்ள இணைப்பைப் பயன்படுத்துங்கள்.</p></details>
+      <details class="qa"><summary><span>வேறொரு Apple கணக்குள்ள Mac</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>ஒரு வாங்குதல் ஒரு Apple கணக்கிற்கு — அல்லது iCloud இல்லாத ஒரு Mac-க்கு — சொந்தமானது. வேறொரு Apple கணக்குள்ள Mac-இல் மின்னஞ்சல் இணைப்பைப் பயன்படுத்தினால் முழுப் பதிப்பு அங்கே மாற்றப்படும்; முந்தைய Mac Swabbie Lite ஆகி காரணத்தைச் சொல்லும்.</p></details>
+      <details class="qa"><summary><span>முழுப் பதிப்பை வேறொரு Mac-க்கு மாற்ற விரும்புகிறேன்</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>புதிய Mac-இல் Swabbie அனுப்பிய மிகச் சமீபத்திய மின்னஞ்சலைத் திறந்து “Open app and redeem” என்பதைக் கிளிக் செய்யவும். ஒவ்வொரு முறை இணைப்பைப் பயன்படுத்தும்போதும், அடுத்த முறைக்குப் புதியது வரும்.</p></details>
+      <details class="qa"><summary><span>வாங்குதல் வேறொரு Apple கணக்கிற்குச் சொந்தமானது என Swabbie சொல்கிறது</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Swabbie-இலிருந்து எங்களுக்கு எழுதுங்கள் (அமைப்புகள் → உரிமம் → எங்களைத் தொடர்புகொள்…) — மின்னஞ்சலில் ஏற்கெனவே உங்கள் Swabbie ID இருக்கும், நாங்கள் வாங்குதலை மாற்றுவோம்.</p></details>
+      <details class="qa"><summary><span>பணம் திருப்பித் தருதல்</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>support@swabbie.app-க்கு எழுதுங்கள் அல்லது Link ரசீதுக்குப் பதிலளியுங்கள். பணம் திருப்பித் தரப்பட்ட பிறகு Swabbie, Swabbie Lite ஆகிவிடும்; உங்கள் அமைப்புகள் அப்படியே இருக்கும்.</p></details>
+      
+    </div>
+    <div class="contact">
+      <h3>இன்னும் சிக்கலா?</h3>
+      <p>support@swabbie.app-க்கு எழுதுங்கள் — 2 வேலை நாட்களுக்குள் பதிலளிப்போம். முடிந்தால் Swabbie-இலிருந்து எழுதுங்கள்: அமைப்புகள் → உரிமம் → எங்களைத் தொடர்புகொள்… உங்கள் Swabbie ID-ஐச் சேர்க்கும், அதன் மூலம் உங்கள் வாங்குதலைக் கண்டுபிடிப்போம்.</p>
+    </div>
+  </div>
+</main>
+
+
+<footer>
+  <div class="wrap">
+    <span>© <span class="js-year">2026</span> Swabbie</span>
+    <div class="links">
+      <a href="https://github.com/matyunin/poubelle-releases/releases">எல்லாப் பதிப்புகளும்</a>
+      <a href="../../macos/feed.xml">புதுப்பிப்புகள் RSS</a>
+    </div>
+    <ul class="lang-list" aria-label="மொழி">
+      <li><a href="../../en/activate/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../zh-Hans/activate/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a></li><li><a href="../../hi/activate/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../../es/activate/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../fr/activate/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../bn/activate/" hreflang="bn" lang="bn" data-lang="bn">বাংলা</a></li><li><a href="../../pt-BR/activate/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/activate/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../../id/activate/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../de/activate/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../ja/activate/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../mr/activate/" hreflang="mr" lang="mr" data-lang="mr">मराठी</a></li><li><a href="../../vi/activate/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="../../te/activate/" hreflang="te" lang="te" data-lang="te">తెలుగు</a></li><li><a href="../../tr/activate/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../ta/activate/" hreflang="ta" lang="ta" data-lang="ta" aria-current="page">தமிழ்</a></li><li><a href="../../zh-Hant/activate/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/activate/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../it/activate/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../th/activate/" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="../../pl/activate/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../uk/activate/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="../../nl/activate/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../sv/activate/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../../cs/activate/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="../../da/activate/" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="../../fi/activate/" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="../../nb/activate/" hreflang="nb" lang="nb" data-lang="nb">Norsk bokmål</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script type="application/json" id="strings">{"lang": "ta", "langs": ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"], "source": "en", "root": "../../", "version": "பதிப்பு {version}", "latest": "சமீபத்தியது", "all_versions": "எல்லாப் பதிப்புகளும்", "released": "பதிப்பு {version} வெளியானது", "released_more": "புதியவற்றைப் பாருங்கள்", "size_mb": "{n} MB", "size_kb": "{n} KB"}</script>
+<script>
+(() => {
+  const S = JSON.parse(document.getElementById("strings").textContent);
+  const L = S.lang;
+  const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+  const RELEASES = "https://github.com/matyunin/poubelle-releases/releases";
+  const $$ = (s) => document.querySelectorAll(s);
+  const nav = document.getElementById("nav");
+  addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 8), { passive: true });
+  $$(".js-year").forEach((e) => (e.textContent = new Date().getFullYear()));
+  const num = new Intl.NumberFormat(L);
+
+  // Переключатель языка: язык браузера — первым, остальные — по числу носителей (как в приложении);
+  // рядом с самоназванием — название на языке страницы. Выбор запоминается для корня сайта.
+  const pick = (prefs, langs) => {
+    const has = (c) => langs.includes(c) ? c : null;
+    for (const raw of prefs) {
+      const t = String(raw).toLowerCase(), base = t.split("-")[0];
+      const exact = langs.find((c) => c.toLowerCase() === t);
+      if (exact) return exact;
+      if (base === "zh") { const c = /hant|-tw|-hk|-mo/.test(t) ? "zh-Hant" : "zh-Hans"; if (has(c)) return c; continue; }
+      if (base === "pt") { if (has("pt-BR")) return "pt-BR"; continue; }
+      if (base === "no" || base === "nn" || base === "nb") { if (has("nb")) return "nb"; continue; }
+      const prefix = langs.find((c) => c.toLowerCase().split("-")[0] === base);
+      if (prefix) return prefix;
+    }
+    return null;
+  };
+  const menu = document.querySelector(".lang-menu");
+  const first = pick(navigator.languages || [navigator.language], S.langs);
+  if (first && first !== S.langs[0]) {
+    const li = menu.querySelector(`[data-lang="${first}"]`).parentElement;
+    menu.prepend(li);
+    li.classList.add("lang-sep");
+  } else if (first) {
+    menu.firstElementChild.classList.add("lang-sep");
+  }
+  try {
+    const names = new Intl.DisplayNames([L], { type: "language" });
+    $$(".lang-menu a").forEach((a) => {
+      const own = a.querySelector("span").textContent, local = names.of(a.dataset.lang);
+      if (a.dataset.lang !== L && local && local.toLowerCase() !== own.toLowerCase()) a.querySelector("small").textContent = local;
+    });
+  } catch (e) {}
+  $$("[data-lang]").forEach((a) => a.addEventListener("click", () => {
+    try { localStorage.setItem("swabbie.lang", a.dataset.lang); } catch (e) {}
+  }));
+  const lang = document.querySelector(".js-lang");
+  document.addEventListener("click", (e) => { if (!lang.contains(e.target)) lang.open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lang.open) { lang.open = false; lang.querySelector("summary").focus(); } });
+
+  // Первые вопрос на главной и случай на /activate — раскрыты (как в макете).
+  $$(".qa-list").forEach((l) => l.querySelector(".qa")?.setAttribute("open", ""));
+
+  // /thanks: вариант по параметрам, с которыми сервис оплаты вернул сюда, и по устройству.
+  // app_user_id — купили из приложения (Swabbie включится сам); только redeem_url — купили на сайте;
+  // не Mac — закончить на Mac. redeem_url принимаем только как ссылку активации RevenueCat.
+  const thanks = document.querySelector(".js-thanks");
+  if (thanks) {
+    const q = new URLSearchParams(location.search);
+    const raw = q.get("redeem_url") || "";
+    const redeem = /^rc-[a-z0-9]+:\/\//i.test(raw) || /^https:\/\/api\.revenuecat\.com\//.test(raw) ? raw : "";
+    const ua = navigator.userAgent;
+    const mac = /Macintosh/.test(ua) && !(navigator.maxTouchPoints > 1);
+    const variant = !mac ? "mobile" : q.get("app_user_id") ? "app" : "web";
+    thanks.dataset.variant = variant;
+    const box = thanks.querySelector(`.v-${variant}`);
+    const open = box && box.querySelector(".js-open");
+    const fallback = thanks.querySelector(".js-fallback");
+    if (open && redeem) open.href = redeem;
+    if (variant === "web" && !redeem) {
+      // Ссылки нет (страницу открыли не после оплаты) — сразу варианты, без пустой кнопки.
+      thanks.querySelector(".js-open-box").hidden = true;
+      fallback.hidden = false;
+    } else if (variant === "web") {
+      // Нажал «Open in Swabbie», а через 2 с страница всё ещё перед глазами — приложение не открылось.
+      let left = false;
+      addEventListener("blur", () => (left = true));
+      document.addEventListener("visibilitychange", () => { if (document.hidden) left = true; });
+      open.addEventListener("click", () => { left = false; setTimeout(() => { if (!left) fallback.hidden = false; }, 2000); });
+    }
+    // На телефоне — только «закончите на Mac»: письма и выписка там ни к чему (как в макете Phone).
+    if (variant === "mobile") { document.querySelector(".js-inbox").hidden = true; document.querySelector(".js-statement").hidden = true; }
+  }
+
+  // Часы в «строке меню» — живые, в формате языка страницы.
+  const clock = document.querySelector(".js-clock");
+  const day = new Intl.DateTimeFormat(L, { weekday: "short", day: "numeric", month: "short" });
+  const time = new Intl.DateTimeFormat(L, { hour: "numeric", minute: "2-digit" });
+  const tick = () => { const d = new Date(); clock.textContent = `${day.format(d)}  ${time.format(d)}`; };
+  if (clock) { tick(); setInterval(tick, 15000); }
+
+  // Появление блоков при прокрутке.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), { rootMargin: "0px 0px -8% 0px" });
+  $$(".reveal").forEach((el) => io.observe(el));
+
+  // Последняя версия и история — из той же ленты, по которой обновляется приложение.
+  // Описание — на языке страницы (<description xml:lang>), иначе английское.
+  // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
+  const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
+  const SW = "https://swabbie.app/xml/feed";
+  const one = new Intl.NumberFormat(L, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const fmtSize = (b) => b >= 1048576 ? fill(S.size_mb, { n: one.format(b / 1048576) }) : fill(S.size_kb, { n: num.format(Math.round(b / 1024)) });
+  const notesFor = (it) => {
+    const ds = [...it.getElementsByTagName("description")];
+    const langOf = (d) => d.getAttributeNS(XML, "lang") || d.getAttribute("xml:lang") || "";
+    const d = ds.find((d) => langOf(d) === L) || ds.find((d) => langOf(d) === S.source) || ds.find((d) => !langOf(d)) || ds[0];
+    return d ? d.textContent : "";
+  };
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  fetch(S.root + "macos/feed.xml", { cache: "no-cache" })
+    .then((r) => r.ok ? r.text() : Promise.reject(r.status))
+    .then((text) => {
+      const xml = new DOMParser().parseFromString(text, "application/xml");
+      const items = [...xml.getElementsByTagName("item")].map((it) => {
+        const enc = it.getElementsByTagNameNS(SW, "dmg")[0] || it.getElementsByTagName("enclosure")[0];
+        const v = it.getElementsByTagNameNS(SP, "shortVersionString")[0];
+        return {
+          version: v ? v.textContent.trim() : it.getElementsByTagName("title")[0]?.textContent,
+          date: new Date(it.getElementsByTagName("pubDate")[0]?.textContent || ""),
+          url: enc?.getAttribute("url"),
+          size: Number(enc?.getAttribute("length") || 0),
+          notes: notesFor(it),
+        };
+      });
+      if (!items.length) return;
+      const latest = items[0];
+      $$(".js-download").forEach((a) => (a.href = latest.url));
+      $$(".js-size").forEach((s) => (s.textContent = `${latest.version} · ${fmtSize(latest.size)}`));
+      const [before, after] = S.released.split("{version}");
+      const pill = document.querySelector(".js-pill");
+      const box = document.querySelector(".js-releases");
+      if (!pill || !box) return;
+      pill.innerHTML =
+        `${esc(before)}<b>${esc(latest.version)}</b>${esc(after)}<span class="hide-sm"> — ${esc(S.released_more)}</span>`;
+      const fmtDate = new Intl.DateTimeFormat(L, { day: "numeric", month: "long", year: "numeric" });
+      box.innerHTML = "";
+      items.slice(0, 6).forEach((it, i) => {
+        const el = document.createElement("article");
+        el.className = "rel";
+        el.innerHTML = `<header><h3>${esc(fill(S.version, { version: it.version }))}</h3>${i === 0 ? `<span class="latest">${esc(S.latest)}</span>` : ""}
+          <time>${isNaN(it.date) ? "" : fmtDate.format(it.date)}</time></header><div class="body">${it.notes}</div>`;
+        box.appendChild(el);
+      });
+      if (items.length > 6) {
+        const more = document.createElement("a");
+        more.href = RELEASES; more.className = "btn btn-ghost btn-sm"; more.textContent = S.all_versions;
+        box.appendChild(more);
+      }
+    })
+    .catch(() => {});
+})();
+</script>
+</body>
+</html>

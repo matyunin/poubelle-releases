@@ -87,6 +87,39 @@
       "text": "Kayıt yok, reklam yok, veri toplama yok."
     }
   },
+  "pricing": {
+      "eyebrow": "Fiyat",
+      "title": "İndirmesi ücretsiz.\n14 gün boyunca her şey dahil.",
+      "lead": "Deneme süresinin ardından Swabbie, Swabbie Lite olur: izleme, uyarılar, widget’lar ve tüm elle temizlik sonsuza dek ücretsiz kalır. Tam Swabbie tek seferlik bir satın alımdır.",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "Ücretsiz",
+        "price_note": "14 günlük denemeden sonra — sonsuza dek",
+        "items": [
+          "Menü çubuğunda boş alan ve takas",
+          "Disk dolmadan önce uyarılar",
+          "Tüm elle temizlik",
+          "Masaüstü widget’ları"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "9,99 $",
+        "price_note": "Tek seferlik · vergiler dahil · ödemede kendi para biriminizde",
+        "items": [
+          "Lite’taki her şey",
+          "Uygulama ayrıntıları: işlemler, bellek, ağ",
+          "Uygulamaları kalıntılarıyla birlikte kaldırma",
+          "Swabbie 2’deki tüm yeni özellikler"
+        ],
+        "devices": "Tek bir Apple Hesabı ile tüm Mac’lerinizde çalışır",
+        "buy": "Swabbie’yi Satın Al",
+        "no_subscription": "Abonelik yok"
+      },
+      "already": "Zaten satın aldınız mı? Yeni bir Mac için yeniden satın almanız gerekmez.",
+      "already_link": "Nasıl etkinleştirilir",
+      "payment_note": "Ödemeleri Stripe işler. Makbuzda ve banka ekstrenizde Link (LINK.COM* SWABBIE) yazar; kartınızı Link’e kaydetmeniz gerekmez. Apple Pay Safari’de çalışır."
+    },
   "install": {
     "eyebrow": "Yükleme",
     "title": "Bir dakikada hazır",
@@ -102,6 +135,44 @@
     "title": "Sürüm geçmişi",
     "empty": "İlk sürüm yakında burada görünecek."
   },
+  "faq": {
+      "eyebrow": "SSS",
+      "title": "Sorular ve yanıtlar",
+      "items": [
+        {
+          "q": "Bu bir abonelik mi?",
+          "a": "Hayır. Bir kez ödersiniz ve Swabbie 2’deki tüm güncellemeler dahil tam Swabbie sizde kalır."
+        },
+        {
+          "q": "Deneme süresi bitince ne olur?",
+          "a": "Swabbie, Swabbie Lite olur. Hiçbir şey silinmez ve ayarlarınız korunur; izleme, uyarılar, widget’lar ve tüm elle temizlik ücretsiz çalışmaya devam eder. Tam özellikleri geri almak için Swabbie’yi istediğiniz zaman satın alabilirsiniz."
+        },
+        {
+          "q": "Kaç Mac’te kullanabilirim?",
+          "a": "Aynı Apple Hesabı ile giriş yapılmış tüm Mac’lerinizde — bunlar kendiliğinden tam sürüme geçer. iCloud’a giriş yapılmamış bir Mac’te satın alım yalnızca o Mac’te geçerlidir."
+        },
+        {
+          "q": "Yeni bir Mac aldım veya macOS’i yeniden yükledim",
+          "a": "Aynı Apple Hesabı ile giriş yapın, Swabbie satın alımınızı bulur. iCloud yok mu? Yeni Mac’te Swabbie’den gelen en yeni e-postayı açıp “Open app and redeem”e tıklayın."
+        },
+        {
+          "q": "Makbuzumdaki Link kim?",
+          "a": "Swabbie ödemelerini Stripe, Link üzerinden işler. Banka ekstrenizde LINK.COM* SWABBIE yazar. Link hesabına ihtiyacınız yoktur."
+        },
+        {
+          "q": "Para iadesi alabilir miyim?",
+          "a": "Evet. support@swabbie.app adresine yazın veya Link makbuzunu yanıtlayın. İadeden sonra Swabbie, Swabbie Lite olur."
+        },
+        {
+          "q": "Swabbie satın alımımı çevrimiçi denetler mi?",
+          "a": "Günde bir kez ve satın aldığınızda, Swabbie satın alma hizmetine bu Apple Hesabının tam sürümü satın alıp almadığını sorar. Anonim bir kimlik, uygulama ve macOS sürümleri ile dilinizi gönderir — dosyalarınız hakkında hiçbir şey göndermez."
+        },
+        {
+          "q": "Aile Paylaşımı veya bir Mac’te iki kullanıcı?",
+          "a": "Bir satın alım tek bir Apple Hesabına aittir. Aile Paylaşımı desteklenmez ve kendi Apple Hesabı olan her macOS kullanıcısının kendi deneme süresi vardır."
+        }
+      ]
+    },
   "final": {
     "title": "İşinize yer açın",
     "text": "Swabbie, güverteyi temiz tutan tayfaya verilen ad. Sizin güverteniz ise disk.",
@@ -111,6 +182,100 @@
     "all_versions": "Tüm sürümler",
     "feed": "Güncelleme RSS’i"
   },
+  "thanks": {
+      "meta_title": "Teşekkürler — Swabbie",
+      "app": {
+        "title": "Teşekkürler. Swabbie etkinleşiyor",
+        "lead": "Swabbie’ye dönün — birkaç saniye içinde tam sürüme geçer. Bu sayfayı kapatabilirsiniz.",
+        "button": "Swabbie’yi Aç"
+      },
+      "web": {
+        "title": "Teşekkürler. Son bir adım",
+        "lead": "Swabbie’nin yüklü olduğu Mac’te, tam sürümü açmak için düğmeye tıklayın.",
+        "button": "Swabbie’de Aç",
+        "fallback_title": "Hiçbir şey olmadı mı?",
+        "no_app": {
+          "title": "Swabbie bu Mac’te henüz yok",
+          "text": "İndirip açın, ardından bu sayfaya dönüp yeniden “Swabbie’de Aç”a tıklayın.",
+          "button": "Swabbie’yi İndir"
+        },
+        "other_mac": {
+          "title": "Swabbie başka bir Mac’te",
+          "text": "O Mac’te “Swabbie” e-postasını açıp “Open app and redeem”e tıklayın."
+        }
+      },
+      "mobile": {
+        "title": "Teşekkürler. Mac’inizde tamamlayın",
+        "text": "Swabbie bir Mac’ten etkinleştirilir. Swabbie’nin yüklü olduğu Mac’te “Swabbie” e-postasını açıp “Open app and redeem”e tıklayın — bu aygıtta çalışmaz."
+      },
+      "emails": {
+        "title": "Gelen kutunuza gelecekler",
+        "receipt": "Link’ten PDF faturalı bir makbuz.",
+        "activation": "“Swabbie” (noreply@revenuecat.com) adresinden etkinleştirme bağlantısı içeren bir e-posta. İngilizcedir ve mobil aygıttan söz eder — Mac’te yalnızca “Open app and redeem”e tıklayın. Bağlantı bir saat geçerlidir; süresi dolarsa yenisi kendiliğinden gelir."
+      },
+      "statement": "Banka ekstrenizde ödeme LINK.COM* SWABBIE olarak görünür.",
+      "help": "Bir şey çalışmıyor mu?",
+      "support": "Sorularınız mı var? support@swabbie.app — 2 iş günü içinde yanıt veririz."
+    },
+  "activate": {
+      "meta_title": "Swabbie’yi etkinleştirin",
+      "eyebrow": "Etkinleştirme",
+      "title": "Tam Swabbie’yi açın",
+      "lead": "Çoğu zaman bu kendiliğinden olur. Olmadıysa aşağıda durumunuzu bulun.",
+      "steps_title": "Nasıl çalışır",
+      "steps": [
+        {
+          "title": "Uygulamada satın aldıysanız",
+          "text": "Swabbie birkaç saniye içinde kendiliğinden açılır."
+        },
+        {
+          "title": "Bu web sitesinden satın aldıysanız",
+          "text": "Mac’inizde “Swabbie” (noreply@revenuecat.com) e-postasını açıp “Open app and redeem”e tıklayın."
+        },
+        {
+          "title": "Diğer Mac’leriniz",
+          "text": "Aynı Apple Hesabına sahip Mac’ler kendiliğinden tam sürüme geçer."
+        }
+      ],
+      "cases": [
+        {
+          "q": "Bağlantı hiçbir şey açmadı veya tarayıcı hata gösteriyor",
+          "a": "Bağlantı yalnızca Swabbie’nin yüklü olduğu bir Mac’te çalışır. Telefonda, Windows bilgisayarda veya Swabbie’siz bir Mac’te açtıysanız aynı e-postayı Swabbie’li Mac’inizde açın. Henüz Swabbie yok mu? İndirin, bir kez açın ve bağlantıya yeniden tıklayın."
+        },
+        {
+          "q": "Swabbie “Bu bağlantı artık çalışmıyor” diyor",
+          "a": "Her bağlantı bir kez ve bir saat boyunca çalışır. Swabbie zaten yenisini istedi — gelen kutunuzda. Bu Mac’te “Swabbie”den gelen en yeni e-postayı açın."
+        },
+        {
+          "q": "E-posta gelmedi",
+          "a": "noreply@revenuecat.com adresinden gelen e-posta için İstenmeyen, Gereksiz veya Promosyonlar klasörlerine bakın. Ödeme sırasında e-posta adresinizi yanlış yazdıysanız satın alma tarihini, tutarı ve kartın son 4 hanesini bize yazın — ödemenizi bulup Swabbie’yi sizin için açalım."
+        },
+        {
+          "q": "Yeni bir Mac veya yeniden yükleme",
+          "a": "Aynı Apple Hesabı: Swabbie’yi açmanız yeterli, satın alımı bulur. Geçiş Yardımcısı ve Time Machine da satın alımı taşır. iCloud olmadan temiz kurulum: Swabbie’den gelen en yeni e-postadaki bağlantıyı kullanın."
+        },
+        {
+          "q": "Başka bir Apple Hesabı olan bir Mac",
+          "a": "Bir satın alım tek bir Apple Hesabına — ya da iCloud’suz tek bir Mac’e — aittir. E-postadaki bağlantıyı başka bir Apple Hesabı olan bir Mac’te kullanmak tam sürümü oraya taşır; önceki Mac Swabbie Lite olur ve nedenini söyler."
+        },
+        {
+          "q": "Tam sürümü başka bir Mac’e taşımak istiyorum",
+          "a": "Yeni Mac’te Swabbie’den gelen en yeni e-postayı açıp “Open app and redeem”e tıklayın. Bir bağlantıyı her kullandığınızda, bir sonraki sefer için yenisi gelir."
+        },
+        {
+          "q": "Swabbie satın alımın başka bir Apple Hesabına ait olduğunu söylüyor",
+          "a": "Swabbie’den bize yazın (Ayarlar → Lisans → Bize Ulaşın…) — e-postada Swabbie kimliğiniz zaten bulunur ve satın alımı taşırız."
+        },
+        {
+          "q": "İadeler",
+          "a": "support@swabbie.app adresine yazın veya Link makbuzunu yanıtlayın. İadeden sonra Swabbie, Swabbie Lite olur; ayarlarınız kalır."
+        }
+      ],
+      "contact": {
+        "title": "Hâlâ takıldınız mı?",
+        "text": "support@swabbie.app adresine yazın — 2 iş günü içinde yanıt veririz. Mümkünse Swabbie’den yazın: Ayarlar → Lisans → Bize Ulaşın… Swabbie kimliğinizi ekler, bu da satın alımınızı bulmamıza yardımcı olur."
+      }
+    },
   "script": {
     "version": "Sürüm {version}",
     "latest": "En son",

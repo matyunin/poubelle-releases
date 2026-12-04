@@ -65,7 +65,7 @@
   let saved = null;
   try { saved = localStorage.getItem("swabbie.lang"); } catch (e) {}
   const lang = langs.includes(saved) ? saved : pick(navigator.languages || [navigator.language], langs) || "en";
-  location.replace(lang + "/" + location.search + location.hash);
+  location.replace("" + lang + "/" + location.search + location.hash);
 })();
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=en/"></noscript>
