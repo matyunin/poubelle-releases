@@ -87,6 +87,29 @@
       "text": "No sign-up, no ads, no data collection."
     }
   },
+  "pricing": {
+    "eyebrow": "Price",
+    "title": "Free to download.\nEverything included for 14 days.",
+    "lead": "After the trial, Swabbie becomes Swabbie Lite: monitoring, warnings, widgets and all manual cleanup stay free for good. The full Swabbie is a one-time purchase.",
+    "lite": {
+      "name": "Swabbie Lite",
+      "price": "Free",
+      "price_note": "After the 14-day trial — for good",
+      "items": ["Free space and swap in the menu bar", "Warnings before the disk fills up", "All manual cleanup", "Desktop widgets"]
+    },
+    "full": {
+      "name": "Swabbie",
+      "price": "$9.99",
+      "price_note": "One-time · taxes included · in your currency at checkout",
+      "items": ["Everything in Lite", "App details: processes, memory, network", "Remove apps with their leftovers", "Every new feature in Swabbie 2"],
+      "devices": "Works on all your Macs with one Apple Account",
+      "buy": "Buy Swabbie",
+      "no_subscription": "No subscription"
+    },
+    "already": "Already bought it? You don’t need to buy again for a new Mac.",
+    "already_link": "How to activate",
+    "payment_note": "Payments are handled by Stripe. Your receipt and bank statement say Link (LINK.COM* SWABBIE); saving your card with Link is optional. Apple Pay works in Safari."
+  },
   "install": {
     "eyebrow": "Install",
     "title": "Ready in a minute",
@@ -102,6 +125,20 @@
     "title": "Release history",
     "empty": "The first version will appear here soon."
   },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions and answers",
+    "items": [
+      { "q": "Is it a subscription?", "a": "No. You pay once and keep the full Swabbie, including every update in Swabbie 2." },
+      { "q": "What happens when the trial ends?", "a": "Swabbie becomes Swabbie Lite. Nothing is deleted and your settings are kept; monitoring, warnings, widgets and all manual cleanup keep working for free. Buy Swabbie at any time to get the full features back." },
+      { "q": "How many Macs can I use it on?", "a": "All your Macs signed in with the same Apple Account — they turn into the full version by themselves. On a Mac that isn’t signed in to iCloud, the purchase works on that one Mac." },
+      { "q": "I got a new Mac or reinstalled macOS", "a": "Sign in with the same Apple Account and Swabbie finds your purchase. No iCloud? Open the most recent email from Swabbie on the new Mac and click “Open app and redeem”." },
+      { "q": "Who is Link on my receipt?", "a": "Payments for Swabbie are handled by Stripe through Link. Your bank statement shows LINK.COM* SWABBIE. You don’t need a Link account." },
+      { "q": "Can I get a refund?", "a": "Yes. Write to support@swabbie.app or reply to your Link receipt. After a refund, Swabbie becomes Swabbie Lite." },
+      { "q": "Does Swabbie check my purchase online?", "a": "Once a day, and when you buy, Swabbie asks the purchase service whether this Apple Account has bought it. It sends an anonymous ID, the app and macOS versions and your language — nothing about your files." },
+      { "q": "Family Sharing or two user accounts on one Mac?", "a": "A purchase belongs to one Apple Account. Family Sharing isn’t supported, and each macOS user with their own Apple Account has their own trial." }
+    ]
+  },
   "final": {
     "title": "Make room for your work",
     "text": "A swabbie is the sailor who keeps the deck clean. Your deck is the disk.",
@@ -110,6 +147,67 @@
   "footer": {
     "all_versions": "All versions",
     "feed": "Updates RSS"
+  },
+  "thanks": {
+    "meta_title": "Thank you — Swabbie",
+    "app": {
+      "title": "Thank you. Swabbie is switching on",
+      "lead": "Go back to Swabbie — it turns into the full version within a few seconds. You can close this page.",
+      "button": "Open Swabbie"
+    },
+    "web": {
+      "title": "Thank you. One last step",
+      "lead": "On the Mac where Swabbie is installed, click the button to turn on the full version.",
+      "button": "Open in Swabbie",
+      "fallback_title": "Nothing happened?",
+      "no_app": {
+        "title": "Swabbie isn’t on this Mac yet",
+        "text": "Download and open it, then come back to this page and click “Open in Swabbie” again.",
+        "button": "Download Swabbie"
+      },
+      "other_mac": {
+        "title": "Swabbie is on another Mac",
+        "text": "Open the email from “Swabbie” on that Mac and click “Open app and redeem”."
+      }
+    },
+    "mobile": {
+      "title": "Thank you. Finish on your Mac",
+      "text": "Swabbie is turned on from a Mac. Open the email from “Swabbie” on the Mac where Swabbie is installed and click “Open app and redeem” — it won’t work on this device."
+    },
+    "emails": {
+      "title": "What’s in your inbox",
+      "receipt": "A receipt from Link with a PDF invoice.",
+      "activation": "An email from “Swabbie” (noreply@revenuecat.com) with the activation link. It’s in English and mentions a mobile device — on a Mac, just click “Open app and redeem”. The link works for an hour; a new one arrives by itself if it expires."
+    },
+    "statement": "On your bank statement, the payment shows as LINK.COM* SWABBIE.",
+    "help": "Something not working?",
+    "support": "Questions? support@swabbie.app — we reply within 2 business days."
+  },
+  "activate": {
+    "meta_title": "Activate Swabbie",
+    "eyebrow": "Activation",
+    "title": "Turn on the full Swabbie",
+    "lead": "Most of the time it happens by itself. If it hasn’t, find your situation below.",
+    "steps_title": "How it works",
+    "steps": [
+      { "title": "Bought it in the app", "text": "Swabbie switches on by itself within a few seconds." },
+      { "title": "Bought it on this website", "text": "Open the email from “Swabbie” (noreply@revenuecat.com) on your Mac and click “Open app and redeem”." },
+      { "title": "Your other Macs", "text": "Macs with the same Apple Account turn into the full version by themselves." }
+    ],
+    "cases": [
+      { "q": "The link opened nothing, or the browser shows an error", "a": "The link only works on a Mac with Swabbie installed. If you opened it on a phone, a Windows PC or a Mac without Swabbie, open the same email on your Mac with Swabbie. Don’t have Swabbie yet? Download it, open it once, then click the link again." },
+      { "q": "Swabbie says “This link no longer works”", "a": "Each link works once and for an hour. Swabbie has already asked for a new one — it’s in your inbox. Open the most recent email from “Swabbie” on this Mac." },
+      { "q": "There’s no email", "a": "Check the Spam, Junk or Promotions folder for an email from noreply@revenuecat.com. If you mistyped your email address at checkout, write to us with the purchase date, amount and the last 4 digits of the card — we’ll find your payment and switch on Swabbie for you." },
+      { "q": "A new Mac or a reinstall", "a": "Same Apple Account: just open Swabbie, it finds the purchase. Migration Assistant and Time Machine also bring the purchase along. Clean install without iCloud: use the link in the most recent email from Swabbie." },
+      { "q": "A Mac with a different Apple Account", "a": "One purchase belongs to one Apple Account — or to one Mac without iCloud. Using the email link on a Mac with a different Apple Account moves the full version there; the previous Mac becomes Swabbie Lite and says why." },
+      { "q": "I want to move the full version to another Mac", "a": "On the new Mac, open the most recent email from Swabbie and click “Open app and redeem”. Each time you use a link, a fresh one arrives for next time." },
+      { "q": "Swabbie says the purchase belongs to another Apple Account", "a": "Write to us from Swabbie (Settings → License → Contact Us…) — the email already includes your Swabbie ID, and we’ll move the purchase." },
+      { "q": "Refunds", "a": "Write to support@swabbie.app or reply to your Link receipt. After a refund, Swabbie becomes Swabbie Lite; your settings stay." }
+    ],
+    "contact": {
+      "title": "Still stuck?",
+      "text": "Write to support@swabbie.app — we reply within 2 business days. If you can, write from Swabbie: Settings → License → Contact Us… adds your Swabbie ID, which helps us find your purchase."
+    }
   },
   "script": {
     "version": "Version {version}",
