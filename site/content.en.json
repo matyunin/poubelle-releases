@@ -101,7 +101,7 @@
       "name": "Swabbie",
       "price": "$9.99",
       "price_note": "One-time · taxes included · in your currency at checkout",
-      "items": ["Everything in Lite", "App details: processes, memory, network", "Remove apps with their leftovers", "Every new feature in Swabbie 2"],
+      "items": ["Everything in Lite", "App details: processes, memory, network", "Clear caches from the low-space warning", "Remove apps with their leftovers", "Every new feature in Swabbie 2"],
       "devices": "Works on all your Macs with one Apple Account",
       "buy": "Buy Swabbie",
       "no_subscription": "No subscription"

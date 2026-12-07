@@ -150,6 +150,7 @@
         "items": [
           "Lite 的全部功能",
           "App 详细信息：进程、内存、网络",
+          "Clear caches from the low-space warning",
           "移除 App 及其残留文件",
           "Swabbie 2 的所有新功能"
         ],

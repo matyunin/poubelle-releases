@@ -150,6 +150,7 @@
         "items": [
           "Liteのすべての機能",
           "アプリの詳細：プロセス、メモリ、ネットワーク",
+          "Clear caches from the low-space warning",
           "アプリを残りのファイルごと削除",
           "Swabbie 2のすべての新機能"
         ],
