@@ -109,7 +109,7 @@
         "items": [
           "Wszystko z Lite",
           "Szczegóły aplikacji: procesy, pamięć, sieć",
-          "Clear caches from the low-space warning",
+          "Czyszczenie pamięci podręcznej z ostrzeżenia o miejscu",
           "Usuwanie aplikacji z pozostałościami",
           "Każda nowa funkcja Swabbie 2"
         ],
@@ -162,7 +162,7 @@
         },
         {
           "q": "Czy mogę otrzymać zwrot pieniędzy?",
-          "a": "Tak. Napisz na swabbie@zohomail.eu albo odpowiedz na potwierdzenie od Link. Po zwrocie Swabbie staje się Swabbie Lite."
+          "a": "Tak, w ciągu 30 dni od zakupu. Napisz na swabbie@zohomail.eu albo odpowiedz na potwierdzenie od Link. Po zwrocie Swabbie staje się Swabbie Lite."
         },
         {
           "q": "Czy Swabbie sprawdza mój zakup przez internet?",
@@ -182,8 +182,8 @@
   "footer": {
     "all_versions": "Wszystkie wersje",
     "feed": "Kanał RSS uaktualnień",
-    "privacy": "Privacy",
-    "terms": "Terms"
+    "privacy": "Prywatność",
+    "terms": "Warunki"
   },
   "thanks": {
       "meta_title": "Dziękujemy — Swabbie",
@@ -271,7 +271,7 @@
         },
         {
           "q": "Zwroty",
-          "a": "Napisz na swabbie@zohomail.eu albo odpowiedz na potwierdzenie od Link. Po zwrocie Swabbie staje się Swabbie Lite; ustawienia zostają."
+          "a": "W ciągu 30 dni od zakupu napisz na swabbie@zohomail.eu albo odpowiedz na potwierdzenie od Link. Po zwrocie Swabbie staje się Swabbie Lite; ustawienia zostają."
         }
       ],
       "contact": {
@@ -280,35 +280,35 @@
       }
     },
   "privacy": {
-    "meta_title": "Privacy Policy — Swabbie",
-    "eyebrow": "Privacy · Updated December 2026",
-    "title": "Privacy Policy",
-    "lead": "Swabbie works on your Mac and keeps your files to itself. This page lists everything that leaves your Mac or this website, and why.",
+    "meta_title": "Polityka prywatności — Swabbie",
+    "eyebrow": "Prywatność · Aktualizacja: grudzień 2026",
+    "title": "Polityka prywatności",
+    "lead": "Swabbie działa na Twoim Macu i zatrzymuje Twoje pliki dla siebie. Tu jest wszystko, co opuszcza Twojego Maca lub tę stronę, i po co.",
     "sections": [
-      { "title": "Who we are", "list": false, "text": ["Swabbie is made by Amuseemus, SAS, 32 Allée de la Robertsau, 67000 Strasbourg, France. We decide how the data below is used. Questions: swabbie@zohomail.eu."] },
-      { "title": "What stays on your Mac", "list": false, "text": ["Swabbie measures disk space, memory, swap and apps, and cleans files — all on your Mac. Nothing about your files, apps or folders is sent anywhere. No ads, no analytics, no tracking, no account."] },
-      { "title": "What Swabbie sends, and why", "list": true, "text": ["Update check. Once a day Swabbie downloads the list of updates from swabbie.app. Like any web request, it carries your IP address and the app version.", "Purchase check. Once a day, and when you buy, Swabbie asks our purchase service (RevenueCat) whether the full version is bought. It sends a Swabbie ID, the Swabbie and macOS versions and your language. If you’re signed in to iCloud, the ID comes from Apple: an identifier unique to Swabbie that doesn’t tell us who you are — that’s how all your Macs become the full version by themselves. Without iCloud, the ID is random.", "Writing to us. “Contact Us…” in Swabbie opens an email with your Swabbie and macOS versions, license state and Swabbie ID, so we can find your purchase. You see it before you send it."] },
-      { "title": "When you buy", "list": false, "text": ["Payment happens on a Stripe checkout page. Link (Stripe’s Link, LLC) is the merchant of record: it sells you Swabbie, takes the payment and handles taxes and receipts under its own privacy policy. We never see your card details. We and RevenueCat receive your email address, country and the purchase, and RevenueCat emails you the activation link."] },
-      { "title": "This website", "list": false, "text": ["No analytics, no cookies, no third-party fonts or trackers. It remembers the language you pick in your browser’s local storage. The site and the update list are hosted on GitHub Pages, which logs visitors’ IP addresses for security."] },
-      { "title": "Who helps us", "list": false, "text": ["RevenueCat, Inc. (USA) — purchase status and activation emails. Stripe and Link (USA, Ireland) — payments. GitHub, Inc. (USA) — website and updates. Apple — the iCloud identifier. Zoho (EU) — support email. Transfers outside the EU rely on the safeguards these companies provide (EU standard contractual clauses or the EU–US Data Privacy Framework)."] },
-      { "title": "How long we keep it", "list": false, "text": ["Purchase records — while your license exists and as long as tax law requires. Support emails — up to three years after we last write to each other. We don’t keep update-check logs; GitHub keeps its own."] },
-      { "title": "Your rights", "list": false, "text": ["You can ask us to access, correct, delete or export your data, or object to its use: write to swabbie@zohomail.eu with your Swabbie ID (Swabbie → Settings → License). If you think we got it wrong, you can complain to the CNIL (cnil.fr) or your local authority. Note: if we delete your purchase record, Swabbie can no longer find your purchase."] },
-      { "title": "Changes", "list": false, "text": ["If this policy changes, we update this page and the date above; important changes are mentioned in the release notes."] }
+      { "title": "Kim jesteśmy", "list": false, "text": ["Swabbie tworzy Amuseemus, SAS, 32 Allée de la Robertsau, 67000 Strasbourg, France. To my decydujemy, jak używane są opisane niżej dane (administrator danych). Pytania: swabbie@zohomail.eu."] },
+      { "title": "Co zostaje na Twoim Macu", "list": false, "text": ["Swabbie mierzy miejsce na dysku, pamięć, swap i aplikacje oraz czyści pliki — wszystko na Twoim Macu. Nic o Twoich plikach, aplikacjach ani folderach nie jest nigdzie wysyłane. Bez reklam, bez analityki, bez śledzenia, bez konta."] },
+      { "title": "Co wysyła Swabbie i po co", "list": true, "text": ["Sprawdzanie uaktualnień. Raz dziennie Swabbie pobiera listę uaktualnień z swabbie.app. Jak każde żądanie w sieci zawiera ono Twój adres IP i wersję aplikacji.", "Sprawdzanie zakupu. Raz dziennie oraz przy zakupie Swabbie pyta naszą usługę zakupów (RevenueCat), czy pełna wersja jest kupiona. Wysyła Swabbie ID, wersje Swabbie i macOS oraz Twój język. Jeśli jesteś zalogowany do iCloud, ID pochodzi od Apple: to identyfikator unikalny dla Swabbie, z którego nie wiemy, kim jesteś — dzięki temu wszystkie Twoje Maki same stają się pełną wersją. Bez iCloud ID jest losowy.", "Wiadomość do nas. „Napisz do nas…” w Swabbie otwiera e-mail z wersjami Swabbie i macOS, stanem licencji i Twoim Swabbie ID, abyśmy znaleźli Twój zakup. Widzisz go przed wysłaniem."] },
+      { "title": "Gdy kupujesz", "list": false, "text": ["Płatność odbywa się na stronie płatności Stripe. Sprzedawcą (merchant of record) jest Link (Link, LLC, spółka Stripe): sprzedaje Ci Swabbie, przyjmuje płatność oraz zajmuje się podatkami i potwierdzeniami zgodnie z własną polityką prywatności. Nigdy nie widzimy danych Twojej karty. My i RevenueCat otrzymujemy Twój adres e-mail, kraj i informacje o zakupie, a RevenueCat wysyła Ci e-mailem link aktywacyjny."] },
+      { "title": "Ta strona", "list": false, "text": ["Bez analityki, bez plików cookie, bez zewnętrznych czcionek i trackerów. Strona zapamiętuje wybrany język w pamięci lokalnej przeglądarki. Strona i lista uaktualnień są hostowane na GitHub Pages, które dla bezpieczeństwa zapisuje adresy IP odwiedzających."] },
+      { "title": "Kto nam pomaga", "list": false, "text": ["RevenueCat, Inc. (USA) — status zakupu i e-maile aktywacyjne. Stripe i Link (USA, Irlandia) — płatności. GitHub, Inc. (USA) — strona i uaktualnienia. Apple — identyfikator iCloud. Zoho (UE) — poczta wsparcia. Przekazywanie danych poza UE opiera się na zabezpieczeniach tych firm (standardowe klauzule umowne UE lub EU–US Data Privacy Framework)."] },
+      { "title": "Jak długo przechowujemy dane", "list": false, "text": ["Dane zakupu — dopóki istnieje Twoja licencja i tak długo, jak wymaga prawo podatkowe. E-maile do wsparcia — do trzech lat od naszej ostatniej wymiany wiadomości. Nie przechowujemy dzienników sprawdzania uaktualnień; GitHub prowadzi własne."] },
+      { "title": "Twoje prawa", "list": false, "text": ["Możesz poprosić nas o dostęp do danych, ich poprawienie, usunięcie lub przeniesienie albo sprzeciwić się ich użyciu: napisz na swabbie@zohomail.eu i podaj swój Swabbie ID (Swabbie → Ustawienia → Licencja). Jeśli uważasz, że popełniliśmy błąd, możesz złożyć skargę do CNIL (cnil.fr) lub do organu nadzorczego w swoim kraju. Uwaga: jeśli usuniemy zapis zakupu, Swabbie nie będzie mógł już znaleźć Twojego zakupu."] },
+      { "title": "Zmiany", "list": false, "text": ["Jeśli polityka się zmieni, zaktualizujemy tę stronę i datę powyżej; o ważnych zmianach napiszemy w informacjach o wersji."] }
     ]
   },
   "terms": {
-    "meta_title": "Terms of Use — Swabbie",
-    "eyebrow": "Terms · Updated December 2026",
-    "title": "Terms of Use",
-    "lead": "The short version: try everything free for 14 days, keep Swabbie Lite free for good, and buy the full Swabbie once if you want it.",
+    "meta_title": "Warunki korzystania — Swabbie",
+    "eyebrow": "Warunki · Aktualizacja: grudzień 2026",
+    "title": "Warunki korzystania",
+    "lead": "W skrócie: przez 14 dni wszystko za darmo, Swabbie Lite za darmo na zawsze, a pełny Swabbie możesz kupić raz, jeśli zechcesz.",
     "sections": [
-      { "title": "The license", "list": false, "text": ["Swabbie is licensed to you, not sold. You may install it on the Macs you use. Every new install gets the full Swabbie for 14 days; after that it becomes Swabbie Lite, which you can keep using for free. The full Swabbie is a one-time purchase: it works on all your Macs signed in to the same Apple Account (or on one Mac without iCloud) and includes every update in Swabbie 2. Please don’t resell or redistribute it or get around the license check."] },
-      { "title": "Buying", "list": false, "text": ["Link (Link, LLC, part of Stripe) is the merchant of record: your purchase, payment, taxes and receipt are with Link under the terms shown at checkout. Prices include taxes."] },
-      { "title": "Refunds", "list": false, "text": ["If Swabbie isn’t right for you, write to swabbie@zohomail.eu or reply to your Link receipt within 30 days of purchase and we’ll refund you. After a refund, Swabbie becomes Swabbie Lite. This doesn’t limit your rights under consumer law."] },
-      { "title": "Cleaning is your call", "list": false, "text": ["Swabbie deletes only what you confirm. Caches are deleted for good (apps recreate them); apps and their leftovers go to the Trash unless you turn on “Delete apps right away, bypassing the Trash” in Settings. Keep a backup, such as Time Machine. To the extent the law allows, we aren’t liable for files you chose to delete; nothing here limits liability that the law doesn’t let us limit."] },
-      { "title": "Updates and changes", "list": false, "text": ["Swabbie checks for updates daily; installing them is up to you. If these terms change, the new version applies from the date above."] },
-      { "title": "Law", "list": false, "text": ["French law applies. If you’re a consumer, you keep the protection of the mandatory laws of your country and can go to your local courts."] },
-      { "title": "Legal notice", "list": false, "text": ["Publisher: Amuseemus, SAS (Société par Actions Simplifiée), 32 Allée de la Robertsau, 67000 Strasbourg, France · SIRET 100 328 616 00014 · swabbie@zohomail.eu.", "Host: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."] }
+      { "title": "Licencja", "list": false, "text": ["Swabbie jest Ci udostępniany na licencji, a nie sprzedawany. Możesz go zainstalować na Macach, których używasz. Każda nowa instalacja dostaje pełny Swabbie na 14 dni; potem staje się Swabbie Lite, z którego możesz dalej korzystać za darmo. Pełny Swabbie kupujesz raz: działa na wszystkich Twoich Macach zalogowanych na to samo Konto Apple (lub na jednym Macu bez iCloud) i obejmuje wszystkie uaktualnienia Swabbie 2. Prosimy, nie odsprzedawaj go, nie rozpowszechniaj i nie obchodź sprawdzania licencji."] },
+      { "title": "Zakup", "list": false, "text": ["Sprzedawcą (merchant of record) jest Link (Link, LLC, spółka Stripe): zakup, płatność, podatki i potwierdzenie są po stronie Link, na warunkach pokazanych przy płatności. Ceny zawierają podatki."] },
+      { "title": "Zwroty", "list": false, "text": ["Jeśli Swabbie Ci nie odpowiada, w ciągu 30 dni od zakupu napisz na swabbie@zohomail.eu albo odpowiedz na potwierdzenie od Link, a zwrócimy pieniądze. Po zwrocie Swabbie staje się Swabbie Lite. Nie ogranicza to Twoich praw konsumenta."] },
+      { "title": "O czyszczeniu decydujesz Ty", "list": false, "text": ["Swabbie usuwa tylko to, co potwierdzisz. Pamięć podręczna jest usuwana na stałe (aplikacje tworzą ją od nowa); aplikacje i ich pozostałości trafiają do Kosza, chyba że w Ustawieniach włączysz „Usuwaj aplikacje od razu, z pominięciem Kosza”. Rób kopie zapasowe, na przykład w Time Machine. W granicach dozwolonych przez prawo nie odpowiadamy za pliki, które postanowiłeś usunąć; nic tutaj nie ogranicza odpowiedzialności, której prawo nie pozwala ograniczyć."] },
+      { "title": "Uaktualnienia i zmiany", "list": false, "text": ["Swabbie codziennie sprawdza uaktualnienia; czy je zainstalować, decydujesz Ty. Jeśli te warunki się zmienią, nowa wersja obowiązuje od daty powyżej."] },
+      { "title": "Prawo", "list": false, "text": ["Obowiązuje prawo francuskie. Jeśli jesteś konsumentem, zachowujesz ochronę bezwzględnie obowiązujących przepisów swojego kraju i możesz zwrócić się do sądu właściwego dla miejsca zamieszkania."] },
+      { "title": "Nota prawna", "list": false, "text": ["Wydawca: Amuseemus, SAS (Société par Actions Simplifiée), 32 Allée de la Robertsau, 67000 Strasbourg, France · SIRET 100 328 616 00014 · swabbie@zohomail.eu.", "Hosting: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."] }
     ]
   },
   "script": {
