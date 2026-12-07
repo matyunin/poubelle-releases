@@ -128,6 +128,40 @@
       "text": "登録不要。広告もデータ収集もありません。"
     }
   },
+  "pricing": {
+      "eyebrow": "価格",
+      "title": "ダウンロードは無料。\n14日間はすべての機能が使えます。",
+      "lead": "試用期間が終わるとSwabbie Liteになり、メニューバーの空き容量とスワップ、ウィジェット、手動のクリーンアップはずっと無料で使えます。フル版のSwabbieは買い切りです。",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "無料",
+        "price_note": "14日間の試用期間のあとも、ずっと",
+        "items": [
+          "メニューバーに空き容量とスワップ",
+          "手動のクリーンアップすべて",
+          "デスクトップのウィジェット"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "$9.99",
+        "price_note": "買い切り · 税込 · 支払い時はお住まいの通貨で表示",
+        "items": [
+          "Liteのすべての機能",
+          "ディスクがいっぱいになる前に警告",
+          "アプリの詳細：プロセス、メモリ、ネットワーク",
+          "空き容量の警告から直接キャッシュを消去",
+          "アプリを残りのファイルごと削除",
+          "Swabbie 2のすべての新機能"
+        ],
+        "devices": "1つのApple Accountで、お使いのすべてのMacで使えます",
+        "buy": "Swabbieを購入",
+        "no_subscription": "サブスクリプションなし"
+      },
+      "already": "購入済みですか？新しいMacのために買い直す必要はありません。",
+      "already_link": "アクティベートの方法",
+      "payment_note": "支払いはStripeが処理します。領収書と銀行の明細にはLink（LINK.COM* SWABBIE）と表示されます。Linkにカードを保存する必要はありません。Apple PayはSafariで使えます。"
+    },
   "install": {
     "eyebrow": "インストール",
     "title": "1分で準備完了",
@@ -152,19 +186,183 @@
     "title": "リリース履歴",
     "empty": "最初のバージョンがまもなくここに表示されます。"
   },
+  "faq": {
+      "eyebrow": "FAQ",
+      "title": "よくある質問",
+      "items": [
+        {
+          "q": "サブスクリプションですか？",
+          "a": "いいえ。一度支払えば、Swabbie 2のすべてのアップデートを含むフル版をずっと使えます。"
+        },
+        {
+          "q": "試用期間が終わるとどうなりますか？",
+          "a": "Swabbie Liteになります。何も削除されず、設定もそのまま残ります。メニューバーの空き容量とスワップ、ウィジェット、手動のクリーンアップは無料で使い続けられます。いつでもSwabbieを購入すれば、警告とほかのすべての機能が戻ります。"
+        },
+        {
+          "q": "何台のMacで使えますか？",
+          "a": "同じApple AccountでサインインしているすべてのMacで使えます。それらのMacは自動でフル版になります。iCloudにサインインしていないMacでは、購入はそのMac 1台で有効です。"
+        },
+        {
+          "q": "新しいMacにした、またはmacOSを再インストールした",
+          "a": "同じApple Accountでサインインすれば、Swabbieが購入を見つけます。iCloudを使っていない場合は、新しいMacでSwabbieからの最新のメールを開き、「Open app and redeem」をクリックしてください。"
+        },
+        {
+          "q": "領収書のLinkとは何ですか？",
+          "a": "Swabbieの支払いはStripeがLinkを通じて処理しています。銀行の明細にはLINK.COM* SWABBIEと表示されます。Linkのアカウントは不要です。"
+        },
+        {
+          "q": "返金してもらえますか？",
+          "a": "はい、購入から30日以内であれば可能です。swabbie@zohomail.eu にご連絡いただくか、Linkの領収書に返信してください。返金後、SwabbieはSwabbie Liteになります。"
+        },
+        {
+          "q": "Swabbieはオンラインで購入を確認しますか？",
+          "a": "1日に1回と購入時に、このApple Accountがフル版を購入済みかどうかを購入サービスに問い合わせます。送信するのは匿名のID、アプリとmacOSのバージョン、言語だけで、ファイルについての情報は送りません。"
+        },
+        {
+          "q": "ファミリー共有や1台のMacに2人のユーザーの場合は？",
+          "a": "購入は1つのApple Accountに属します。ファミリー共有には対応していません。また、自分のApple Accountを持つmacOSユーザーごとに試用期間があります。"
+        }
+      ]
+    },
   "final": {
     "title": "仕事のためのスペースを",
     "text": "Swabbieとは、甲板をきれいに磨く水夫のこと。あなたのMacでは、ディスクがその甲板です。",
     "download": "macOS版をダウンロード"
   },
   "footer": {
-    "all_versions": "すべてのバージョン",
-    "feed": "アップデートのRSS"
+    "feed": "アップデートのRSS",
+    "privacy": "プライバシー",
+    "terms": "利用規約"
+  },
+  "thanks": {
+      "meta_title": "ありがとうございます — Swabbie",
+      "app": {
+        "title": "ありがとうございます。Swabbieを有効にしています",
+        "lead": "Swabbieに戻ってください。数秒でフル版になります。このページは閉じてもかまいません。",
+        "button": "Swabbieを開く"
+      },
+      "web": {
+        "title": "ありがとうございます。あと1ステップです",
+        "lead": "SwabbieがインストールされているMacでボタンをクリックして、フル版を有効にしてください。",
+        "button": "Swabbieで開く",
+        "fallback_title": "何も起きませんか？",
+        "no_app": {
+          "title": "このMacにはまだSwabbieがありません",
+          "text": "ダウンロードして一度開いてから、このページに戻って「Swabbieで開く」をもう一度クリックしてください。",
+          "button": "Swabbieをダウンロード"
+        },
+        "other_mac": {
+          "title": "Swabbieは別のMacにあります",
+          "text": "そのMacで「Swabbie」からのメールを開き、「Open app and redeem」をクリックしてください。"
+        }
+      },
+      "mobile": {
+        "title": "ありがとうございます。Macで完了してください",
+        "text": "SwabbieはMacで有効にします。SwabbieがインストールされているMacで「Swabbie」からのメールを開き、「Open app and redeem」をクリックしてください。このデバイスでは有効にできません。"
+      },
+      "emails": {
+        "title": "届くメール",
+        "receipt": "LinkからのPDF請求書付きの領収書。",
+        "activation": "「Swabbie」（noreply@revenuecat.com）からの、アクティベーションリンク付きのメール。英語で、モバイルデバイスについて書かれていますが、Macでは「Open app and redeem」をクリックするだけです。リンクの有効期間は1時間で、期限が切れると新しいリンクが自動で届きます。"
+      },
+      "statement": "銀行の明細には LINK.COM* SWABBIE と表示されます。",
+      "help": "うまくいきませんか？",
+      "support": "ご質問は swabbie@zohomail.eu へ。2営業日以内に返信します。"
+    },
+  "activate": {
+      "meta_title": "Swabbieのアクティベート",
+      "eyebrow": "アクティベーション",
+      "title": "フル版のSwabbieを有効にする",
+      "lead": "ほとんどの場合は自動で有効になります。そうでない場合は、下から当てはまる状況を探してください。",
+      "steps_title": "しくみ",
+      "steps": [
+        {
+          "title": "アプリで購入した場合",
+          "text": "数秒でSwabbieが自動で有効になります。"
+        },
+        {
+          "title": "このWebサイトで購入した場合",
+          "text": "Macで「Swabbie」（noreply@revenuecat.com）からのメールを開き、「Open app and redeem」をクリックしてください。"
+        },
+        {
+          "title": "ほかのMac",
+          "text": "同じApple AccountのMacは自動でフル版になります。"
+        }
+      ],
+      "cases": [
+        {
+          "q": "リンクを開いても何も起きない、またはブラウザにエラーが表示される",
+          "a": "リンクはSwabbieがインストールされたMacでのみ機能します。スマートフォン、Windows PC、SwabbieのないMacで開いた場合は、SwabbieのあるMacで同じメールを開いてください。まだSwabbieがない場合は、ダウンロードして一度開いてから、もう一度リンクをクリックしてください。"
+        },
+        {
+          "q": "Swabbieに「このリンクは無効になりました」と表示される",
+          "a": "リンクは1回だけ、1時間以内に使えます。Swabbieはすでに新しいリンクをリクエストしていて、メールボックスに届いています。このMacで「Swabbie」からの最新のメールを開いてください。"
+        },
+        {
+          "q": "メールが届かない",
+          "a": "迷惑メールやプロモーションのフォルダで noreply@revenuecat.com からのメールを探してください。支払い時にメールアドレスを間違えた場合は、購入日、金額、カード番号の下4桁をお知らせください。支払いを確認して、こちらでSwabbieを有効にします。"
+        },
+        {
+          "q": "新しいMacや再インストール",
+          "a": "同じApple Accountなら、Swabbieを開くだけで購入が見つかります。移行アシスタントとTime Machineでも購入は引き継がれます。iCloudを使わずにクリーンインストールした場合は、Swabbieからの最新のメールのリンクを使ってください。"
+        },
+        {
+          "q": "別のApple AccountのMac",
+          "a": "1回の購入は1つのApple Account、またはiCloudを使っていない1台のMacに属します。別のApple AccountのMacでメールのリンクを使うと、フル版はそのMacに移ります。以前のMacはSwabbie Liteになり、その理由を表示します。"
+        },
+        {
+          "q": "フル版を別のMacに移したい",
+          "a": "新しいMacでSwabbieからの最新のメールを開き、「Open app and redeem」をクリックしてください。リンクを使うたびに、次回用の新しいリンクが届きます。"
+        },
+        {
+          "q": "購入が別のApple Accountのものだと表示される",
+          "a": "Swabbie（設定 → ライセンス → お問い合わせ…）からご連絡ください。メールにはSwabbie IDが含まれているので、こちらで購入を移します。"
+        },
+        {
+          "q": "返金",
+          "a": "購入から30日以内に swabbie@zohomail.eu にご連絡いただくか、Linkの領収書に返信してください。返金後、SwabbieはSwabbie Liteになり、設定はそのまま残ります。"
+        }
+      ],
+      "contact": {
+        "title": "それでも解決しない場合",
+        "text": "swabbie@zohomail.eu にご連絡ください。2営業日以内に返信します。できればSwabbieからご連絡ください。設定 → ライセンス → お問い合わせ… からだとSwabbie IDが追加され、購入を探しやすくなります。"
+      }
+    },
+  "privacy": {
+    "meta_title": "プライバシーポリシー — Swabbie",
+    "eyebrow": "プライバシー · 2026年12月更新",
+    "title": "プライバシーポリシー",
+    "lead": "Swabbieはお使いのMac上で動作し、ファイルを外に出しません。このページでは、Macやこのウェブサイトから外に出るものと、その理由をすべて記載しています。",
+    "sections": [
+      { "title": "運営者", "list": false, "text": ["Swabbieは Amuseemus, SAS, 32 Allée de la Robertsau, 67000 Strasbourg, France が制作しています。以下のデータの利用方法は当社が決定します（管理者）。お問い合わせ：swabbie@zohomail.eu"] },
+      { "title": "Macに残るもの", "list": false, "text": ["Swabbieはディスク容量、メモリ、スワップ、アプリを測定し、ファイルを消去します。すべてお使いのMac上で行われます。ファイル、アプリ、フォルダに関する情報がどこかに送信されることはありません。広告なし、解析なし、トラッキングなし、アカウント不要です。"] },
+      { "title": "Swabbieが送信するものとその理由", "list": true, "text": ["アップデートの確認。Swabbieは1日に1回、swabbie.appからアップデートの一覧をダウンロードします。ほかのウェブリクエストと同様、IPアドレスとアプリのバージョンが含まれます。", "購入の確認。1日に1回、および購入時に、Swabbieは当社の購入サービス（RevenueCat）にフル版が購入済みかどうかを問い合わせます。送信するのはSwabbie ID、SwabbieとmacOSのバージョン、言語です。iCloudにサインインしている場合、IDはAppleから提供されます。Swabbie専用の識別子で、当社があなたを特定することはできません。これにより、お使いのすべてのMacが自動でフル版になります。iCloudを使わない場合、IDはランダムです。", "お問い合わせ。Swabbieの「お問い合わせ…」は、購入を探せるよう、SwabbieとmacOSのバージョン、ライセンスの状態、Swabbie IDを含むメールを作成します。送信前に内容を確認できます。"] },
+      { "title": "購入時", "list": false, "text": ["支払いはStripeの決済ページで行われます。Link（Link, LLC、Stripeのグループ会社）が販売者（merchant of record）です。LinkがSwabbieを販売し、支払いを受け取り、税金と領収書を自社のプライバシーポリシーに基づいて扱います。当社がカード情報を見ることはありません。当社とRevenueCatはメールアドレス、国、購入内容を受け取り、RevenueCatがアクティベーションリンクをメールでお送りします。"] },
+      { "title": "このウェブサイト", "list": false, "text": ["解析なし、Cookieなし、外部のフォントやトラッカーなし。選んだ言語はブラウザのローカルストレージに保存されます。サイトとアップデートの一覧はGitHub Pagesでホストされており、GitHub Pagesはセキュリティのため訪問者のIPアドレスを記録します。"] },
+      { "title": "協力会社", "list": false, "text": ["RevenueCat, Inc.（米国）— 購入状況とアクティベーションメール。StripeとLink（米国、アイルランド）— 支払い。GitHub, Inc.（米国）— ウェブサイトとアップデート。Apple — iCloudの識別子。Zoho（EU）— サポート用メール。EU域外への移転は、これらの会社が提供する保護措置（EU標準契約条項またはEU–US Data Privacy Framework）に基づきます。"] },
+      { "title": "保存期間", "list": false, "text": ["購入記録 — ライセンスが存在する間、および税法が求める期間。サポートへのメール — 最後のやり取りから最長3年。アップデート確認のログは保存しません。GitHubは独自のログを保存します。"] },
+      { "title": "あなたの権利", "list": false, "text": ["データの開示、訂正、削除、エクスポート、または利用への異議を申し立てることができます。Swabbie ID（Swabbie → 設定 → ライセンス）を添えて swabbie@zohomail.eu にご連絡ください。当社の対応に問題があるとお考えの場合は、CNIL（cnil.fr）またはお住まいの国の監督機関に苦情を申し立てることができます。なお、購入記録を削除すると、Swabbieは購入を見つけられなくなります。"] },
+      { "title": "変更", "list": false, "text": ["このポリシーを変更する場合は、このページと上記の日付を更新します。重要な変更はリリースノートでお知らせします。"] }
+    ]
+  },
+  "terms": {
+    "meta_title": "利用規約 — Swabbie",
+    "eyebrow": "利用規約 · 2026年12月更新",
+    "title": "利用規約",
+    "lead": "要するに、14日間はすべて無料で試せて、Swabbie Liteはずっと無料、フル版のSwabbieは必要なら一度だけ購入できます。",
+    "sections": [
+      { "title": "ライセンス", "list": false, "text": ["Swabbieは販売ではなく、使用許諾されるものです。お使いのMacにインストールできます。新しくインストールするたびに14日間フル版のSwabbieが使え、その後はSwabbie Liteになり、引き続き無料で使えます。フル版のSwabbieは買い切りです。同じApple AccountでサインインしているすべてのMac（またはiCloudを使わないMac 1台）で使え、Swabbie 2のすべてのアップデートが含まれます。転売・再配布や、ライセンス確認の回避はご遠慮ください。"] },
+      { "title": "購入", "list": false, "text": ["Link（Link, LLC、Stripeのグループ会社）が販売者（merchant of record）です。購入、支払い、税金、領収書は、決済時に表示される条件に基づきLinkが扱います。価格は税込みです。"] },
+      { "title": "返金", "list": false, "text": ["Swabbieが合わない場合は、購入から30日以内に swabbie@zohomail.eu にご連絡いただくか、Linkの領収書に返信してください。返金いたします。返金後、SwabbieはSwabbie Liteになります。これは消費者法上のあなたの権利を制限するものではありません。"] },
+      { "title": "何を消去するかはあなたが決めます", "list": false, "text": ["Swabbieはあなたが確認したものだけを削除します。キャッシュは完全に削除されます（アプリが再作成します）。アプリとその残りのファイルはゴミ箱に移動します。ただし、設定で「アプリをゴミ箱に入れずにすぐ削除」をオンにした場合は除きます。Time Machineなどでバックアップをとっておいてください。法律で認められる範囲で、当社はあなたが削除を選んだファイルについて責任を負いません。ただし、法律が制限を認めない責任を制限するものではありません。"] },
+      { "title": "アップデートと変更", "list": false, "text": ["Swabbieは毎日アップデートを確認します。インストールするかどうかはあなたが決めます。この規約を変更した場合、新しい規約は上記の日付から適用されます。"] },
+      { "title": "準拠法", "list": false, "text": ["フランス法が適用されます。消費者の方は、お住まいの国の強行法規による保護を受け、お住まいの地域の裁判所に訴えることができます。"] },
+      { "title": "法的情報", "list": false, "text": ["発行者：Amuseemus, SAS (Société par Actions Simplifiée), 32 Allée de la Robertsau, 67000 Strasbourg, France · SIRET 100 328 616 00014 · swabbie@zohomail.eu", "ホスティング：GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA"] }
+    ]
   },
   "script": {
     "version": "バージョン {version}",
     "latest": "最新",
-    "all_versions": "すべてのバージョン",
     "released": "バージョン {version} が登場",
     "released_more": "新機能を見る",
     "size_mb": "{n} MB",

@@ -5,7 +5,7 @@
   "description": "Один файл site/content.<язык>.json на язык. Только текст: без HTML, перенос строки — \\n. Вёрстка — в site/template.html, правила — в site/AGENTS.md.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["lang", "meta", "nav", "hero", "stage", "screenshots", "why", "features", "install", "changelog", "final", "footer", "script"],
+  "required": ["lang", "meta", "nav", "hero", "stage", "screenshots", "why", "features", "pricing", "install", "changelog", "faq", "final", "footer", "thanks", "activate", "privacy", "terms", "script"],
   "properties": {
     "$schema": { "type": "string" },
     "lang": {
@@ -111,7 +111,10 @@
             "text": { "$ref": "#/$defs/text" },
             "chips": {
               "description": "Что умеет чистить: короткие ярлыки.",
-              "type": "array", "minItems": 6, "maxItems": 14, "items": { "$ref": "#/$defs/short" }
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 14,
+              "items": { "$ref": "#/$defs/short" }
             },
             "demo": {
               "description": "Нарисованный пример окна очистки; размеры — в единицах и формате чисел языка.",
@@ -123,7 +126,9 @@
                 "total": { "$ref": "#/$defs/short" },
                 "button": { "$ref": "#/$defs/short" },
                 "rows": {
-                  "type": "array", "minItems": 4, "maxItems": 4,
+                  "type": "array",
+                  "minItems": 4,
+                  "maxItems": 4,
                   "items": {
                     "type": "object",
                     "additionalProperties": false,
@@ -139,6 +144,45 @@
         "widgets": { "$ref": "#/$defs/card" },
         "updates": { "$ref": "#/$defs/card" },
         "privacy": { "$ref": "#/$defs/card" }
+      }
+    },
+    "pricing": {
+      "description": "Цена (раздел на главной между «Возможностями» и «Установкой», флоу F-003): бесплатный Swabbie Lite и полный Swabbie. Цена — с налогом внутри; сама сумма — до итога исследования цены.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eyebrow", "title", "lead", "lite", "full", "already", "already_link", "payment_note"],
+      "properties": {
+        "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" },
+        "lead": { "$ref": "#/$defs/text" },
+        "lite": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "price", "price_note", "items"],
+          "properties": {
+            "name": { "$ref": "#/$defs/short" },
+            "price": { "$ref": "#/$defs/short" },
+            "price_note": { "$ref": "#/$defs/text" },
+            "items": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/short" } }
+          }
+        },
+        "full": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "price", "price_note", "items", "devices", "buy", "no_subscription"],
+          "properties": {
+            "name": { "$ref": "#/$defs/short" },
+            "price": { "$ref": "#/$defs/short" },
+            "price_note": { "$ref": "#/$defs/text" },
+            "items": { "type": "array", "minItems": 6, "maxItems": 6, "items": { "$ref": "#/$defs/short" } },
+            "devices": { "$ref": "#/$defs/text" },
+            "buy": { "$ref": "#/$defs/short" },
+            "no_subscription": { "$ref": "#/$defs/short" }
+          }
+        },
+        "already": { "$ref": "#/$defs/text" },
+        "already_link": { "$ref": "#/$defs/short" },
+        "payment_note": { "$ref": "#/$defs/text" }
       }
     },
     "install": {
@@ -164,6 +208,27 @@
         "empty": { "$ref": "#/$defs/text", "description": "Пока лента не загрузилась или пуста." }
       }
     },
+    "faq": {
+      "description": "Вопросы и ответы на главной (перед финальным призывом).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eyebrow", "title", "items"],
+      "properties": {
+        "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" },
+        "items": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["q", "a"],
+            "properties": { "q": { "$ref": "#/$defs/text" }, "a": { "$ref": "#/$defs/text" } }
+          }
+        }
+      }
+    },
     "final": {
       "type": "object",
       "additionalProperties": false,
@@ -177,24 +242,124 @@
     "footer": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["all_versions", "feed"],
+      "required": ["feed", "privacy", "terms"],
       "properties": {
-        "all_versions": { "$ref": "#/$defs/short" },
-        "feed": { "$ref": "#/$defs/short" }
+        "feed": { "$ref": "#/$defs/short" },
+        "privacy": { "$ref": "#/$defs/short" }, "terms": { "$ref": "#/$defs/short" }
       }
     },
+    "thanks": {
+      "description": "Страница /thanks: сюда сервис оплаты возвращает после покупки. Сама выбирает вариант: из приложения (app), с сайта (web), с телефона или Windows (mobile).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meta_title", "app", "web", "mobile", "emails", "statement", "help", "support"],
+      "properties": {
+        "meta_title": { "$ref": "#/$defs/text" },
+        "app": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["title", "lead", "button"],
+          "properties": {
+            "title": { "$ref": "#/$defs/text" },
+            "lead": { "$ref": "#/$defs/text" },
+            "button": { "$ref": "#/$defs/short" }
+          }
+        },
+        "web": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["title", "lead", "button", "fallback_title", "no_app", "other_mac"],
+          "properties": {
+            "title": { "$ref": "#/$defs/text" },
+            "lead": { "$ref": "#/$defs/text" },
+            "button": { "$ref": "#/$defs/short" },
+            "fallback_title": { "$ref": "#/$defs/short" },
+            "no_app": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["title", "text", "button"],
+              "properties": {
+                "title": { "$ref": "#/$defs/text" },
+                "text": { "$ref": "#/$defs/text" },
+                "button": { "$ref": "#/$defs/short" }
+              }
+            },
+            "other_mac": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["title", "text"],
+              "properties": { "title": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" } }
+            }
+          }
+        },
+        "mobile": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["title", "text"],
+          "properties": { "title": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" } }
+        },
+        "emails": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["title", "receipt", "activation"],
+          "properties": {
+            "title": { "$ref": "#/$defs/short" },
+            "receipt": { "$ref": "#/$defs/text" },
+            "activation": { "$ref": "#/$defs/text" }
+          }
+        },
+        "statement": { "$ref": "#/$defs/text" },
+        "help": { "$ref": "#/$defs/short" },
+        "support": { "$ref": "#/$defs/text" }
+      }
+    },
+    "activate": {
+      "description": "Страница /activate: как включить полную версию и что делать, если не получилось.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meta_title", "eyebrow", "title", "lead", "steps_title", "steps", "cases", "contact"],
+      "properties": {
+        "meta_title": { "$ref": "#/$defs/text" },
+        "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" },
+        "lead": { "$ref": "#/$defs/text" },
+        "steps_title": { "$ref": "#/$defs/short" },
+        "steps": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/card" } },
+        "cases": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["q", "a"],
+            "properties": { "q": { "$ref": "#/$defs/text" }, "a": { "$ref": "#/$defs/text" } }
+          }
+        },
+        "contact": { "$ref": "#/$defs/card" }
+      }
+    },
+    "privacy": { "$ref": "#/$defs/legal", "description": "Страница /privacy — политика конфиденциальности (F-002)." },
+    "terms": { "$ref": "#/$defs/legal", "description": "Страница /terms — условия и обязательные сведения о компании (F-002)." },
     "script": {
       "description": "Строки, которые подставляет скрипт страницы. {version} и {n} — подстановки, их не переводят и не убирают.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["version", "latest", "all_versions", "released", "released_more", "size_mb", "size_kb"],
+      "required": ["version", "latest", "released", "released_more", "size_mb", "size_kb"],
       "properties": {
         "version": { "$ref": "#/$defs/short", "pattern": "\\{version\\}", "description": "Заголовок версии в истории." },
         "latest": { "$ref": "#/$defs/short", "description": "Метка последней версии." },
-        "all_versions": { "$ref": "#/$defs/short" },
-        "released": { "$ref": "#/$defs/short", "pattern": "\\{version\\}", "description": "Плашка над заголовком: «Вышла версия {version}»." },
+        "released": {
+          "$ref": "#/$defs/short",
+          "pattern": "\\{version\\}",
+          "description": "Плашка над заголовком: «Вышла версия {version}»."
+        },
         "released_more": { "$ref": "#/$defs/short", "description": "Продолжение плашки на широких экранах." },
-        "size_mb": { "$ref": "#/$defs/short", "pattern": "\\{n\\}", "description": "Размер архива; {n} — число в формате языка." },
+        "size_mb": {
+          "$ref": "#/$defs/short",
+          "pattern": "\\{n\\}",
+          "description": "Размер архива; {n} — число в формате языка."
+        },
         "size_kb": { "$ref": "#/$defs/short", "pattern": "\\{n\\}" }
       }
     }
@@ -202,11 +367,40 @@
   "$defs": {
     "text": {
       "description": "Текст без HTML; \\n — перенос строки.",
-      "type": "string", "minLength": 1, "pattern": "^[^<>]*$"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[^<>]*$"
     },
     "short": {
       "description": "Короткая подпись в одну строку: кнопка, ссылка, ярлык.",
-      "type": "string", "minLength": 1, "maxLength": 60, "pattern": "^[^<>\\n]*$"
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60,
+      "pattern": "^[^<>\\n]*$"
+    },
+    "legal": {
+      "description": "Страница /privacy или /terms: заголовок и разделы-карточки; list — абзацы раздела показываются списком.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meta_title", "eyebrow", "title", "lead", "sections"],
+      "properties": {
+        "meta_title": { "$ref": "#/$defs/text" }, "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" }, "lead": { "$ref": "#/$defs/text" },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "list", "text"],
+            "properties": {
+              "title": { "$ref": "#/$defs/text" },
+              "list": { "type": "boolean" },
+              "text": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } }
+            }
+          }
+        }
+      }
     },
     "card": {
       "type": "object",
@@ -218,7 +412,9 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["alt"],
-      "properties": { "alt": { "$ref": "#/$defs/text", "description": "Что на картинке — для экранных дикторов и поисковиков." } }
+      "properties": {
+        "alt": { "$ref": "#/$defs/text", "description": "Что на картинке — для экранных дикторов и поисковиков." }
+      }
     }
   }
 }

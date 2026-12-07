@@ -87,6 +87,40 @@
       "text": "Ingen tilmelding, ingen reklamer, ingen dataindsamling."
     }
   },
+  "pricing": {
+      "eyebrow": "Pris",
+      "title": "Gratis at hente.\nAlt er med i 14 dage.",
+      "lead": "Efter prøveperioden bliver Swabbie til Swabbie Lite: ledig plads og swap i menulinjen, widgets og al manuel oprydning forbliver gratis for altid. Den fulde Swabbie er et engangskøb.",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "Gratis",
+        "price_note": "Efter prøveperioden på 14 dage – for altid",
+        "items": [
+          "Ledig plads og swap i menulinjen",
+          "Al manuel oprydning",
+          "Widgets på skrivebordet"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "9,99 USD",
+        "price_note": "Engangsbeløb · inkl. afgifter · i din valuta ved betaling",
+        "items": [
+          "Alt fra Lite",
+          "Advarsler, før disken bliver fuld",
+          "Appdetaljer: processer, hukommelse, netværk",
+          "Ryd caches direkte fra advarslen om lav plads",
+          "Fjern apps sammen med deres rester",
+          "Alle nye funktioner i Swabbie 2"
+        ],
+        "devices": "Virker på alle dine Mac-computere med én Apple-konto",
+        "buy": "Køb Swabbie",
+        "no_subscription": "Intet abonnement"
+      },
+      "already": "Allerede købt? Du behøver ikke købe igen til en ny Mac.",
+      "already_link": "Sådan aktiverer du",
+      "payment_note": "Betalinger håndteres af Stripe. På kvitteringen og kontoudtoget står der Link (LINK.COM* SWABBIE); du behøver ikke gemme dit kort hos Link. Apple Pay virker i Safari."
+    },
   "install": {
     "eyebrow": "Installation",
     "title": "Klar på et minut",
@@ -102,19 +136,183 @@
     "title": "Versionshistorik",
     "empty": "Den første version dukker snart op her."
   },
+  "faq": {
+      "eyebrow": "FAQ",
+      "title": "Spørgsmål og svar",
+      "items": [
+        {
+          "q": "Er det et abonnement?",
+          "a": "Nej. Du betaler én gang og beholder den fulde Swabbie, inklusive alle opdateringer i Swabbie 2."
+        },
+        {
+          "q": "Hvad sker der, når prøveperioden slutter?",
+          "a": "Swabbie bliver til Swabbie Lite. Intet slettes, og dine indstillinger er bevaret; ledig plads og swap i menulinjen, widgets og al manuel oprydning virker fortsat gratis. Køb Swabbie, når du vil, for at få advarsler og de øvrige fulde funktioner tilbage."
+        },
+        {
+          "q": "På hvor mange Mac-computere kan jeg bruge den?",
+          "a": "På alle dine Mac-computere, der er logget ind med samme Apple-konto – de bliver selv til den fulde version. På en Mac, der ikke er logget ind på iCloud, gælder købet den ene Mac."
+        },
+        {
+          "q": "Jeg har fået en ny Mac eller geninstalleret macOS",
+          "a": "Log ind med samme Apple-konto, så finder Swabbie dit køb. Ingen iCloud? Åbn den nyeste e-mail fra Swabbie på den nye Mac, og klik på “Open app and redeem”."
+        },
+        {
+          "q": "Hvem er Link på min kvittering?",
+          "a": "Betalinger for Swabbie håndteres af Stripe via Link. På dit kontoudtog står LINK.COM* SWABBIE. Du behøver ikke en Link-konto."
+        },
+        {
+          "q": "Kan jeg få pengene tilbage?",
+          "a": "Ja, inden for 30 dage efter købet. Skriv til swabbie@zohomail.eu, eller svar på din kvittering fra Link. Efter en refusion bliver Swabbie til Swabbie Lite."
+        },
+        {
+          "q": "Tjekker Swabbie mit køb online?",
+          "a": "Én gang om dagen og ved køb spørger Swabbie købstjenesten, om denne Apple-konto har købt den fulde version. Den sender et anonymt id, app- og macOS-versionen og dit sprog – intet om dine filer."
+        },
+        {
+          "q": "Familiedeling eller to brugere på én Mac?",
+          "a": "Et køb hører til én Apple-konto. Familiedeling understøttes ikke, og hver macOS-bruger med sin egen Apple-konto har sin egen prøveperiode."
+        }
+      ]
+    },
   "final": {
     "title": "Gør plads til dit arbejde",
     "text": "En swabbie er matrosen, der holder dækket rent med svaberen. Dit dæk er disken.",
     "download": "Hent til macOS"
   },
   "footer": {
-    "all_versions": "Alle versioner",
-    "feed": "Opdateringer via RSS"
+    "feed": "Opdateringer via RSS",
+    "privacy": "Privatliv",
+    "terms": "Vilkår"
+  },
+  "thanks": {
+      "meta_title": "Tak – Swabbie",
+      "app": {
+        "title": "Tak. Swabbie slås til",
+        "lead": "Gå tilbage til Swabbie – om få sekunder bliver den til den fulde version. Du kan lukke denne side.",
+        "button": "Åbn Swabbie"
+      },
+      "web": {
+        "title": "Tak. Kun ét trin mere",
+        "lead": "Klik på knappen på den Mac, hvor Swabbie er installeret, for at slå den fulde version til.",
+        "button": "Åbn i Swabbie",
+        "fallback_title": "Skete der ikke noget?",
+        "no_app": {
+          "title": "Swabbie er ikke på denne Mac endnu",
+          "text": "Hent og åbn den, kom så tilbage til denne side, og klik på “Åbn i Swabbie” igen.",
+          "button": "Hent Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie er på en anden Mac",
+          "text": "Åbn e-mailen fra “Swabbie” på den Mac, og klik på “Open app and redeem”."
+        }
+      },
+      "mobile": {
+        "title": "Tak. Gør det færdigt på din Mac",
+        "text": "Swabbie slås til fra en Mac. Åbn e-mailen fra “Swabbie” på den Mac, hvor Swabbie er installeret, og klik på “Open app and redeem” – det virker ikke på denne enhed."
+      },
+      "emails": {
+        "title": "Det kommer der i din indbakke",
+        "receipt": "En kvittering fra Link med en PDF-faktura.",
+        "activation": "En e-mail fra “Swabbie” (noreply@revenuecat.com) med aktiveringslinket. Den er på engelsk og nævner en mobilenhed – på en Mac klikker du bare på “Open app and redeem”. Linket virker i en time; udløber det, kommer der selv et nyt."
+      },
+      "statement": "På dit kontoudtog vises betalingen som LINK.COM* SWABBIE.",
+      "help": "Virker noget ikke?",
+      "support": "Spørgsmål? swabbie@zohomail.eu – vi svarer inden for 2 hverdage."
+    },
+  "activate": {
+      "meta_title": "Aktivér Swabbie",
+      "eyebrow": "Aktivering",
+      "title": "Slå den fulde Swabbie til",
+      "lead": "Det sker som regel af sig selv. Hvis ikke, så find din situation herunder.",
+      "steps_title": "Sådan virker det",
+      "steps": [
+        {
+          "title": "Købt i appen",
+          "text": "Swabbie slår sig selv til i løbet af få sekunder."
+        },
+        {
+          "title": "Købt på dette website",
+          "text": "Åbn e-mailen fra “Swabbie” (noreply@revenuecat.com) på din Mac, og klik på “Open app and redeem”."
+        },
+        {
+          "title": "Dine andre Mac-computere",
+          "text": "Mac-computere med samme Apple-konto bliver selv til den fulde version."
+        }
+      ],
+      "cases": [
+        {
+          "q": "Linket åbnede ingenting, eller browseren viser en fejl",
+          "a": "Linket virker kun på en Mac, hvor Swabbie er installeret. Hvis du åbnede det på en telefon, en Windows-pc eller en Mac uden Swabbie, så åbn den samme e-mail på din Mac med Swabbie. Har du ikke Swabbie endnu? Hent den, åbn den én gang, og klik på linket igen."
+        },
+        {
+          "q": "Swabbie siger “Dette link virker ikke længere”",
+          "a": "Hvert link virker én gang og i en time. Swabbie har allerede bedt om et nyt – det ligger i din indbakke. Åbn den nyeste e-mail fra “Swabbie” på denne Mac."
+        },
+        {
+          "q": "Der er ingen e-mail",
+          "a": "Se i mapperne Spam, Uønsket eller Kampagner efter en e-mail fra noreply@revenuecat.com. Hvis du skrev din e-mailadresse forkert ved betalingen, så skriv til os med købsdato, beløb og kortets sidste 4 cifre – vi finder din betaling og slår Swabbie til for dig."
+        },
+        {
+          "q": "En ny Mac eller en geninstallation",
+          "a": "Samme Apple-konto: Åbn bare Swabbie, den finder købet. Overførselsassistent og Time Machine tager også købet med. Ren installation uden iCloud: Brug linket i den nyeste e-mail fra Swabbie."
+        },
+        {
+          "q": "En Mac med en anden Apple-konto",
+          "a": "Et køb hører til én Apple-konto – eller til én Mac uden iCloud. Bruger du linket fra e-mailen på en Mac med en anden Apple-konto, flyttes den fulde version dertil; den tidligere Mac bliver til Swabbie Lite og siger hvorfor."
+        },
+        {
+          "q": "Jeg vil flytte den fulde version til en anden Mac",
+          "a": "Åbn den nyeste e-mail fra Swabbie på den nye Mac, og klik på “Open app and redeem”. Hver gang du bruger et link, kommer der et nyt til næste gang."
+        },
+        {
+          "q": "Swabbie siger, at købet hører til en anden Apple-konto",
+          "a": "Skriv til os fra Swabbie (Indstillinger → Licens → Kontakt os…) – e-mailen indeholder allerede dit Swabbie-id, og vi flytter købet."
+        },
+        {
+          "q": "Refusioner",
+          "a": "Skriv inden for 30 dage efter købet til swabbie@zohomail.eu, eller svar på din kvittering fra Link. Efter en refusion bliver Swabbie til Swabbie Lite; dine indstillinger bliver."
+        }
+      ],
+      "contact": {
+        "title": "Sidder du stadig fast?",
+        "text": "Skriv til swabbie@zohomail.eu – vi svarer inden for 2 hverdage. Skriv gerne fra Swabbie: Indstillinger → Licens → Kontakt os… tilføjer dit Swabbie-id, som hjælper os med at finde dit køb."
+      }
+    },
+  "privacy": {
+    "meta_title": "Privatlivspolitik – Swabbie",
+    "eyebrow": "Privatliv · Opdateret december 2026",
+    "title": "Privatlivspolitik",
+    "lead": "Swabbie arbejder på din Mac og holder dine filer for sig selv. Her står alt, hvad der forlader din Mac eller dette website, og hvorfor.",
+    "sections": [
+      { "title": "Hvem vi er", "list": false, "text": ["Swabbie laves af Amuseemus, SAS, 32 Allée de la Robertsau, 67000 Strasbourg, France. Vi bestemmer, hvordan oplysningerne nedenfor bruges (dataansvarlig). Spørgsmål: swabbie@zohomail.eu."] },
+      { "title": "Det, der bliver på din Mac", "list": false, "text": ["Swabbie måler diskplads, hukommelse, swap og apps og rydder filer op – alt sammen på din Mac. Intet om dine filer, apps eller mapper sendes nogen steder hen. Ingen reklamer, ingen analyse, ingen sporing, ingen konto."] },
+      { "title": "Hvad Swabbie sender, og hvorfor", "list": true, "text": ["Søgning efter opdateringer. Én gang om dagen henter Swabbie listen over opdateringer fra swabbie.app. Som enhver webforespørgsel indeholder den din IP-adresse og appversionen.", "Kontrol af købet. Én gang om dagen, og når du køber, spørger Swabbie vores købstjeneste (RevenueCat), om den fulde version er købt. Den sender et Swabbie-id, versionerne af Swabbie og macOS og dit sprog. Er du logget ind på iCloud, kommer id’et fra Apple: et id, der kun gælder Swabbie, og som ikke fortæller os, hvem du er – sådan bliver alle dine Mac-computere selv til den fulde version. Uden iCloud er id’et tilfældigt.", "Når du skriver til os. “Kontakt os…” i Swabbie åbner en e-mail med dine versioner af Swabbie og macOS, licensstatus og dit Swabbie-id, så vi kan finde dit køb. Du ser den, før du sender den."] },
+      { "title": "Når du køber", "list": false, "text": ["Betalingen sker på en betalingsside fra Stripe. Link (Link, LLC, en del af Stripe) er sælger (merchant of record): Link sælger dig Swabbie, modtager betalingen og håndterer afgifter og kvitteringer efter sin egen privatlivspolitik. Vi ser aldrig dine kortoplysninger. Vi og RevenueCat modtager din e-mailadresse, dit land og købet, og RevenueCat sender dig aktiveringslinket på e-mail."] },
+      { "title": "Dette website", "list": false, "text": ["Ingen analyse, ingen cookies, ingen skrifttyper eller trackere fra tredjeparter. Det husker det sprog, du vælger, i din browsers lokale lager. Websitet og opdateringslisten hostes på GitHub Pages, som logger besøgendes IP-adresser af sikkerhedshensyn."] },
+      { "title": "Hvem hjælper os", "list": false, "text": ["RevenueCat, Inc. (USA) – købsstatus og aktiveringsmails. Stripe og Link (USA, Irland) – betalinger. GitHub, Inc. (USA) – website og opdateringer. Apple – iCloud-id’et. Zoho (EU) – support-e-mail. Overførsler uden for EU bygger på de garantier, disse virksomheder giver (EU’s standardkontraktbestemmelser eller EU–US Data Privacy Framework)."] },
+      { "title": "Hvor længe vi gemmer det", "list": false, "text": ["Købsoplysninger – så længe din licens findes, og så længe skatteloven kræver det. Support-e-mails – op til tre år efter vores seneste kontakt. Vi gemmer ikke logfiler over søgning efter opdateringer; GitHub gemmer sine egne."] },
+      { "title": "Dine rettigheder", "list": false, "text": ["Du kan bede os om indsigt i, berigtigelse, sletning eller udlevering af dine oplysninger eller gøre indsigelse mod brugen af dem: skriv til swabbie@zohomail.eu med dit Swabbie-id (Swabbie → Indstillinger → Licens). Mener du, at vi har gjort noget forkert, kan du klage til CNIL (cnil.fr) eller tilsynsmyndigheden i dit land. Bemærk: Hvis vi sletter dit køb, kan Swabbie ikke længere finde det."] },
+      { "title": "Ændringer", "list": false, "text": ["Hvis denne politik ændres, opdaterer vi siden og datoen ovenfor; vigtige ændringer nævnes i versionsnoterne."] }
+    ]
+  },
+  "terms": {
+    "meta_title": "Brugsvilkår – Swabbie",
+    "eyebrow": "Vilkår · Opdateret december 2026",
+    "title": "Brugsvilkår",
+    "lead": "Kort fortalt: prøv det hele gratis i 14 dage, behold Swabbie Lite gratis for altid, og køb den fulde Swabbie én gang, hvis du vil.",
+    "sections": [
+      { "title": "Licensen", "list": false, "text": ["Swabbie gives dig i licens, det sælges ikke. Du må installere det på de Mac-computere, du bruger. Hver ny installation får den fulde Swabbie i 14 dage; derefter bliver det til Swabbie Lite, som du fortsat kan bruge gratis. Den fulde Swabbie er et engangskøb: den virker på alle dine Mac-computere, der er logget ind med samme Apple-konto (eller på én Mac uden iCloud), og omfatter alle opdateringer i Swabbie 2. Videresælg eller videredistribuer det ikke, og omgå ikke licenskontrollen."] },
+      { "title": "Køb", "list": false, "text": ["Link (Link, LLC, en del af Stripe) er sælger (merchant of record): dit køb, betalingen, afgifterne og kvitteringen ligger hos Link på de vilkår, der vises ved betalingen. Priserne er inklusive afgifter."] },
+      { "title": "Refusion", "list": false, "text": ["Hvis Swabbie ikke er noget for dig, så skriv til swabbie@zohomail.eu eller svar på din kvittering fra Link inden for 30 dage efter købet, så refunderer vi dig. Efter en refusion bliver Swabbie til Swabbie Lite. Det begrænser ikke dine rettigheder efter forbrugerlovgivningen."] },
+      { "title": "Du bestemmer, hvad der ryddes", "list": false, "text": ["Swabbie sletter kun det, du bekræfter. Caches slettes for altid (apps opretter dem igen); apps og deres rester havner i papirkurven, medmindre du slår “Slet apps med det samme uden om papirkurven” til i Indstillinger. Hav en sikkerhedskopi, fx med Time Machine. I det omfang loven tillader det, hæfter vi ikke for filer, du selv valgte at slette; intet her begrænser et ansvar, som loven ikke tillader at begrænse."] },
+      { "title": "Opdateringer og ændringer", "list": false, "text": ["Swabbie søger efter opdateringer dagligt; om du installerer dem, bestemmer du. Hvis disse vilkår ændres, gælder den nye version fra datoen ovenfor."] },
+      { "title": "Lovvalg", "list": false, "text": ["Fransk ret gælder. Er du forbruger, beholder du beskyttelsen i dit lands ufravigelige regler og kan gå til domstolene, hvor du bor."] },
+      { "title": "Juridiske oplysninger", "list": false, "text": ["Udgiver: Amuseemus, SAS (Société par Actions Simplifiée), 32 Allée de la Robertsau, 67000 Strasbourg, France · SIRET 100 328 616 00014 · swabbie@zohomail.eu.", "Hosting: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."] }
+    ]
   },
   "script": {
     "version": "Version {version}",
     "latest": "Nyeste",
-    "all_versions": "Alle versioner",
     "released": "Version {version} er ude",
     "released_more": "se, hvad der er nyt",
     "size_mb": "{n} MB",

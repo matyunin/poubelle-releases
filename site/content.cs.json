@@ -87,6 +87,40 @@
       "text": "Bez registrace, reklam a sběru dat."
     }
   },
+  "pricing": {
+      "eyebrow": "Cena",
+      "title": "Stažení zdarma.\n14 dní je zahrnuto vše.",
+      "lead": "Po zkušebním období se ze Swabbie stane Swabbie Lite: volné místo a swap na řádku nabídek, widgety a veškeré ruční čištění zůstávají natrvalo zdarma. Plné Swabbie se kupuje jednou.",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "Zdarma",
+        "price_note": "Po 14denním zkušebním období – natrvalo",
+        "items": [
+          "Volné místo a swap na řádku nabídek",
+          "Veškeré ruční čištění",
+          "Widgety na ploše"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "9,99 USD",
+        "price_note": "Jednorázově · včetně daní · ve vaší měně při platbě",
+        "items": [
+          "Vše z Lite",
+          "Upozornění dřív, než se disk zaplní",
+          "Podrobnosti o aplikacích: procesy, paměť, síť",
+          "Čištění mezipamětí z upozornění na místo",
+          "Odstranění aplikací i se zbytky",
+          "Všechny nové funkce Swabbie 2"
+        ],
+        "devices": "Funguje na všech vašich Macích s jedním účtem Apple",
+        "buy": "Koupit Swabbie",
+        "no_subscription": "Bez předplatného"
+      },
+      "already": "Už máte koupeno? Na nový Mac nemusíte kupovat znovu.",
+      "already_link": "Jak aktivovat",
+      "payment_note": "Platby zpracovává Stripe. Na účtence a výpisu z účtu je uveden Link (LINK.COM* SWABBIE); ukládat kartu u Link nemusíte. Apple Pay funguje v Safari."
+    },
   "install": {
     "eyebrow": "Instalace",
     "title": "Hotovo za minutu",
@@ -102,19 +136,183 @@
     "title": "Historie verzí",
     "empty": "První verze se tu brzy objeví."
   },
+  "faq": {
+      "eyebrow": "FAQ",
+      "title": "Otázky a odpovědi",
+      "items": [
+        {
+          "q": "Je to předplatné?",
+          "a": "Ne. Zaplatíte jednou a plné Swabbie vám zůstane, včetně všech aktualizací Swabbie 2."
+        },
+        {
+          "q": "Co se stane, až zkušební období skončí?",
+          "a": "Ze Swabbie se stane Swabbie Lite. Nic se nesmaže a nastavení zůstane; volné místo a swap na řádku nabídek, widgety a veškeré ruční čištění dál fungují zdarma. Kupte Swabbie kdykoli a upozornění i další plné funkce se vrátí."
+        },
+        {
+          "q": "Na kolika Macích ho můžu používat?",
+          "a": "Na všech vašich Macích přihlášených ke stejnému účtu Apple – samy se stanou plnou verzí. Na Macu bez přihlášení k iCloudu platí nákup pro tento jeden Mac."
+        },
+        {
+          "q": "Mám nový Mac nebo jsem přeinstaloval macOS",
+          "a": "Přihlaste se ke stejnému účtu Apple a Swabbie nákup najde. Bez iCloudu? Otevřete na novém Macu nejnovější e-mail od Swabbie a klikněte na „Open app and redeem“."
+        },
+        {
+          "q": "Kdo je Link na mé účtence?",
+          "a": "Platby za Swabbie zpracovává Stripe přes Link. Na výpisu z účtu je LINK.COM* SWABBIE. Účet Link nepotřebujete."
+        },
+        {
+          "q": "Můžu dostat peníze zpět?",
+          "a": "Ano, do 30 dnů od nákupu. Napište na swabbie@zohomail.eu nebo odpovězte na účtenku od Link. Po vrácení peněz se ze Swabbie stane Swabbie Lite."
+        },
+        {
+          "q": "Kontroluje Swabbie můj nákup online?",
+          "a": "Jednou denně a při nákupu se Swabbie zeptá služby nákupů, jestli tento účet Apple koupil plnou verzi. Posílá anonymní ID, verze aplikace a macOS a váš jazyk – nic o vašich souborech."
+        },
+        {
+          "q": "Rodinné sdílení nebo dva uživatelé na jednom Macu?",
+          "a": "Nákup patří jednomu účtu Apple. Rodinné sdílení není podporováno a každý uživatel macOS s vlastním účtem Apple má vlastní zkušební období."
+        }
+      ]
+    },
   "final": {
     "title": "Udělejte místo pro svou práci",
     "text": "Swabbie je anglicky plavčík, který drhne palubu. Vaší palubou je disk.",
     "download": "Stáhnout pro macOS"
   },
   "footer": {
-    "all_versions": "Všechny verze",
-    "feed": "RSS aktualizací"
+    "feed": "RSS aktualizací",
+    "privacy": "Soukromí",
+    "terms": "Podmínky"
+  },
+  "thanks": {
+      "meta_title": "Děkujeme – Swabbie",
+      "app": {
+        "title": "Děkujeme. Swabbie se zapíná",
+        "lead": "Vraťte se do Swabbie – za pár sekund se z něj stane plná verze. Tuto stránku můžete zavřít.",
+        "button": "Otevřít Swabbie"
+      },
+      "web": {
+        "title": "Děkujeme. Zbývá poslední krok",
+        "lead": "Na Macu, kde je Swabbie nainstalován, klikněte na tlačítko a zapněte plnou verzi.",
+        "button": "Otevřít ve Swabbie",
+        "fallback_title": "Nic se nestalo?",
+        "no_app": {
+          "title": "Swabbie na tomto Macu ještě není",
+          "text": "Stáhněte ho a otevřete, pak se vraťte na tuto stránku a znovu klikněte na „Otevřít ve Swabbie“.",
+          "button": "Stáhnout Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie je na jiném Macu",
+          "text": "Otevřete na tom Macu e-mail od „Swabbie“ a klikněte na „Open app and redeem“."
+        }
+      },
+      "mobile": {
+        "title": "Děkujeme. Dokončete to na Macu",
+        "text": "Swabbie se zapíná z Macu. Otevřete e-mail od „Swabbie“ na Macu, kde je Swabbie nainstalován, a klikněte na „Open app and redeem“ – na tomto zařízení to nefunguje."
+      },
+      "emails": {
+        "title": "Co vám přijde do schránky",
+        "receipt": "Účtenka od Link s fakturou v PDF.",
+        "activation": "E-mail od „Swabbie“ (noreply@revenuecat.com) s aktivačním odkazem. Je v angličtině a mluví o mobilním zařízení – na Macu stačí kliknout na „Open app and redeem“. Odkaz funguje hodinu; když vyprší, přijde sám nový."
+      },
+      "statement": "Na výpisu z účtu se platba zobrazí jako LINK.COM* SWABBIE.",
+      "help": "Něco nefunguje?",
+      "support": "Dotazy? swabbie@zohomail.eu – odpovídáme do 2 pracovních dnů."
+    },
+  "activate": {
+      "meta_title": "Aktivace Swabbie",
+      "eyebrow": "Aktivace",
+      "title": "Zapněte plné Swabbie",
+      "lead": "Většinou se to stane samo. Pokud ne, najděte svou situaci níže.",
+      "steps_title": "Jak to funguje",
+      "steps": [
+        {
+          "title": "Koupeno v aplikaci",
+          "text": "Swabbie se během pár sekund zapne sám."
+        },
+        {
+          "title": "Koupeno na tomto webu",
+          "text": "Otevřete na Macu e-mail od „Swabbie“ (noreply@revenuecat.com) a klikněte na „Open app and redeem“."
+        },
+        {
+          "title": "Vaše další Macy",
+          "text": "Macy se stejným účtem Apple se samy stanou plnou verzí."
+        }
+      ],
+      "cases": [
+        {
+          "q": "Odkaz nic neotevřel nebo prohlížeč ukazuje chybu",
+          "a": "Odkaz funguje jen na Macu s nainstalovaným Swabbie. Pokud jste ho otevřeli na telefonu, počítači s Windows nebo Macu bez Swabbie, otevřete stejný e-mail na Macu se Swabbie. Swabbie ještě nemáte? Stáhněte ho, jednou otevřete a znovu klikněte na odkaz."
+        },
+        {
+          "q": "Swabbie hlásí „Tento odkaz už nefunguje“",
+          "a": "Každý odkaz funguje jednou a hodinu. Swabbie už požádal o nový – máte ho ve schránce. Otevřete na tomto Macu nejnovější e-mail od „Swabbie“."
+        },
+        {
+          "q": "Žádný e-mail nepřišel",
+          "a": "Podívejte se do složek Spam, Nevyžádaná pošta nebo Reklamy po e-mailu od noreply@revenuecat.com. Pokud jste při platbě zadali e-mail s překlepem, napište nám datum nákupu, částku a poslední 4 číslice karty – platbu najdeme a Swabbie vám zapneme."
+        },
+        {
+          "q": "Nový Mac nebo přeinstalace",
+          "a": "Stejný účet Apple: stačí otevřít Swabbie, nákup najde. Průvodce migrací i Time Machine přenesou nákup také. Čistá instalace bez iCloudu: použijte odkaz z nejnovějšího e-mailu od Swabbie."
+        },
+        {
+          "q": "Mac s jiným účtem Apple",
+          "a": "Jeden nákup patří jednomu účtu Apple – nebo jednomu Macu bez iCloudu. Odkaz z e-mailu použitý na Macu s jiným účtem Apple tam přesune plnou verzi; předchozí Mac se stane Swabbie Lite a řekne proč."
+        },
+        {
+          "q": "Chci přesunout plnou verzi na jiný Mac",
+          "a": "Na novém Macu otevřete nejnovější e-mail od Swabbie a klikněte na „Open app and redeem“. Pokaždé, když odkaz použijete, přijde nový na příště."
+        },
+        {
+          "q": "Swabbie hlásí, že nákup patří k jinému účtu Apple",
+          "a": "Napište nám ze Swabbie (Nastavení → Licence → Napsat nám…) – e-mail už obsahuje vaše Swabbie ID a nákup přesuneme."
+        },
+        {
+          "q": "Vrácení peněz",
+          "a": "Do 30 dnů od nákupu napište na swabbie@zohomail.eu nebo odpovězte na účtenku od Link. Po vrácení peněz se ze Swabbie stane Swabbie Lite; nastavení zůstane."
+        }
+      ],
+      "contact": {
+        "title": "Pořád to nejde?",
+        "text": "Napište na swabbie@zohomail.eu – odpovídáme do 2 pracovních dnů. Pokud můžete, pište ze Swabbie: Nastavení → Licence → Napsat nám… přidá vaše Swabbie ID, podle kterého nákup najdeme."
+      }
+    },
+  "privacy": {
+    "meta_title": "Zásady ochrany soukromí — Swabbie",
+    "eyebrow": "Soukromí · Aktualizováno v prosinci 2026",
+    "title": "Zásady ochrany soukromí",
+    "lead": "Swabbie pracuje na vašem Macu a vaše soubory si nechává pro sebe. Tady je vše, co opouští váš Mac nebo tento web, a proč.",
+    "sections": [
+      { "title": "Kdo jsme", "list": false, "text": ["Swabbie vytváří Amuseemus, SAS, 32 Allée de la Robertsau, 67000 Strasbourg, France. Rozhodujeme o tom, jak se níže popsané údaje používají (správce). Dotazy: swabbie@zohomail.eu."] },
+      { "title": "Co zůstává na vašem Macu", "list": false, "text": ["Swabbie měří místo na disku, paměť, swap a aplikace a čistí soubory — vše na vašem Macu. Nic o vašich souborech, aplikacích ani složkách se nikam neposílá. Žádné reklamy, žádná analytika, žádné sledování, žádný účet."] },
+      { "title": "Co Swabbie posílá a proč", "list": true, "text": ["Kontrola aktualizací. Jednou denně Swabbie stáhne seznam aktualizací ze swabbie.app. Jako každý požadavek na webu obsahuje vaši IP adresu a verzi aplikace.", "Kontrola nákupu. Jednou denně a při nákupu se Swabbie zeptá naší nákupní služby (RevenueCat), zda je plná verze koupena. Posílá Swabbie ID, verze Swabbie a macOS a váš jazyk. Pokud jste přihlášeni k iCloudu, ID pochází od Apple: identifikátor jedinečný pro Swabbie, ze kterého nevíme, kdo jste — tak se všechny vaše Macy samy stanou plnou verzí. Bez iCloudu je ID náhodné.", "Psaní nám. „Napsat nám…“ ve Swabbie otevře e-mail s verzemi Swabbie a macOS, stavem licence a vaším Swabbie ID, abychom našli váš nákup. Před odesláním ho vidíte."] },
+      { "title": "Když nakupujete", "list": false, "text": ["Platba probíhá na platební stránce Stripe. Prodejcem (merchant of record) je Link (Link, LLC, společnost Stripe): prodává vám Swabbie, přijímá platbu a vyřizuje daně a účtenky podle vlastních zásad ochrany soukromí. Údaje o vaší kartě nikdy nevidíme. My a RevenueCat dostáváme vaši e-mailovou adresu, zemi a údaje o nákupu a RevenueCat vám e-mailem pošle aktivační odkaz."] },
+      { "title": "Tento web", "list": false, "text": ["Žádná analytika, žádné cookies, žádná cizí písma ani sledovací prvky. Web si pamatuje zvolený jazyk v místním úložišti vašeho prohlížeče. Web a seznam aktualizací hostuje GitHub Pages, který kvůli bezpečnosti zaznamenává IP adresy návštěvníků."] },
+      { "title": "Kdo nám pomáhá", "list": false, "text": ["RevenueCat, Inc. (USA) — stav nákupu a aktivační e-maily. Stripe a Link (USA, Irsko) — platby. GitHub, Inc. (USA) — web a aktualizace. Apple — identifikátor iCloudu. Zoho (EU) — e-mail podpory. Předávání mimo EU se opírá o záruky těchto společností (standardní smluvní doložky EU nebo EU–US Data Privacy Framework)."] },
+      { "title": "Jak dlouho údaje uchováváme", "list": false, "text": ["Záznamy o nákupu — dokud existuje vaše licence a jak dlouho vyžaduje daňový zákon. E-maily podpoře — až tři roky po naší poslední komunikaci. Záznamy o kontrolách aktualizací neuchováváme; GitHub si vede vlastní."] },
+      { "title": "Vaše práva", "list": false, "text": ["Můžete nás požádat o přístup k údajům, jejich opravu, výmaz nebo přenos, nebo vznést námitku proti jejich použití: napište na swabbie@zohomail.eu a uveďte své Swabbie ID (Swabbie → Nastavení → Licence). Pokud si myslíte, že jsme pochybili, můžete podat stížnost u CNIL (cnil.fr) nebo u dozorového úřadu ve své zemi. Pozor: pokud záznam o nákupu smažeme, Swabbie už váš nákup nenajde."] },
+      { "title": "Změny", "list": false, "text": ["Pokud se tyto zásady změní, aktualizujeme tuto stránku a datum výše; důležité změny uvedeme v poznámkách k verzi."] }
+    ]
+  },
+  "terms": {
+    "meta_title": "Podmínky používání — Swabbie",
+    "eyebrow": "Podmínky · Aktualizováno v prosinci 2026",
+    "title": "Podmínky používání",
+    "lead": "Stručně: 14 dní vše zdarma, Swabbie Lite zdarma navždy a plný Swabbie si jednou koupíte, pokud budete chtít.",
+    "sections": [
+      { "title": "Licence", "list": false, "text": ["Swabbie vám poskytujeme na základě licence, neprodáváme ho. Můžete ho nainstalovat na Macy, které používáte. Každá nová instalace dostane plný Swabbie na 14 dní; potom se z něj stane Swabbie Lite, který můžete dál používat zdarma. Plný Swabbie se kupuje jednou: funguje na všech vašich Macích přihlášených ke stejnému účtu Apple (nebo na jednom Macu bez iCloudu) a zahrnuje všechny aktualizace Swabbie 2. Prosíme, nepřeprodávejte ho, nešiřte ho dál a neobcházejte kontrolu licence."] },
+      { "title": "Nákup", "list": false, "text": ["Prodejcem (merchant of record) je Link (Link, LLC, společnost Stripe): nákup, platba, daně a účtenka jsou u Link, za podmínek zobrazených při platbě. Ceny zahrnují daně."] },
+      { "title": "Vrácení peněz", "list": false, "text": ["Pokud vám Swabbie nevyhovuje, napište do 30 dnů od nákupu na swabbie@zohomail.eu nebo odpovězte na účtenku od Link a peníze vám vrátíme. Po vrácení peněz se ze Swabbie stane Swabbie Lite. Vaše práva podle spotřebitelského práva tím nejsou dotčena."] },
+      { "title": "O čištění rozhodujete vy", "list": false, "text": ["Swabbie maže jen to, co potvrdíte. Mezipaměti se mažou natrvalo (aplikace si je vytvoří znovu); aplikace a jejich zbytky jdou do Koše, pokud v Nastavení nezapnete „Mazat aplikace hned, bez Koše“. Zálohujte, například pomocí Time Machine. V rozsahu, který zákon dovoluje, neodpovídáme za soubory, které jste se rozhodli smazat; nic zde neomezuje odpovědnost, kterou zákon omezit nedovoluje."] },
+      { "title": "Aktualizace a změny", "list": false, "text": ["Swabbie denně kontroluje aktualizace; zda je nainstalujete, je na vás. Pokud se tyto podmínky změní, nové znění platí od data výše."] },
+      { "title": "Rozhodné právo", "list": false, "text": ["Platí francouzské právo. Pokud jste spotřebitel, zůstává vám ochrana kogentních předpisů vaší země a můžete se obrátit na soudy v místě bydliště."] },
+      { "title": "Právní informace", "list": false, "text": ["Vydavatel: Amuseemus, SAS (Société par Actions Simplifiée), 32 Allée de la Robertsau, 67000 Strasbourg, France · SIRET 100 328 616 00014 · swabbie@zohomail.eu.", "Hosting: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."] }
+    ]
   },
   "script": {
     "version": "Verze {version}",
     "latest": "Nejnovější",
-    "all_versions": "Všechny verze",
     "released": "Vyšla verze {version}",
     "released_more": "podívejte se, co je nového",
     "size_mb": "{n} MB",

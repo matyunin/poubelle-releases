@@ -128,6 +128,40 @@
       "text": "无需注册，没有广告，不收集数据。"
     }
   },
+  "pricing": {
+      "eyebrow": "价格",
+      "title": "免费下载。\n14 天内所有功能都可用。",
+      "lead": "试用期结束后，Swabbie 会变为 Swabbie Lite：菜单栏中的可用空间和 swap、小组件和所有手动清理永久免费。完整版 Swabbie 只需一次性购买。",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "免费",
+        "price_note": "14 天试用期之后——永久免费",
+        "items": [
+          "菜单栏显示可用空间和交换内存",
+          "所有手动清理",
+          "桌面小组件"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "US$9.99",
+        "price_note": "一次性付款 · 含税 · 付款时以你的货币显示",
+        "items": [
+          "Lite 的全部功能",
+          "磁盘快满之前发出警告",
+          "App 详细信息：进程、内存、网络",
+          "直接在空间不足警告中清除缓存",
+          "移除 App 及其残留文件",
+          "Swabbie 2 的所有新功能"
+        ],
+        "devices": "使用同一个 Apple 账户的所有 Mac 均可使用",
+        "buy": "购买 Swabbie",
+        "no_subscription": "无需订阅"
+      },
+      "already": "已经购买？换新 Mac 无需再次购买。",
+      "already_link": "如何激活",
+      "payment_note": "付款由 Stripe 处理。收据和银行账单上显示为 Link（LINK.COM* SWABBIE）；无需在 Link 中保存银行卡。Apple Pay 可在 Safari 中使用。"
+    },
   "install": {
     "eyebrow": "安装",
     "title": "一分钟就好",
@@ -152,19 +186,183 @@
     "title": "版本历史",
     "empty": "第一个版本很快就会出现在这里。"
   },
+  "faq": {
+      "eyebrow": "常见问题",
+      "title": "问题与解答",
+      "items": [
+        {
+          "q": "这是订阅吗？",
+          "a": "不是。一次付款，即可永久使用完整版 Swabbie，包括 Swabbie 2 的所有更新。"
+        },
+        {
+          "q": "试用期结束后会怎样？",
+          "a": "Swabbie 会变为 Swabbie Lite。不会删除任何内容，你的设置都会保留；菜单栏中的可用空间和 swap、小组件和所有手动清理仍可免费使用。随时购买 Swabbie 即可恢复警告和其他全部功能。"
+        },
+        {
+          "q": "可以在几台 Mac 上使用？",
+          "a": "所有登录同一个 Apple 账户的 Mac 都可以使用，它们会自动变为完整版。在未登录 iCloud 的 Mac 上，购买仅对这一台 Mac 有效。"
+        },
+        {
+          "q": "我换了新 Mac 或重新安装了 macOS",
+          "a": "登录同一个 Apple 账户，Swabbie 会自动找到你的购买记录。没有 iCloud？在新 Mac 上打开 Swabbie 发来的最新邮件并点按“Open app and redeem”。"
+        },
+        {
+          "q": "收据上的 Link 是什么？",
+          "a": "Swabbie 的付款由 Stripe 通过 Link 处理。你的银行账单上显示为 LINK.COM* SWABBIE。你不需要 Link 账户。"
+        },
+        {
+          "q": "可以退款吗？",
+          "a": "可以，购买后 30 天内。请写信至 swabbie@zohomail.eu 或回复 Link 收据。退款后，Swabbie 会变为 Swabbie Lite。"
+        },
+        {
+          "q": "Swabbie 会联网检查我的购买吗？",
+          "a": "每天一次以及购买时，Swabbie 会向购买服务查询此 Apple 账户是否已购买完整版。它只发送匿名 ID、App 和 macOS 版本以及你的语言，不涉及你的任何文件。"
+        },
+        {
+          "q": "家人共享或一台 Mac 上有两个用户？",
+          "a": "一次购买属于一个 Apple 账户。不支持家人共享；拥有各自 Apple 账户的每个 macOS 用户都有自己的试用期。"
+        }
+      ]
+    },
   "final": {
     "title": "为工作腾出空间",
     "text": "Swabbie 是船上负责擦洗甲板的水手。你的甲板，就是磁盘。",
     "download": "下载 macOS 版"
   },
   "footer": {
-    "all_versions": "所有版本",
-    "feed": "更新 RSS"
+    "feed": "更新 RSS",
+    "privacy": "隐私",
+    "terms": "条款"
+  },
+  "thanks": {
+      "meta_title": "感谢购买 — Swabbie",
+      "app": {
+        "title": "谢谢。Swabbie 正在开启",
+        "lead": "回到 Swabbie——几秒钟后它就会变为完整版。你可以关闭此页面。",
+        "button": "打开 Swabbie"
+      },
+      "web": {
+        "title": "谢谢。还差最后一步",
+        "lead": "在安装了 Swabbie 的 Mac 上点按按钮，开启完整版。",
+        "button": "在 Swabbie 中打开",
+        "fallback_title": "没有反应？",
+        "no_app": {
+          "title": "这台 Mac 上还没有 Swabbie",
+          "text": "下载并打开它，然后回到此页面，再次点按“在 Swabbie 中打开”。",
+          "button": "下载 Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie 在另一台 Mac 上",
+          "text": "在那台 Mac 上打开“Swabbie”发来的邮件，并点按“Open app and redeem”。"
+        }
+      },
+      "mobile": {
+        "title": "谢谢。请在 Mac 上完成",
+        "text": "Swabbie 需要在 Mac 上开启。请在安装了 Swabbie 的 Mac 上打开“Swabbie”发来的邮件，并点按“Open app and redeem”——在此设备上无法完成。"
+      },
+      "emails": {
+        "title": "你将收到的邮件",
+        "receipt": "来自 Link 的收据，附 PDF 发票。",
+        "activation": "来自“Swabbie”（noreply@revenuecat.com）的激活链接邮件。邮件是英文的，并提到移动设备——在 Mac 上只需点按“Open app and redeem”。链接有效期为一小时；过期后会自动发来新链接。"
+      },
+      "statement": "你的银行账单上，这笔付款显示为 LINK.COM* SWABBIE。",
+      "help": "遇到问题？",
+      "support": "有疑问？请写信至 swabbie@zohomail.eu——我们会在 2 个工作日内回复。"
+    },
+  "activate": {
+      "meta_title": "激活 Swabbie",
+      "eyebrow": "激活",
+      "title": "开启完整版 Swabbie",
+      "lead": "大多数情况下会自动开启。如果没有，请在下面找到你的情况。",
+      "steps_title": "工作方式",
+      "steps": [
+        {
+          "title": "在 App 中购买",
+          "text": "Swabbie 会在几秒钟内自动开启。"
+        },
+        {
+          "title": "在本网站购买",
+          "text": "在 Mac 上打开“Swabbie”（noreply@revenuecat.com）发来的邮件，并点按“Open app and redeem”。"
+        },
+        {
+          "title": "你的其他 Mac",
+          "text": "使用同一个 Apple 账户的 Mac 会自动变为完整版。"
+        }
+      ],
+      "cases": [
+        {
+          "q": "链接打不开，或浏览器显示错误",
+          "a": "链接只能在安装了 Swabbie 的 Mac 上使用。如果你在手机、Windows 电脑或没有 Swabbie 的 Mac 上打开了它，请在装有 Swabbie 的 Mac 上打开同一封邮件。还没有 Swabbie？下载并打开一次，然后再次点按链接。"
+        },
+        {
+          "q": "Swabbie 提示“此链接已失效”",
+          "a": "每个链接只能使用一次，且有效期为一小时。Swabbie 已经申请了新链接——它就在你的收件箱里。请在这台 Mac 上打开“Swabbie”发来的最新邮件。"
+        },
+        {
+          "q": "没有收到邮件",
+          "a": "请在垃圾邮件或推广邮件文件夹中查找来自 noreply@revenuecat.com 的邮件。如果你在付款时输错了邮箱地址，请把购买日期、金额和银行卡号后 4 位发给我们——我们会找到你的付款并为你开启 Swabbie。"
+        },
+        {
+          "q": "新 Mac 或重新安装",
+          "a": "同一个 Apple 账户：直接打开 Swabbie，它会找到购买记录。“迁移助理”和“时间机器”也会一并迁移购买。不使用 iCloud 的全新安装：请使用 Swabbie 最新邮件中的链接。"
+        },
+        {
+          "q": "使用其他 Apple 账户的 Mac",
+          "a": "一次购买属于一个 Apple 账户——或一台未使用 iCloud 的 Mac。在使用其他 Apple 账户的 Mac 上使用邮件中的链接，会把完整版移到那台 Mac；原来的 Mac 会变为 Swabbie Lite 并说明原因。"
+        },
+        {
+          "q": "我想把完整版移到另一台 Mac",
+          "a": "在新 Mac 上打开 Swabbie 发来的最新邮件，并点按“Open app and redeem”。每使用一次链接，都会收到一个供下次使用的新链接。"
+        },
+        {
+          "q": "Swabbie 提示购买属于另一个 Apple 账户",
+          "a": "请在 Swabbie 中给我们写信（设置 → 许可证 → 联系我们…）——邮件中已包含你的 Swabbie ID，我们会帮你转移购买。"
+        },
+        {
+          "q": "退款",
+          "a": "购买后 30 天内，请写信至 swabbie@zohomail.eu 或回复 Link 收据。退款后，Swabbie 会变为 Swabbie Lite；你的设置会保留。"
+        }
+      ],
+      "contact": {
+        "title": "仍然无法解决？",
+        "text": "请写信至 swabbie@zohomail.eu——我们会在 2 个工作日内回复。如果可以，请在 Swabbie 中写信：设置 → 许可证 → 联系我们… 会附上你的 Swabbie ID，帮助我们找到你的购买记录。"
+      }
+    },
+  "privacy": {
+    "meta_title": "隐私政策 — Swabbie",
+    "eyebrow": "隐私 · 更新于 2026 年 12 月",
+    "title": "隐私政策",
+    "lead": "Swabbie 在你的 Mac 上工作，你的文件不会外传。本页列出所有离开你的 Mac 或本网站的信息，以及原因。",
+    "sections": [
+      { "title": "我们是谁", "list": false, "text": ["Swabbie 由 Amuseemus, SAS, 32 Allée de la Robertsau, 67000 Strasbourg, France 制作。下述数据的使用方式由我们决定（数据控制者）。如有疑问：swabbie@zohomail.eu。"] },
+      { "title": "留在你 Mac 上的内容", "list": false, "text": ["Swabbie 测量磁盘空间、内存、swap 和 App，并清理文件——全部在你的 Mac 上完成。关于你的文件、App 或文件夹的任何信息都不会发送到任何地方。没有广告，没有分析，没有跟踪，无需账户。"] },
+      { "title": "Swabbie 发送什么，为什么", "list": true, "text": ["检查更新。Swabbie 每天从 swabbie.app 下载一次更新列表。和任何网络请求一样，它会带上你的 IP 地址和 App 版本。", "检查购买。每天一次，以及在你购买时，Swabbie 会询问我们的购买服务（RevenueCat）完整版是否已购买。它发送 Swabbie ID、Swabbie 和 macOS 的版本以及你的语言。如果你已登录 iCloud，ID 来自 Apple：这是 Swabbie 专用的标识符，我们无法据此知道你是谁——正因如此，你的所有 Mac 才会自动变为完整版。没有 iCloud 时，ID 是随机的。", "给我们写信。Swabbie 中的“联系我们…”会打开一封邮件，包含你的 Swabbie 和 macOS 版本、许可证状态和 Swabbie ID，方便我们找到你的购买记录。发送前你可以看到邮件内容。"] },
+      { "title": "购买时", "list": false, "text": ["付款在 Stripe 的结账页面完成。Link（Link, LLC，Stripe 旗下公司）是正式卖方（merchant of record）：由它向你出售 Swabbie、收取付款，并按其自己的隐私政策处理税费和收据。我们永远看不到你的银行卡信息。我们和 RevenueCat 会收到你的电子邮件地址、国家/地区和购买信息，RevenueCat 会通过邮件发送激活链接。"] },
+      { "title": "本网站", "list": false, "text": ["没有分析，没有 Cookie，没有第三方字体或跟踪器。网站会在浏览器的本地存储中记住你选择的语言。网站和更新列表托管在 GitHub Pages 上，出于安全原因，GitHub Pages 会记录访问者的 IP 地址。"] },
+      { "title": "谁在帮助我们", "list": false, "text": ["RevenueCat, Inc.（美国）——购买状态和激活邮件。Stripe 和 Link（美国、爱尔兰）——付款。GitHub, Inc.（美国）——网站和更新。Apple——iCloud 标识符。Zoho（欧盟）——支持邮箱。向欧盟以外传输数据依赖这些公司提供的保障措施（欧盟标准合同条款或 EU–US Data Privacy Framework）。"] },
+      { "title": "我们保存多久", "list": false, "text": ["购买记录——在你的许可证存在期间，以及税法要求的期限内。支持邮件——自我们最后一次通信起最多三年。我们不保存检查更新的日志；GitHub 保存它自己的日志。"] },
+      { "title": "你的权利", "list": false, "text": ["你可以要求我们提供、更正、删除或导出你的数据，或反对我们使用这些数据：请附上你的 Swabbie ID（Swabbie → 设置 → 许可证）写信至 swabbie@zohomail.eu。如果你认为我们做得不对，可以向 CNIL（cnil.fr）或你所在地的监管机构投诉。请注意：如果我们删除了你的购买记录，Swabbie 将无法再找到你的购买。"] },
+      { "title": "变更", "list": false, "text": ["如果本政策有变更，我们会更新本页和上方的日期；重要变更会在版本说明中提及。"] }
+    ]
+  },
+  "terms": {
+    "meta_title": "使用条款 — Swabbie",
+    "eyebrow": "条款 · 更新于 2026 年 12 月",
+    "title": "使用条款",
+    "lead": "简单来说：免费试用全部功能 14 天，Swabbie Lite 永久免费，想要的话可一次性购买完整版 Swabbie。",
+    "sections": [
+      { "title": "许可", "list": false, "text": ["Swabbie 是授权给你使用，而不是出售给你。你可以将它安装在你使用的 Mac 上。每次新安装都可使用完整版 Swabbie 14 天；之后它会变为 Swabbie Lite，你可以继续免费使用。完整版 Swabbie 是一次性购买：可在登录同一个 Apple 账户的所有 Mac 上使用（或在一台未使用 iCloud 的 Mac 上使用），并包含 Swabbie 2 的所有更新。请勿转售或再分发，也请勿绕过许可证检查。"] },
+      { "title": "购买", "list": false, "text": ["Link（Link, LLC，Stripe 旗下公司）是正式卖方（merchant of record）：你的购买、付款、税费和收据均由 Link 依照结账时显示的条款处理。价格已含税。"] },
+      { "title": "退款", "list": false, "text": ["如果 Swabbie 不适合你，请在购买后 30 天内写信至 swabbie@zohomail.eu 或回复 Link 收据，我们会为你退款。退款后，Swabbie 会变为 Swabbie Lite。这不限制你依据消费者保护法享有的权利。"] },
+      { "title": "清理什么由你决定", "list": false, "text": ["Swabbie 只删除你确认的内容。缓存会被永久删除（App 会重新创建）；App 及其残留文件会移到废纸篓，除非你在设置中开启“立即删除 App，不经过废纸篓”。请做好备份，例如使用 Time Machine。在法律允许的范围内，我们不对你选择删除的文件负责；本条款不限制法律不允许限制的责任。"] },
+      { "title": "更新与变更", "list": false, "text": ["Swabbie 每天检查更新；是否安装由你决定。如果本条款有变更，新版本自上方日期起生效。"] },
+      { "title": "适用法律", "list": false, "text": ["适用法国法律。如果你是消费者，你仍受你所在国家强制性法律的保护，并可向你居住地的法院起诉。"] },
+      { "title": "法律信息", "list": false, "text": ["发布者：Amuseemus, SAS (Société par Actions Simplifiée), 32 Allée de la Robertsau, 67000 Strasbourg, France · SIRET 100 328 616 00014 · swabbie@zohomail.eu", "托管：GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA"] }
+    ]
   },
   "script": {
     "version": "版本 {version}",
     "latest": "最新",
-    "all_versions": "所有版本",
     "released": "版本 {version} 已发布",
     "released_more": "看看有什么新功能",
     "size_mb": "{n} MB",

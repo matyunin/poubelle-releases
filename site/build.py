@@ -3,7 +3,8 @@
 Только стандартная библиотека Python; для WebP-копий скриншотов — cwebp (brew install webp).
 Контракт для авторов текстов — site/AGENTS.md.
 
-  python3 site/build.py           — проверить все тексты и собрать сайт: /<язык>/index.html, /index.html, /sitemap.xml;
+  python3 site/build.py           — проверить все тексты и собрать сайт: /<язык>/index.html, /<язык>/thanks/,
+                                    /<язык>/activate/, /<язык>/privacy/, /<язык>/terms/, переадресации на них, /sitemap.xml;
                                     рядом с каждым скриншотом PNG — его WebP-копия (новая или обновлённая, если PNG свежее)
   python3 site/build.py --check   — только проверить, ничего не записывая (WebP-копии должны уже быть)
   python3 site/build.py langs     — коды языков сайта по одному в строке (порядок — как в приложении)
@@ -15,6 +16,13 @@ import concurrent.futures, html, json, os, pathlib, re, shutil, struct, subproce
 SITE = pathlib.Path(__file__).resolve().parent
 ROOT = SITE.parent
 BASE_URL = "https://swabbie.app/"
+# Ссылка на оплату полной версии без ID покупателя (путь 2 — покупка на сайте, флоу F-003). Пока — песочница
+# RevenueCat; боевую ссылку подставляют при включении продаж (F-003, часть F). Сервис оплаты возвращает на
+# {BASE_URL}thanks/ с параметрами redeem_url и app_user_id.
+PURCHASE_URL = "https://pay.rev.cat/fziiqraefyujtzus/"                # боевая ссылка (предложение «live»), F-002
+# Страницы одного языка: путь внутри /<язык>/ и признак для шаблона. thanks/ поисковикам не показываем.
+PAGES = [("", "page_home"), ("thanks/", "page_thanks"), ("activate/", "page_activate"),
+         ("privacy/", "page_privacy"), ("terms/", "page_terms")]          # privacy, terms — F-002
 
 # Языки — тот же список и порядок (по числу носителей), что AppLanguage.all в приложении и LANGUAGES в
 # scripts/l10n.py основного репозитория; release.sh сверяет их. Самоназвание и локаль для og:locale.
@@ -291,31 +299,51 @@ def load_all():
     return contents, errs
 
 
-def page_context(code, data, built, errs):
+def download_url():
+    """Установочный образ текущей версии — первая версия ленты macos/feed.xml (<swabbie:dmg>, иначе <enclosure>).
+    Это единственная ссылка сайта на GitHub (правило 2026-12-07): ни списка релизов, ни «All versions».
+    Скрипт страницы подставляет то же самое из ленты; здесь — для тех, у кого скрипт не работает."""
+    import xml.etree.ElementTree as ET
+    item = ET.parse(ROOT / "macos" / "feed.xml").getroot().find("channel/item")
+    if item is None:
+        return None
+    el = item.find("{https://swabbie.app/xml/feed}dmg")
+    el = el if el is not None else item.find("enclosure")
+    return el.get("url") if el is not None else None
+
+
+def page_context(code, data, built, errs, path="", flag="page_home"):
     shots = {k: screenshot(code, k, v["alt"], errs, f"content.{code}.json: screenshots.{k}")
              for k, v in data["screenshots"].items()}
     names = {c: (n, loc) for c, n, loc in LANGUAGES}
     langs = [{"code": c, "name": names[c][0], "current": c == code} for c in built]
     alternates = "\n".join(
-        f'<link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/">' for c in built
-    ) + f'\n<link rel="alternate" hreflang="x-default" href="{BASE_URL}">'
+        f'<link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/{path}">' for c in built
+    ) + f'\n<link rel="alternate" hreflang="x-default" href="{BASE_URL}{path}">'
+    root = "../" * (1 + path.count("/"))       # от /<язык>/[страница/] до корня сайта
     # Строки для скрипта страницы: история версий, размер архива, «вышла версия».
-    script = {"lang": code, "langs": built, "source": SOURCE, **data["script"]}
+    script = {"lang": code, "langs": built, "source": SOURCE, "root": root, **data["script"]}
+    title = {"page_thanks": data["thanks"]["meta_title"], "page_activate": data["activate"]["meta_title"],
+             "page_privacy": data["privacy"]["meta_title"], "page_terms": data["terms"]["meta_title"]}.get(flag, data["meta"]["title"])
     return {
         **data, "shots": shots, "langs": langs, "current_name": names[code][0],
-        "og_locale": names[code][1], "url": f"{BASE_URL}{code}/", "base_url": BASE_URL,
-        "alternates": alternates,
+        "og_locale": names[code][1], "url": f"{BASE_URL}{code}/{path}", "base_url": BASE_URL,
+        "alternates": alternates, "root": root, "page_path": path, "page_title": title,
+        "home_href": "#top" if flag == "page_home" else f"{root}{code}/", "purchase_url": PURCHASE_URL,
+        "download_url": DOWNLOAD_URL,
+        **{f: f == flag for _, f in PAGES},
         "script_json": json.dumps(script, ensure_ascii=False).replace("</", "<\\/"),
     }
 
 
-def redirect_page(built, meta):
+def redirect_page(built, meta, path=""):
     """Корень сайта: выбор языка — сохранённый на сайте, иначе по языкам браузера, иначе английский.
     meta — тексты исходного языка: по ним мессенджеры строят превью ссылки на swabbie.app."""
     e = html.escape
-    links = "\n".join(f'<li><a href="{c}/" hreflang="{c}" lang="{c}">{html.escape(n)}</a></li>'
+    up = "../" * path.count("/")               # от /<страница>/ до корня сайта
+    links = "\n".join(f'<li><a href="{up}{c}/{path}" hreflang="{c}" lang="{c}">{html.escape(n)}</a></li>'
                       for c, n, _ in LANGUAGES if c in built)
-    alternates = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/">' for c in built)
+    alternates = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/{path}">' for c in built)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -330,12 +358,12 @@ def redirect_page(built, meta):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
-<meta property="og:url" content="{BASE_URL}">
+<meta property="og:url" content="{BASE_URL}{path}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="{up}assets/favicon.png">
+<link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
 {alternates}
-<link rel="alternate" hreflang="x-default" href="{BASE_URL}">
+<link rel="alternate" hreflang="x-default" href="{BASE_URL}{path}">
 <script>
 (() => {{
   const langs = {json.dumps(built)};
@@ -343,10 +371,10 @@ def redirect_page(built, meta):
   let saved = null;
   try {{ saved = localStorage.getItem("swabbie.lang"); }} catch (e) {{}}
   const lang = langs.includes(saved) ? saved : pick(navigator.languages || [navigator.language], langs) || "{SOURCE}";
-  location.replace(lang + "/" + location.search + location.hash);
+  location.replace("{up}" + lang + "/{path}" + location.search + location.hash);
 }})();
 </script>
-<noscript><meta http-equiv="refresh" content="0; url={SOURCE}/"></noscript>
+<noscript><meta http-equiv="refresh" content="0; url={up}{SOURCE}/{path}"></noscript>
 <style>body{{font:16px/1.5 -apple-system,system-ui,sans-serif;margin:40px;color:#55556a}}a{{color:inherit}}</style>
 </head>
 <body>
@@ -376,10 +404,15 @@ PICK_JS = """const pick = (prefs, langs) => {
 
 
 def sitemap(built):
-    alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/"/>' for c in built)
-    urls = "".join(f"\n  <url>\n    <loc>{BASE_URL}{c}/</loc>{alt}\n  </url>" for c in built)
+    urls = ""
+    for path in ("", "activate/", "privacy/", "terms/"):   # thanks/ — страница после оплаты, в поиск не нужна
+        alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/{path}"/>' for c in built)
+        urls += "".join(f"\n  <url>\n    <loc>{BASE_URL}{c}/{path}</loc>{alt}\n  </url>" for c in built)
     return (f'<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             f'xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}\n</urlset>\n')
+
+
+DOWNLOAD_URL = download_url() or BASE_URL       # без ленты — на главную (такого на сайте не бывает)
 
 
 def main(argv):
@@ -395,11 +428,12 @@ def main(argv):
     pages = {}
     if not errs:
         for code in built:
-            ctx = page_context(code, contents[code], built, errs)
-            try:
-                pages[code] = render(tree, [ctx])
-            except KeyError as e:
-                errs.append(f"content.{code}.json: {e.args[0]}")
+            for path, flag in PAGES:
+                ctx = page_context(code, contents[code], built, errs, path, flag)
+                try:
+                    pages[code + "/" + path] = render(tree, [ctx])
+                except KeyError as e:
+                    errs.append(f"content.{code}.json: {e.args[0]}")
     for w in dict.fromkeys(warnings):
         print(f"  ! {w}", file=sys.stderr)
     if errs:
@@ -411,10 +445,12 @@ def main(argv):
     if check:
         print(f"  сайт: тексты в порядке ({len(built)} из {len(CODES)} языков)")
         return 0
-    for code, page in pages.items():
-        (ROOT / code).mkdir(exist_ok=True)
-        (ROOT / code / "index.html").write_text(page)
-    (ROOT / "index.html").write_text(redirect_page(built, contents[SOURCE]["meta"]))
+    for where, page in pages.items():
+        (ROOT / where).mkdir(parents=True, exist_ok=True)
+        (ROOT / where / "index.html").write_text(page)
+    for path, _ in PAGES:
+        (ROOT / path).mkdir(parents=True, exist_ok=True)
+        (ROOT / path / "index.html").write_text(redirect_page(built, contents[SOURCE]["meta"], path))
     (ROOT / "sitemap.xml").write_text(sitemap(built))
     print(f"  сайт собран: {' '.join(built)}")
     return 0

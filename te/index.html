@@ -12,6 +12,7 @@
 <meta name="theme-color" content="#0b0b12" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f6fb" media="(prefers-color-scheme: light)">
 <link rel="canonical" href="https://swabbie.app/te/">
+
 <link rel="alternate" hreflang="en" href="https://swabbie.app/en/">
 <link rel="alternate" hreflang="zh-Hans" href="https://swabbie.app/zh-Hans/">
 <link rel="alternate" hreflang="hi" href="https://swabbie.app/hi/">
@@ -386,6 +387,84 @@ footer .lang-list a[aria-current] { color: var(--text); }
 .mini-row:nth-child(4) i { background: linear-gradient(140deg, #fdba74, #f97316); }
 .mini-row:nth-child(5) i { background: linear-gradient(140deg, #a78bfa, #7c3aed); }
 .tile .shot-narrow { display: block; max-width: 320px; margin-left: auto; margin-right: auto; }
+/* Цена (F-003) */
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 401px)); gap: 18px; justify-content: center; margin-top: 44px; align-items: start; }
+.plan { display: flex; flex-direction: column; gap: 22px; padding: 32px; border-radius: var(--radius); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.plan-full { box-shadow: inset 0 0 0 2px var(--blue); }
+.plan h3 { margin: 0 0 -16px; font-size: 20px; letter-spacing: -.01em; }
+.plan-price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: -16px; }
+.plan-price .amount { font-size: 30px; font-weight: 800; letter-spacing: -.03em; line-height: 1.06; }
+.plan-price .badge { font-size: 14px; font-weight: 600; color: var(--muted); }
+.plan-note { margin: 0; font-size: 14px; color: var(--muted); }
+.plan-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.plan-items li { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; }
+.plan-items svg { width: 20px; height: 20px; flex: none; color: var(--blue); margin-top: 2px; }
+.plan-action { display: grid; gap: 12px; justify-items: start; }
+.plan-action p { margin: 0; font-size: 15px; color: var(--muted); }
+.already { margin: 26px 0 0; text-align: center; color: var(--muted); font-size: 16px; }
+.already a, a.more { color: var(--blue); font-weight: 700; text-decoration: none; }
+@media (max-width: 600px) { .already a { display: block; margin-top: 8px; } }
+.payment-note { margin: 14px auto 0; max-width: 640px; text-align: center; color: var(--faint); font-size: 15px; }
+@media (max-width: 860px) { .plans { grid-template-columns: minmax(0, 1fr); } .plan { padding: 26px; } }
+
+/* Вопросы и ответы (F-003): главная и /activate */
+.qa-list { display: grid; gap: 12px; max-width: 820px; margin: 40px auto 0; }
+.qa { border-radius: 16px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); padding: 20px 24px; }
+.qa summary { display: flex; align-items: center; gap: 16px; cursor: pointer; list-style: none; font-size: 19px; font-weight: 700; line-height: 1.55; }
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary span { flex: 1; }
+.qa .chev { width: 20px; height: 20px; flex: none; color: var(--muted); transition: transform .2s; }
+.qa[open] .chev { transform: rotate(180deg); }
+.qa p { margin: 10px 0 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 600px) { .qa { padding: 18px 20px; } }
+
+/* /thanks и /activate (F-003) */
+.page { position: relative; z-index: 1; padding: 70px 0 0; }
+.thanks { max-width: 560px; margin: 0 auto; padding: 44px 40px; border-radius: 30px; text-align: center; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.thanks-icon { width: 96px; height: 96px; margin: 0 auto; }
+.thanks h1 { margin: 18px 0 12px; font-size: clamp(30px, 3vw, 32px); line-height: 1.06; letter-spacing: -.03em; }
+.thanks .lead { font-size: 18px; }
+.thanks .cta { margin-top: 28px; }
+.thanks:not([data-variant="app"]) .v-app, .thanks:not([data-variant="web"]) .v-web, .thanks:not([data-variant="mobile"]) .v-mobile { display: none; }
+.fallback { margin-top: 30px; animation: fade .4s ease both; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } }
+.fallback h2 { margin: 0 0 14px; font-size: 16px; letter-spacing: 0; }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; text-align: left; align-items: start; }
+.option { padding: 20px; border-radius: 16px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); display: grid; gap: 10px; justify-items: start; }
+.option .ic { width: 24px; height: 24px; color: var(--blue); }
+.option h3 { margin: 0; font-size: 16px; }
+.option p { margin: 0; font-size: 15px; color: var(--muted); }
+.devices { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 22px; color: var(--faint); font-size: 18px; }
+.devices .ic-phone { width: 22px; height: 22px; }
+.devices .ic-mac { width: 26px; height: 26px; color: var(--blue); }
+.after { max-width: 560px; margin: 0 auto; }
+.inbox { margin-top: 36px; display: grid; gap: 14px; }
+.inbox h2 { margin: 0; font-size: 16px; letter-spacing: 0; }
+.inbox p { margin: 0; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: var(--muted); }
+.inbox svg { width: 20px; height: 20px; flex: none; margin-top: 1px; }
+.notes { margin-top: 26px; display: grid; gap: 8px; font-size: 15px; color: var(--faint); }
+.notes p { margin: 0; }
+a.more { font-weight: 600; }
+.page-activate, .page-legal { padding-top: 80px; }
+.steps-title { margin: 40px 0 0; text-align: center; font-size: 20px; }
+.page-activate .steps { margin-top: 18px; }
+.page-activate .qa-list { margin-top: 44px; }
+.contact { max-width: 820px; margin: 30px auto 0; padding: 28px; border-radius: var(--radius); background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
+.contact h3 { margin: 0 0 8px; font-size: 20px; }
+.contact p { margin: 0; color: var(--muted); font-size: 16px; }
+/* /privacy, /terms (F-002): разделы — карточки .contact; первая — 40 от заголовка, дальше — 12 */
+.legal { padding-top: 10px; }
+.legal .contact { margin-top: 12px; }
+.legal .contact:first-child { margin-top: 30px; }
+.legal .dots { margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 16px; }
+.legal .dots li::before { content: "• "; }
+@media (max-width: 600px) {
+  .page { padding-top: 44px; }
+  .thanks { padding: 32px 22px; }
+  .thanks h1 { font-size: 22px; }
+  .options { grid-template-columns: 1fr; }
+  .contact { padding: 22px; }
+}
 </style>
 </head>
 <body>
@@ -438,9 +517,10 @@ footer .lang-list a[aria-current] { color: var(--text); }
         
       </ul>
     </details>
-    <a class="btn btn-primary btn-sm js-download" href="https://github.com/matyunin/poubelle-releases/releases">డౌన్‌లోడ్</a>
+    <a class="btn btn-primary btn-sm js-download" href="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.2.0/Swabbie-2.2.0.dmg">డౌన్‌లోడ్</a>
   </div>
 </nav>
+
 
 <header class="hero" id="top">
   <div class="wrap">
@@ -448,7 +528,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     <h1>మీ Mac ఖాళీ స్థలంపై<br><span class="grad">నిరంతర నిఘా</span></h1>
     <p class="lead">Swabbie మెనూ బార్‌లో ఉంటూ సిస్టమ్ డిస్క్‌ను, స్వాప్‌ను గమనిస్తుంది. స్థలం ఇంకా ఉండగానే హెచ్చరిస్తుంది, ఏ యాప్ మెమరీని తినేస్తోందో చూపిస్తుంది, గిగాబైట్‌ల స్థలాన్ని ఖాళీ చేయడంలో సహాయపడుతుంది.</p>
     <div class="cta">
-      <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases">
+      <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.2.0/Swabbie-2.2.0.dmg">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
         macOS కోసం డౌన్‌లోడ్ చేయండి <small class="js-size"></small>
       </a>
@@ -578,6 +658,34 @@ footer .lang-list a[aria-current] { color: var(--text); }
   </div>
 </section>
 
+<section id="price">
+  <div class="wrap">
+    <div class="center reveal">
+      <div class="eyebrow">ధర</div>
+      <h2>డౌన్‌లోడ్ ఉచితం.<br>14 రోజులు అన్నీ ఉంటాయి.</h2>
+      <p class="section-lead">ట్రయల్ తర్వాత Swabbie, Swabbie Lite అవుతుంది: మెనూ బార్‌లో ఖాళీ స్థలం, swap, విడ్జెట్‌లు, అన్ని మాన్యువల్ క్లీనప్‌లు ఎప్పటికీ ఉచితంగానే ఉంటాయి. ఫుల్ Swabbie ఒక్కసారి కొనుగోలు.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>Swabbie Lite</h3>
+        <div class="plan-price"><span class="amount">ఉచితం</span></div>
+        <p class="plan-note">14 రోజుల ట్రయల్ తర్వాత — ఎప్పటికీ</p>
+        <ul class="plan-items"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>మెనూ బార్‌లో ఖాళీ స్థలం, swap</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>అన్ని మాన్యువల్ క్లీనప్‌లు</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>డెస్క్‌టాప్ విడ్జెట్‌లు</span></li></ul>
+        <div class="plan-action"><a class="btn btn-ghost js-download" href="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.2.0/Swabbie-2.2.0.dmg">macOS కోసం డౌన్‌లోడ్ చేయండి</a></div>
+      </div>
+      <div class="plan plan-full reveal">
+        <h3>Swabbie</h3>
+        <div class="plan-price"><span class="amount grad">$9.99</span><span class="badge">సబ్‌స్క్రిప్షన్ లేదు</span></div>
+        <p class="plan-note">ఒక్కసారి · పన్నులతో కలిపి · చెల్లించేటప్పుడు మీ కరెన్సీలో</p>
+        <ul class="plan-items"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Liteలో ఉన్నవన్నీ</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>డిస్క్ నిండే ముందే హెచ్చరికలు</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>యాప్ వివరాలు: ప్రాసెస్‌లు, మెమరీ, నెట్‌వర్క్</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>తక్కువ స్థలం హెచ్చరిక నుండే కాష్‌లను క్లియర్ చేయండి</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>యాప్‌లను మిగిలిన ఫైల్‌లతో సహా తొలగించండి</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Swabbie 2లోని ప్రతి కొత్త ఫీచర్</span></li></ul>
+        <div class="plan-action"><a class="btn btn-primary" href="https://pay.rev.cat/fziiqraefyujtzus/">Swabbie కొనండి</a><p>ఒకే Apple ఖాతాతో మీ అన్ని Macలలో పనిచేస్తుంది</p></div>
+      </div>
+    </div>
+    <p class="already reveal">ఇప్పటికే కొన్నారా? కొత్త Mac కోసం మళ్లీ కొనాల్సిన అవసరం లేదు. <a href="../te/activate/">యాక్టివేట్ చేయడం ఎలా →</a></p>
+    <p class="payment-note reveal">చెల్లింపులను Stripe నిర్వహిస్తుంది. రసీదు, బ్యాంక్ స్టేట్‌మెంట్‌లో Link (LINK.COM* SWABBIE) అని ఉంటుంది; Linkలో కార్డ్‌ను సేవ్ చేయడం ఐచ్ఛికం. Apple Pay Safariలో పనిచేస్తుంది.</p>
+  </div>
+</section>
+
 <section id="install">
   <div class="wrap">
     <div class="center reveal">
@@ -604,23 +712,50 @@ footer .lang-list a[aria-current] { color: var(--text); }
   </div>
 </section>
 
+<section id="faq">
+  <div class="wrap">
+    <div class="center reveal">
+      <div class="eyebrow">ప్రశ్నలు</div>
+      <h2>ప్రశ్నలు, సమాధానాలు</h2>
+    </div>
+    <div class="qa-list">
+      <details class="qa reveal"><summary><span>ఇది సబ్‌స్క్రిప్షనా?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>కాదు. మీరు ఒక్కసారి చెల్లిస్తే ఫుల్ Swabbie మీదే — Swabbie 2లోని ప్రతి అప్‌డేట్‌తో సహా.</p></details>
+      <details class="qa reveal"><summary><span>ట్రయల్ ముగిసినప్పుడు ఏమవుతుంది?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Swabbie, Swabbie Lite అవుతుంది. ఏదీ తొలగించబడదు, మీ సెట్టింగ్‌లు అలాగే ఉంటాయి; మెనూ బార్‌లో ఖాళీ స్థలం, swap, విడ్జెట్‌లు, అన్ని మాన్యువల్ క్లీనప్‌లు ఉచితంగా పనిచేస్తూనే ఉంటాయి. హెచ్చరికలు, ఇతర పూర్తి ఫీచర్లు తిరిగి పొందడానికి ఎప్పుడైనా Swabbie కొనండి.</p></details>
+      <details class="qa reveal"><summary><span>ఎన్ని Macలలో వాడవచ్చు?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>ఒకే Apple ఖాతాతో సైన్ ఇన్ చేసిన మీ అన్ని Macలలో — అవి తమంతట తామే ఫుల్ వెర్షన్ అవుతాయి. iCloudలో సైన్ ఇన్ చేయని Macలో కొనుగోలు ఆ ఒక్క Macలోనే పనిచేస్తుంది.</p></details>
+      <details class="qa reveal"><summary><span>నాకు కొత్త Mac వచ్చింది లేదా macOSని మళ్లీ ఇన్‌స్టాల్ చేశాను</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>అదే Apple ఖాతాతో సైన్ ఇన్ చేయండి, Swabbie మీ కొనుగోలును కనుగొంటుంది. iCloud లేదా? కొత్త Macలో Swabbie నుంచి వచ్చిన తాజా ఈమెయిల్‌ను తెరిచి “Open app and redeem”పై క్లిక్ చేయండి.</p></details>
+      <details class="qa reveal"><summary><span>నా రసీదులో Link ఎవరు?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Swabbie చెల్లింపులను Stripe, Link ద్వారా నిర్వహిస్తుంది. మీ బ్యాంక్ స్టేట్‌మెంట్‌లో LINK.COM* SWABBIE అని ఉంటుంది. మీకు Link ఖాతా అవసరం లేదు.</p></details>
+      <details class="qa reveal"><summary><span>డబ్బు వాపసు పొందవచ్చా?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>అవును, కొన్న 30 రోజులలోపు. swabbie@zohomail.euకి రాయండి లేదా Link రసీదుకు జవాబివ్వండి. వాపసు తర్వాత Swabbie, Swabbie Lite అవుతుంది.</p></details>
+      <details class="qa reveal"><summary><span>Swabbie నా కొనుగోలును ఆన్‌లైన్‌లో తనిఖీ చేస్తుందా?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>రోజుకు ఒకసారి, కొనేటప్పుడు, ఈ Apple ఖాతా ఫుల్ వెర్షన్ కొన్నదా అని Swabbie కొనుగోలు సేవను అడుగుతుంది. ఇది అనామక ID, యాప్ మరియు macOS వెర్షన్‌లు, మీ భాషను మాత్రమే పంపుతుంది — మీ ఫైల్‌ల గురించి ఏమీ కాదు.</p></details>
+      <details class="qa reveal"><summary><span>ఫ్యామిలీ షేరింగ్ లేదా ఒక Macలో ఇద్దరు యూజర్లు?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>ఒక కొనుగోలు ఒక Apple ఖాతాకు చెందుతుంది. ఫ్యామిలీ షేరింగ్‌కు మద్దతు లేదు, సొంత Apple ఖాతా ఉన్న ప్రతి macOS యూజర్‌కు వేర్వేరు ట్రయల్ ఉంటుంది.</p></details>
+      
+    </div>
+  </div>
+</section>
+
 <div class="wrap">
   <div class="final reveal">
     <img src="../assets/icon.png" alt="" width="96" height="96">
     <h2>మీ పనికి చోటు కల్పించండి</h2>
     <p class="section-lead" style="margin: 0 auto">Swabbie అంటే ఓడ డెక్‌ను శుభ్రంగా ఉంచే నావికుడు. మీ డెక్ — మీ డిస్క్.</p>
     <div class="cta">
-      <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases">macOS కోసం డౌన్‌లోడ్ చేయండి <small class="js-size"></small></a>
+      <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.2.0/Swabbie-2.2.0.dmg">macOS కోసం డౌన్‌లోడ్ చేయండి <small class="js-size"></small></a>
     </div>
   </div>
 </div>
+
+
+
+
+
+
 
 <footer>
   <div class="wrap">
     <span>© <span class="js-year">2026</span> Swabbie</span>
     <div class="links">
-      <a href="https://github.com/matyunin/poubelle-releases/releases">అన్ని వెర్షన్‌లు</a>
       <a href="../macos/feed.xml">అప్‌డేట్‌ల RSS</a>
+      <a href="../te/privacy/">గోప్యత</a>
+      <a href="../te/terms/">నిబంధనలు</a>
     </div>
     <ul class="lang-list" aria-label="భాష">
       <li><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a></li><li><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../bn/" hreflang="bn" lang="bn" data-lang="bn">বাংলা</a></li><li><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../mr/" hreflang="mr" lang="mr" data-lang="mr">मराठी</a></li><li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="../te/" hreflang="te" lang="te" data-lang="te" aria-current="page">తెలుగు</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../ta/" hreflang="ta" lang="ta" data-lang="ta">தமிழ்</a></li><li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="../nb/" hreflang="nb" lang="nb" data-lang="nb">Norsk bokmål</a></li>
@@ -628,13 +763,12 @@ footer .lang-list a[aria-current] { color: var(--text); }
   </div>
 </footer>
 
-<script type="application/json" id="strings">{"lang": "te", "langs": ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"], "source": "en", "version": "వెర్షన్ {version}", "latest": "తాజాది", "all_versions": "అన్ని వెర్షన్‌లు", "released": "వెర్షన్ {version} విడుదలైంది", "released_more": "కొత్తవి ఏమిటో చూడండి", "size_mb": "{n} MB", "size_kb": "{n} KB"}</script>
+<script type="application/json" id="strings">{"lang": "te", "langs": ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"], "source": "en", "root": "../", "version": "వెర్షన్ {version}", "latest": "తాజాది", "released": "వెర్షన్ {version} విడుదలైంది", "released_more": "కొత్తవి ఏమిటో చూడండి", "size_mb": "{n} MB", "size_kb": "{n} KB"}</script>
 <script>
 (() => {
   const S = JSON.parse(document.getElementById("strings").textContent);
   const L = S.lang;
   const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
-  const RELEASES = "https://github.com/matyunin/poubelle-releases/releases";
   const $$ = (s) => document.querySelectorAll(s);
   const nav = document.getElementById("nav");
   addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 8), { passive: true });
@@ -680,12 +814,46 @@ footer .lang-list a[aria-current] { color: var(--text); }
   document.addEventListener("click", (e) => { if (!lang.contains(e.target)) lang.open = false; });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lang.open) { lang.open = false; lang.querySelector("summary").focus(); } });
 
+  // Первые вопрос на главной и случай на /activate — раскрыты (как в макете).
+  $$(".qa-list").forEach((l) => l.querySelector(".qa")?.setAttribute("open", ""));
+
+  // /thanks: вариант по параметрам, с которыми сервис оплаты вернул сюда, и по устройству.
+  // app_user_id — купили из приложения (Swabbie включится сам); только redeem_url — купили на сайте;
+  // не Mac — закончить на Mac. redeem_url принимаем только как ссылку активации RevenueCat.
+  const thanks = document.querySelector(".js-thanks");
+  if (thanks) {
+    const q = new URLSearchParams(location.search);
+    const raw = q.get("redeem_url") || "";
+    const redeem = /^rc-[a-z0-9]+:\/\//i.test(raw) || /^https:\/\/api\.revenuecat\.com\//.test(raw) ? raw : "";
+    const ua = navigator.userAgent;
+    const mac = /Macintosh/.test(ua) && !(navigator.maxTouchPoints > 1);
+    const variant = !mac ? "mobile" : q.get("app_user_id") ? "app" : "web";
+    thanks.dataset.variant = variant;
+    const box = thanks.querySelector(`.v-${variant}`);
+    const open = box && box.querySelector(".js-open");
+    const fallback = thanks.querySelector(".js-fallback");
+    if (open && redeem) open.href = redeem;
+    if (variant === "web" && !redeem) {
+      // Ссылки нет (страницу открыли не после оплаты) — сразу варианты, без пустой кнопки.
+      thanks.querySelector(".js-open-box").hidden = true;
+      fallback.hidden = false;
+    } else if (variant === "web") {
+      // Нажал «Open in Swabbie», а через 2 с страница всё ещё перед глазами — приложение не открылось.
+      let left = false;
+      addEventListener("blur", () => (left = true));
+      document.addEventListener("visibilitychange", () => { if (document.hidden) left = true; });
+      open.addEventListener("click", () => { left = false; setTimeout(() => { if (!left) fallback.hidden = false; }, 2000); });
+    }
+    // На телефоне — только «закончите на Mac»: письма и выписка там ни к чему (как в макете Phone).
+    if (variant === "mobile") { document.querySelector(".js-inbox").hidden = true; document.querySelector(".js-statement").hidden = true; }
+  }
+
   // Часы в «строке меню» — живые, в формате языка страницы.
   const clock = document.querySelector(".js-clock");
   const day = new Intl.DateTimeFormat(L, { weekday: "short", day: "numeric", month: "short" });
   const time = new Intl.DateTimeFormat(L, { hour: "numeric", minute: "2-digit" });
   const tick = () => { const d = new Date(); clock.textContent = `${day.format(d)}  ${time.format(d)}`; };
-  tick(); setInterval(tick, 15000);
+  if (clock) { tick(); setInterval(tick, 15000); }
 
   // Появление блоков при прокрутке.
   const io = new IntersectionObserver((es) => es.forEach((e) => {
@@ -693,7 +861,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
   }), { rootMargin: "0px 0px -8% 0px" });
   $$(".reveal").forEach((el) => io.observe(el));
 
-  // Последняя версия и история — из той же ленты, по которой обновляется приложение.
+  // Последняя версия и история (три последние версии, без ссылок на GitHub — решение 2026-12-07) — из той же ленты, по которой обновляется приложение.
   // Описание — на языке страницы (<description xml:lang>), иначе английское.
   // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
   const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
@@ -707,7 +875,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
     return d ? d.textContent : "";
   };
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  fetch("../macos/feed.xml", { cache: "no-cache" })
+  fetch(S.root + "macos/feed.xml", { cache: "no-cache" })
     .then((r) => r.ok ? r.text() : Promise.reject(r.status))
     .then((text) => {
       const xml = new DOMParser().parseFromString(text, "application/xml");
@@ -727,23 +895,20 @@ footer .lang-list a[aria-current] { color: var(--text); }
       $$(".js-download").forEach((a) => (a.href = latest.url));
       $$(".js-size").forEach((s) => (s.textContent = `${latest.version} · ${fmtSize(latest.size)}`));
       const [before, after] = S.released.split("{version}");
-      document.querySelector(".js-pill").innerHTML =
+      const pill = document.querySelector(".js-pill");
+      const box = document.querySelector(".js-releases");
+      if (!pill || !box) return;
+      pill.innerHTML =
         `${esc(before)}<b>${esc(latest.version)}</b>${esc(after)}<span class="hide-sm"> — ${esc(S.released_more)}</span>`;
       const fmtDate = new Intl.DateTimeFormat(L, { day: "numeric", month: "long", year: "numeric" });
-      const box = document.querySelector(".js-releases");
       box.innerHTML = "";
-      items.slice(0, 6).forEach((it, i) => {
+      items.slice(0, 3).forEach((it, i) => {
         const el = document.createElement("article");
         el.className = "rel";
         el.innerHTML = `<header><h3>${esc(fill(S.version, { version: it.version }))}</h3>${i === 0 ? `<span class="latest">${esc(S.latest)}</span>` : ""}
           <time>${isNaN(it.date) ? "" : fmtDate.format(it.date)}</time></header><div class="body">${it.notes}</div>`;
         box.appendChild(el);
       });
-      if (items.length > 6) {
-        const more = document.createElement("a");
-        more.href = RELEASES; more.className = "btn btn-ghost btn-sm"; more.textContent = S.all_versions;
-        box.appendChild(more);
-      }
     })
     .catch(() => {});
 })();

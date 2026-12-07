@@ -87,6 +87,40 @@
       "text": "Tanpa pendaftaran, tanpa iklan, tanpa pengumpulan data."
     }
   },
+  "pricing": {
+      "eyebrow": "Harga",
+      "title": "Gratis diunduh.\nSemua fitur tersedia selama 14 hari.",
+      "lead": "Setelah masa uji coba, Swabbie menjadi Swabbie Lite: ruang kosong dan swap di bar menu, widget, dan semua pembersihan manual tetap gratis selamanya. Swabbie lengkap cukup dibeli sekali.",
+      "lite": {
+        "name": "Swabbie Lite",
+        "price": "Gratis",
+        "price_note": "Setelah uji coba 14 hari — selamanya",
+        "items": [
+          "Ruang kosong dan swap di bar menu",
+          "Semua pembersihan manual",
+          "Widget desktop"
+        ]
+      },
+      "full": {
+        "name": "Swabbie",
+        "price": "US$9,99",
+        "price_note": "Sekali bayar · termasuk pajak · dalam mata uang Anda saat pembayaran",
+        "items": [
+          "Semua yang ada di Lite",
+          "Peringatan sebelum disk penuh",
+          "Detail app: proses, memori, jaringan",
+          "Bersihkan cache langsung dari peringatan ruang hampir penuh",
+          "Hapus app beserta sisa filenya",
+          "Semua fitur baru di Swabbie 2"
+        ],
+        "devices": "Berfungsi di semua Mac Anda dengan satu Akun Apple",
+        "buy": "Beli Swabbie",
+        "no_subscription": "Tanpa langganan"
+      },
+      "already": "Sudah membeli? Anda tidak perlu membeli lagi untuk Mac baru.",
+      "already_link": "Cara mengaktifkan",
+      "payment_note": "Pembayaran diproses oleh Stripe. Tanda terima dan mutasi rekening Anda mencantumkan Link (LINK.COM* SWABBIE); menyimpan kartu di Link bersifat opsional. Apple Pay berfungsi di Safari."
+    },
   "install": {
     "eyebrow": "Instal",
     "title": "Siap dalam semenit",
@@ -102,19 +136,183 @@
     "title": "Riwayat rilis",
     "empty": "Versi pertama akan segera muncul di sini."
   },
+  "faq": {
+      "eyebrow": "FAQ",
+      "title": "Tanya jawab",
+      "items": [
+        {
+          "q": "Apakah ini langganan?",
+          "a": "Bukan. Anda membayar sekali dan tetap memiliki Swabbie lengkap, termasuk semua pembaruan di Swabbie 2."
+        },
+        {
+          "q": "Apa yang terjadi saat masa uji coba berakhir?",
+          "a": "Swabbie menjadi Swabbie Lite. Tidak ada yang dihapus dan pengaturan Anda tetap tersimpan; ruang kosong dan swap di bar menu, widget, dan semua pembersihan manual tetap berfungsi gratis. Beli Swabbie kapan saja untuk mendapatkan kembali peringatan dan fitur lengkap lainnya."
+        },
+        {
+          "q": "Di berapa Mac saya bisa menggunakannya?",
+          "a": "Di semua Mac Anda yang masuk dengan Akun Apple yang sama — semuanya menjadi versi lengkap dengan sendirinya. Di Mac yang tidak masuk ke iCloud, pembelian berlaku untuk Mac itu saja."
+        },
+        {
+          "q": "Saya punya Mac baru atau menginstal ulang macOS",
+          "a": "Masuk dengan Akun Apple yang sama dan Swabbie akan menemukan pembelian Anda. Tanpa iCloud? Buka email terbaru dari Swabbie di Mac baru dan klik “Open app and redeem”."
+        },
+        {
+          "q": "Siapa Link di tanda terima saya?",
+          "a": "Pembayaran untuk Swabbie diproses oleh Stripe melalui Link. Mutasi rekening Anda mencantumkan LINK.COM* SWABBIE. Anda tidak memerlukan akun Link."
+        },
+        {
+          "q": "Bisakah saya meminta pengembalian dana?",
+          "a": "Bisa, dalam 30 hari setelah pembelian. Tulis ke swabbie@zohomail.eu atau balas tanda terima dari Link. Setelah pengembalian dana, Swabbie menjadi Swabbie Lite."
+        },
+        {
+          "q": "Apakah Swabbie memeriksa pembelian saya secara online?",
+          "a": "Sekali sehari, dan saat Anda membeli, Swabbie menanyakan ke layanan pembelian apakah Akun Apple ini sudah membeli versi lengkap. Yang dikirim hanya ID anonim, versi app dan macOS, serta bahasa Anda — tidak ada apa pun tentang file Anda."
+        },
+        {
+          "q": "Berbagi Keluarga atau dua pengguna di satu Mac?",
+          "a": "Satu pembelian milik satu Akun Apple. Berbagi Keluarga tidak didukung, dan setiap pengguna macOS dengan Akun Apple sendiri punya masa uji coba sendiri."
+        }
+      ]
+    },
   "final": {
     "title": "Beri ruang untuk pekerjaan Anda",
     "text": "Swabbie adalah sebutan untuk pelaut yang menjaga geladak tetap bersih. Geladak Anda adalah disk.",
     "download": "Unduh untuk macOS"
   },
   "footer": {
-    "all_versions": "Semua versi",
-    "feed": "RSS pembaruan"
+    "feed": "RSS pembaruan",
+    "privacy": "Privasi",
+    "terms": "Ketentuan"
+  },
+  "thanks": {
+      "meta_title": "Terima kasih — Swabbie",
+      "app": {
+        "title": "Terima kasih. Swabbie sedang diaktifkan",
+        "lead": "Kembali ke Swabbie — dalam beberapa detik app akan menjadi versi lengkap. Anda dapat menutup halaman ini.",
+        "button": "Buka Swabbie"
+      },
+      "web": {
+        "title": "Terima kasih. Tinggal satu langkah",
+        "lead": "Di Mac yang terinstal Swabbie, klik tombol untuk mengaktifkan versi lengkap.",
+        "button": "Buka di Swabbie",
+        "fallback_title": "Tidak terjadi apa-apa?",
+        "no_app": {
+          "title": "Swabbie belum ada di Mac ini",
+          "text": "Unduh dan buka app-nya, lalu kembali ke halaman ini dan klik “Buka di Swabbie” lagi.",
+          "button": "Unduh Swabbie"
+        },
+        "other_mac": {
+          "title": "Swabbie ada di Mac lain",
+          "text": "Buka email dari “Swabbie” di Mac tersebut dan klik “Open app and redeem”."
+        }
+      },
+      "mobile": {
+        "title": "Terima kasih. Selesaikan di Mac Anda",
+        "text": "Swabbie diaktifkan dari Mac. Buka email dari “Swabbie” di Mac yang terinstal Swabbie dan klik “Open app and redeem” — tidak akan berfungsi di perangkat ini."
+      },
+      "emails": {
+        "title": "Yang akan masuk ke kotak masuk Anda",
+        "receipt": "Tanda terima dari Link dengan faktur PDF.",
+        "activation": "Email dari “Swabbie” (noreply@revenuecat.com) berisi tautan aktivasi. Email ini berbahasa Inggris dan menyebut perangkat seluler — di Mac, cukup klik “Open app and redeem”. Tautan berlaku satu jam; jika kedaluwarsa, tautan baru akan datang sendiri."
+      },
+      "statement": "Di mutasi rekening Anda, pembayaran tercantum sebagai LINK.COM* SWABBIE.",
+      "help": "Ada yang tidak berfungsi?",
+      "support": "Ada pertanyaan? swabbie@zohomail.eu — kami membalas dalam 2 hari kerja."
+    },
+  "activate": {
+      "meta_title": "Aktifkan Swabbie",
+      "eyebrow": "Aktivasi",
+      "title": "Aktifkan Swabbie lengkap",
+      "lead": "Biasanya ini terjadi dengan sendirinya. Jika tidak, temukan situasi Anda di bawah.",
+      "steps_title": "Cara kerjanya",
+      "steps": [
+        {
+          "title": "Dibeli di app",
+          "text": "Swabbie aktif dengan sendirinya dalam beberapa detik."
+        },
+        {
+          "title": "Dibeli di situs web ini",
+          "text": "Buka email dari “Swabbie” (noreply@revenuecat.com) di Mac Anda dan klik “Open app and redeem”."
+        },
+        {
+          "title": "Mac Anda yang lain",
+          "text": "Mac dengan Akun Apple yang sama menjadi versi lengkap dengan sendirinya."
+        }
+      ],
+      "cases": [
+        {
+          "q": "Tautan tidak membuka apa pun, atau browser menampilkan galat",
+          "a": "Tautan hanya berfungsi di Mac yang terinstal Swabbie. Jika Anda membukanya di ponsel, PC Windows, atau Mac tanpa Swabbie, buka email yang sama di Mac yang ada Swabbie-nya. Belum punya Swabbie? Unduh, buka sekali, lalu klik tautan lagi."
+        },
+        {
+          "q": "Swabbie mengatakan “Tautan ini tidak berlaku lagi”",
+          "a": "Setiap tautan hanya berfungsi sekali dan selama satu jam. Swabbie sudah meminta tautan baru — tautan itu ada di kotak masuk Anda. Buka email terbaru dari “Swabbie” di Mac ini."
+        },
+        {
+          "q": "Tidak ada email",
+          "a": "Periksa folder Spam, Sampah, atau Promosi untuk email dari noreply@revenuecat.com. Jika Anda salah mengetik alamat email saat pembayaran, kirimkan kepada kami tanggal pembelian, jumlah, dan 4 digit terakhir kartu — kami akan menemukan pembayaran Anda dan mengaktifkan Swabbie untuk Anda."
+        },
+        {
+          "q": "Mac baru atau instal ulang",
+          "a": "Akun Apple yang sama: cukup buka Swabbie, app akan menemukan pembelian. Asisten Migrasi dan Time Machine juga membawa pembelian. Instalasi bersih tanpa iCloud: gunakan tautan di email terbaru dari Swabbie."
+        },
+        {
+          "q": "Mac dengan Akun Apple lain",
+          "a": "Satu pembelian milik satu Akun Apple — atau satu Mac tanpa iCloud. Menggunakan tautan email di Mac dengan Akun Apple lain akan memindahkan versi lengkap ke sana; Mac sebelumnya menjadi Swabbie Lite dan menjelaskan alasannya."
+        },
+        {
+          "q": "Saya ingin memindahkan versi lengkap ke Mac lain",
+          "a": "Di Mac baru, buka email terbaru dari Swabbie dan klik “Open app and redeem”. Setiap kali Anda menggunakan tautan, tautan baru akan datang untuk lain kali."
+        },
+        {
+          "q": "Swabbie mengatakan pembelian milik Akun Apple lain",
+          "a": "Tulis kepada kami dari Swabbie (Pengaturan → Lisensi → Hubungi Kami…) — email sudah berisi Swabbie ID Anda, dan kami akan memindahkan pembeliannya."
+        },
+        {
+          "q": "Pengembalian dana",
+          "a": "Dalam 30 hari setelah pembelian, tulis ke swabbie@zohomail.eu atau balas tanda terima dari Link. Setelah pengembalian dana, Swabbie menjadi Swabbie Lite; pengaturan Anda tetap ada."
+        }
+      ],
+      "contact": {
+        "title": "Masih belum berhasil?",
+        "text": "Tulis ke swabbie@zohomail.eu — kami membalas dalam 2 hari kerja. Jika bisa, tulis dari Swabbie: Pengaturan → Lisensi → Hubungi Kami… menambahkan Swabbie ID Anda, yang membantu kami menemukan pembelian."
+      }
+    },
+  "privacy": {
+    "meta_title": "Kebijakan Privasi — Swabbie",
+    "eyebrow": "Privasi · Diperbarui Desember 2026",
+    "title": "Kebijakan Privasi",
+    "lead": "Swabbie bekerja di Mac Anda dan menyimpan file Anda untuk dirinya sendiri. Halaman ini mencantumkan semua yang keluar dari Mac Anda atau situs web ini, dan alasannya.",
+    "sections": [
+      { "title": "Siapa kami", "list": false, "text": ["Swabbie dibuat oleh Amuseemus, SAS, 32 Allée de la Robertsau, 67000 Strasbourg, France. Kami yang menentukan cara penggunaan data di bawah ini (pengendali data). Pertanyaan: swabbie@zohomail.eu."] },
+      { "title": "Yang tetap di Mac Anda", "list": false, "text": ["Swabbie mengukur ruang disk, memori, swap, dan app, serta membersihkan file — semuanya di Mac Anda. Tidak ada apa pun tentang file, app, atau folder Anda yang dikirim ke mana pun. Tanpa iklan, tanpa analitik, tanpa pelacakan, tanpa akun."] },
+      { "title": "Apa yang dikirim Swabbie, dan mengapa", "list": true, "text": ["Pemeriksaan pembaruan. Sekali sehari Swabbie mengunduh daftar pembaruan dari swabbie.app. Seperti permintaan web lainnya, permintaan ini membawa alamat IP Anda dan versi app.", "Pemeriksaan pembelian. Sekali sehari, dan saat Anda membeli, Swabbie menanyakan ke layanan pembelian kami (RevenueCat) apakah versi lengkap sudah dibeli. Yang dikirim: Swabbie ID, versi Swabbie dan macOS, serta bahasa Anda. Jika Anda masuk ke iCloud, ID berasal dari Apple: pengenal khusus untuk Swabbie yang tidak memberi tahu kami siapa Anda — dengan begitu semua Mac Anda menjadi versi lengkap dengan sendirinya. Tanpa iCloud, ID-nya acak.", "Menulis kepada kami. “Hubungi Kami…” di Swabbie membuka email berisi versi Swabbie dan macOS, status lisensi, dan Swabbie ID Anda, agar kami dapat menemukan pembelian Anda. Anda melihat email itu sebelum mengirimnya."] },
+      { "title": "Saat Anda membeli", "list": false, "text": ["Pembayaran dilakukan di halaman pembayaran Stripe. Link (Link, LLC, perusahaan Stripe) adalah penjual resmi (merchant of record): Link menjual Swabbie kepada Anda, menerima pembayaran, dan mengurus pajak serta tanda terima sesuai kebijakan privasinya sendiri. Kami tidak pernah melihat data kartu Anda. Kami dan RevenueCat menerima alamat email, negara, dan data pembelian Anda, lalu RevenueCat mengirimkan tautan aktivasi lewat email."] },
+      { "title": "Situs web ini", "list": false, "text": ["Tanpa analitik, tanpa cookie, tanpa font atau pelacak pihak ketiga. Situs mengingat bahasa yang Anda pilih di penyimpanan lokal browser. Situs dan daftar pembaruan di-hosting di GitHub Pages, yang mencatat alamat IP pengunjung demi keamanan."] },
+      { "title": "Siapa yang membantu kami", "list": false, "text": ["RevenueCat, Inc. (AS) — status pembelian dan email aktivasi. Stripe dan Link (AS, Irlandia) — pembayaran. GitHub, Inc. (AS) — situs web dan pembaruan. Apple — pengenal iCloud. Zoho (UE) — email dukungan. Transfer ke luar UE mengandalkan perlindungan yang disediakan perusahaan-perusahaan ini (klausul kontrak standar UE atau EU–US Data Privacy Framework)."] },
+      { "title": "Berapa lama kami menyimpannya", "list": false, "text": ["Catatan pembelian — selama lisensi Anda ada dan selama diwajibkan hukum pajak. Email dukungan — hingga tiga tahun setelah korespondensi terakhir kita. Kami tidak menyimpan log pemeriksaan pembaruan; GitHub menyimpan log miliknya sendiri."] },
+      { "title": "Hak Anda", "list": false, "text": ["Anda dapat meminta kami mengakses, memperbaiki, menghapus, atau mengekspor data Anda, atau menolak penggunaannya: tulis ke swabbie@zohomail.eu dengan Swabbie ID Anda (Swabbie → Pengaturan → Lisensi). Jika menurut Anda kami keliru, Anda dapat mengadu ke CNIL (cnil.fr) atau otoritas di negara Anda. Catatan: jika kami menghapus catatan pembelian Anda, Swabbie tidak dapat lagi menemukan pembelian Anda."] },
+      { "title": "Perubahan", "list": false, "text": ["Jika kebijakan ini berubah, kami memperbarui halaman ini dan tanggal di atas; perubahan penting disebutkan di catatan rilis."] }
+    ]
+  },
+  "terms": {
+    "meta_title": "Ketentuan Penggunaan — Swabbie",
+    "eyebrow": "Ketentuan · Diperbarui Desember 2026",
+    "title": "Ketentuan Penggunaan",
+    "lead": "Singkatnya: coba semuanya gratis selama 14 hari, pakai Swabbie Lite gratis selamanya, dan beli Swabbie lengkap sekali saja jika Anda mau.",
+    "sections": [
+      { "title": "Lisensi", "list": false, "text": ["Swabbie dilisensikan kepada Anda, bukan dijual. Anda boleh memasangnya di Mac yang Anda gunakan. Setiap pemasangan baru mendapat Swabbie lengkap selama 14 hari; setelah itu menjadi Swabbie Lite, yang dapat terus Anda pakai gratis. Swabbie lengkap adalah pembelian sekali bayar: berfungsi di semua Mac Anda yang masuk dengan Akun Apple yang sama (atau di satu Mac tanpa iCloud) dan mencakup semua pembaruan di Swabbie 2. Mohon jangan menjual kembali atau menyebarkannya, dan jangan mengakali pemeriksaan lisensi."] },
+      { "title": "Pembelian", "list": false, "text": ["Link (Link, LLC, perusahaan Stripe) adalah penjual resmi (merchant of record): pembelian, pembayaran, pajak, dan tanda terima Anda ada pada Link, sesuai ketentuan yang ditampilkan saat pembayaran. Harga sudah termasuk pajak."] },
+      { "title": "Pengembalian dana", "list": false, "text": ["Jika Swabbie tidak cocok untuk Anda, tulis ke swabbie@zohomail.eu atau balas tanda terima dari Link dalam 30 hari setelah pembelian, dan kami akan mengembalikan dana Anda. Setelah pengembalian dana, Swabbie menjadi Swabbie Lite. Hal ini tidak membatasi hak Anda menurut hukum perlindungan konsumen."] },
+      { "title": "Anda yang memutuskan apa yang dibersihkan", "list": false, "text": ["Swabbie hanya menghapus yang Anda konfirmasi. Cache dihapus permanen (app membuatnya lagi); app dan sisa filenya masuk ke Tong Sampah, kecuali Anda menyalakan “Hapus app langsung, tanpa melalui Tong Sampah” di Pengaturan. Simpan cadangan, misalnya dengan Time Machine. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas file yang Anda pilih untuk dihapus; tidak ada di sini yang membatasi tanggung jawab yang tidak boleh dibatasi menurut hukum."] },
+      { "title": "Pembaruan dan perubahan", "list": false, "text": ["Swabbie memeriksa pembaruan setiap hari; memasangnya atau tidak, terserah Anda. Jika ketentuan ini berubah, versi baru berlaku sejak tanggal di atas."] },
+      { "title": "Hukum yang berlaku", "list": false, "text": ["Berlaku hukum Prancis. Jika Anda konsumen, Anda tetap mendapat perlindungan hukum wajib di negara Anda dan dapat mengajukan perkara ke pengadilan setempat."] },
+      { "title": "Informasi hukum", "list": false, "text": ["Penerbit: Amuseemus, SAS (Société par Actions Simplifiée), 32 Allée de la Robertsau, 67000 Strasbourg, France · SIRET 100 328 616 00014 · swabbie@zohomail.eu.", "Hosting: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."] }
+    ]
   },
   "script": {
     "version": "Versi {version}",
     "latest": "Terbaru",
-    "all_versions": "Semua versi",
     "released": "Versi {version} telah rilis",
     "released_more": "lihat yang baru",
     "size_mb": "{n} MB",
