@@ -161,7 +161,7 @@
         },
         {
           "q": "Para iadesi alabilir miyim?",
-          "a": "Evet. support@swabbie.app adresine yazın veya Link makbuzunu yanıtlayın. İadeden sonra Swabbie, Swabbie Lite olur."
+          "a": "Evet. swabbie@zohomail.eu adresine yazın veya Link makbuzunu yanıtlayın. İadeden sonra Swabbie, Swabbie Lite olur."
         },
         {
           "q": "Swabbie satın alımımı çevrimiçi denetler mi?",
@@ -215,7 +215,7 @@
       },
       "statement": "Banka ekstrenizde ödeme LINK.COM* SWABBIE olarak görünür.",
       "help": "Bir şey çalışmıyor mu?",
-      "support": "Sorularınız mı var? support@swabbie.app — 2 iş günü içinde yanıt veririz."
+      "support": "Sorularınız mı var? swabbie@zohomail.eu — 2 iş günü içinde yanıt veririz."
     },
   "activate": {
       "meta_title": "Swabbie’yi etkinleştirin",
@@ -268,12 +268,12 @@
         },
         {
           "q": "İadeler",
-          "a": "support@swabbie.app adresine yazın veya Link makbuzunu yanıtlayın. İadeden sonra Swabbie, Swabbie Lite olur; ayarlarınız kalır."
+          "a": "swabbie@zohomail.eu adresine yazın veya Link makbuzunu yanıtlayın. İadeden sonra Swabbie, Swabbie Lite olur; ayarlarınız kalır."
         }
       ],
       "contact": {
         "title": "Hâlâ takıldınız mı?",
-        "text": "support@swabbie.app adresine yazın — 2 iş günü içinde yanıt veririz. Mümkünse Swabbie’den yazın: Ayarlar → Lisans → Bize Ulaşın… Swabbie kimliğinizi ekler, bu da satın alımınızı bulmamıza yardımcı olur."
+        "text": "swabbie@zohomail.eu adresine yazın — 2 iş günü içinde yanıt veririz. Mümkünse Swabbie’den yazın: Ayarlar → Lisans → Bize Ulaşın… Swabbie kimliğinizi ekler, bu da satın alımınızı bulmamıza yardımcı olur."
       }
     },
   "script": {

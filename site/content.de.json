@@ -161,7 +161,7 @@
         },
         {
           "q": "Kann ich mein Geld zurückbekommen?",
-          "a": "Ja. Schreib an support@swabbie.app oder antworte auf deinen Link-Beleg. Nach einer Erstattung wird Swabbie zu Swabbie Lite."
+          "a": "Ja. Schreib an swabbie@zohomail.eu oder antworte auf deinen Link-Beleg. Nach einer Erstattung wird Swabbie zu Swabbie Lite."
         },
         {
           "q": "Prüft Swabbie meinen Kauf online?",
@@ -215,7 +215,7 @@
       },
       "statement": "Auf deinem Kontoauszug erscheint die Zahlung als LINK.COM* SWABBIE.",
       "help": "Klappt etwas nicht?",
-      "support": "Fragen? support@swabbie.app – wir antworten innerhalb von 2 Werktagen."
+      "support": "Fragen? swabbie@zohomail.eu – wir antworten innerhalb von 2 Werktagen."
     },
   "activate": {
       "meta_title": "Swabbie aktivieren",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Erstattungen",
-          "a": "Schreib an support@swabbie.app oder antworte auf deinen Link-Beleg. Nach einer Erstattung wird Swabbie zu Swabbie Lite; deine Einstellungen bleiben."
+          "a": "Schreib an swabbie@zohomail.eu oder antworte auf deinen Link-Beleg. Nach einer Erstattung wird Swabbie zu Swabbie Lite; deine Einstellungen bleiben."
         }
       ],
       "contact": {
         "title": "Kommst du nicht weiter?",
-        "text": "Schreib an support@swabbie.app – wir antworten innerhalb von 2 Werktagen. Wenn möglich, schreib aus Swabbie: Einstellungen → Lizenz → Kontakt … fügt deine Swabbie ID hinzu, mit der wir deinen Kauf finden."
+        "text": "Schreib an swabbie@zohomail.eu – wir antworten innerhalb von 2 Werktagen. Wenn möglich, schreib aus Swabbie: Einstellungen → Lizenz → Kontakt … fügt deine Swabbie ID hinzu, mit der wir deinen Kauf finden."
       }
     },
   "script": {

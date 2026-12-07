@@ -161,7 +161,7 @@
         },
         {
           "q": "Kan ik mijn geld terugkrijgen?",
-          "a": "Ja. Schrijf naar support@swabbie.app of beantwoord je bon van Link. Na een terugbetaling wordt Swabbie Swabbie Lite."
+          "a": "Ja. Schrijf naar swabbie@zohomail.eu of beantwoord je bon van Link. Na een terugbetaling wordt Swabbie Swabbie Lite."
         },
         {
           "q": "Controleert Swabbie mijn aankoop online?",
@@ -215,7 +215,7 @@
       },
       "statement": "Op je bankafschrift staat de betaling als LINK.COM* SWABBIE.",
       "help": "Werkt er iets niet?",
-      "support": "Vragen? support@swabbie.app — we antwoorden binnen 2 werkdagen."
+      "support": "Vragen? swabbie@zohomail.eu — we antwoorden binnen 2 werkdagen."
     },
   "activate": {
       "meta_title": "Swabbie activeren",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Terugbetalingen",
-          "a": "Schrijf naar support@swabbie.app of beantwoord je bon van Link. Na een terugbetaling wordt Swabbie Swabbie Lite; je instellingen blijven."
+          "a": "Schrijf naar swabbie@zohomail.eu of beantwoord je bon van Link. Na een terugbetaling wordt Swabbie Swabbie Lite; je instellingen blijven."
         }
       ],
       "contact": {
         "title": "Kom je er nog niet uit?",
-        "text": "Schrijf naar support@swabbie.app — we antwoorden binnen 2 werkdagen. Schrijf als het kan vanuit Swabbie: Instellingen → Licentie → Neem contact op… voegt je Swabbie ID toe, waarmee we je aankoop vinden."
+        "text": "Schrijf naar swabbie@zohomail.eu — we antwoorden binnen 2 werkdagen. Schrijf als het kan vanuit Swabbie: Instellingen → Licentie → Neem contact op… voegt je Swabbie ID toe, waarmee we je aankoop vinden."
       }
     },
   "script": {

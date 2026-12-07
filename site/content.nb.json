@@ -161,7 +161,7 @@
         },
         {
           "q": "Kan jeg få pengene tilbake?",
-          "a": "Ja. Skriv til support@swabbie.app eller svar på kvitteringen fra Link. Etter en refusjon blir Swabbie til Swabbie Lite."
+          "a": "Ja. Skriv til swabbie@zohomail.eu eller svar på kvitteringen fra Link. Etter en refusjon blir Swabbie til Swabbie Lite."
         },
         {
           "q": "Sjekker Swabbie kjøpet mitt på nettet?",
@@ -215,7 +215,7 @@
       },
       "statement": "På kontoutskriften vises betalingen som LINK.COM* SWABBIE.",
       "help": "Fungerer noe ikke?",
-      "support": "Spørsmål? support@swabbie.app – vi svarer innen 2 virkedager."
+      "support": "Spørsmål? swabbie@zohomail.eu – vi svarer innen 2 virkedager."
     },
   "activate": {
       "meta_title": "Aktiver Swabbie",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Refusjon",
-          "a": "Skriv til support@swabbie.app eller svar på kvitteringen fra Link. Etter en refusjon blir Swabbie til Swabbie Lite; innstillingene dine blir værende."
+          "a": "Skriv til swabbie@zohomail.eu eller svar på kvitteringen fra Link. Etter en refusjon blir Swabbie til Swabbie Lite; innstillingene dine blir værende."
         }
       ],
       "contact": {
         "title": "Står du fortsatt fast?",
-        "text": "Skriv til support@swabbie.app – vi svarer innen 2 virkedager. Skriv helst fra Swabbie: Innstillinger → Lisens → Kontakt oss … legger til Swabbie-ID-en din, som hjelper oss å finne kjøpet."
+        "text": "Skriv til swabbie@zohomail.eu – vi svarer innen 2 virkedager. Skriv helst fra Swabbie: Innstillinger → Lisens → Kontakt oss … legger til Swabbie-ID-en din, som hjelper oss å finne kjøpet."
       }
     },
   "script": {

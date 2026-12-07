@@ -161,7 +161,7 @@
         },
         {
           "q": "Kan jag få pengarna tillbaka?",
-          "a": "Ja. Skriv till support@swabbie.app eller svara på kvittot från Link. Efter en återbetalning blir Swabbie Swabbie Lite."
+          "a": "Ja. Skriv till swabbie@zohomail.eu eller svara på kvittot från Link. Efter en återbetalning blir Swabbie Swabbie Lite."
         },
         {
           "q": "Kontrollerar Swabbie mitt köp online?",
@@ -215,7 +215,7 @@
       },
       "statement": "På kontoutdraget visas betalningen som LINK.COM* SWABBIE.",
       "help": "Fungerar något inte?",
-      "support": "Frågor? support@swabbie.app – vi svarar inom 2 arbetsdagar."
+      "support": "Frågor? swabbie@zohomail.eu – vi svarar inom 2 arbetsdagar."
     },
   "activate": {
       "meta_title": "Aktivera Swabbie",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Återbetalningar",
-          "a": "Skriv till support@swabbie.app eller svara på kvittot från Link. Efter en återbetalning blir Swabbie Swabbie Lite; dina inställningar finns kvar."
+          "a": "Skriv till swabbie@zohomail.eu eller svara på kvittot från Link. Efter en återbetalning blir Swabbie Swabbie Lite; dina inställningar finns kvar."
         }
       ],
       "contact": {
         "title": "Kommer du inte vidare?",
-        "text": "Skriv till support@swabbie.app – vi svarar inom 2 arbetsdagar. Skriv gärna från Swabbie: Inställningar → Licens → Kontakta oss … lägger till ditt Swabbie-ID, som hjälper oss att hitta köpet."
+        "text": "Skriv till swabbie@zohomail.eu – vi svarar inom 2 arbetsdagar. Skriv gärna från Swabbie: Inställningar → Licens → Kontakta oss … lägger till ditt Swabbie-ID, som hjälper oss att hitta köpet."
       }
     },
   "script": {

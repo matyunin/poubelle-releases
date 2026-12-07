@@ -161,7 +161,7 @@
         },
         {
           "q": "Můžu dostat peníze zpět?",
-          "a": "Ano. Napište na support@swabbie.app nebo odpovězte na účtenku od Link. Po vrácení peněz se ze Swabbie stane Swabbie Lite."
+          "a": "Ano. Napište na swabbie@zohomail.eu nebo odpovězte na účtenku od Link. Po vrácení peněz se ze Swabbie stane Swabbie Lite."
         },
         {
           "q": "Kontroluje Swabbie můj nákup online?",
@@ -215,7 +215,7 @@
       },
       "statement": "Na výpisu z účtu se platba zobrazí jako LINK.COM* SWABBIE.",
       "help": "Něco nefunguje?",
-      "support": "Dotazy? support@swabbie.app – odpovídáme do 2 pracovních dnů."
+      "support": "Dotazy? swabbie@zohomail.eu – odpovídáme do 2 pracovních dnů."
     },
   "activate": {
       "meta_title": "Aktivace Swabbie",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Vrácení peněz",
-          "a": "Napište na support@swabbie.app nebo odpovězte na účtenku od Link. Po vrácení peněz se ze Swabbie stane Swabbie Lite; nastavení zůstane."
+          "a": "Napište na swabbie@zohomail.eu nebo odpovězte na účtenku od Link. Po vrácení peněz se ze Swabbie stane Swabbie Lite; nastavení zůstane."
         }
       ],
       "contact": {
         "title": "Pořád to nejde?",
-        "text": "Napište na support@swabbie.app – odpovídáme do 2 pracovních dnů. Pokud můžete, pište ze Swabbie: Nastavení → Licence → Napsat nám… přidá vaše Swabbie ID, podle kterého nákup najdeme."
+        "text": "Napište na swabbie@zohomail.eu – odpovídáme do 2 pracovních dnů. Pokud můžete, pište ze Swabbie: Nastavení → Licence → Napsat nám… přidá vaše Swabbie ID, podle kterého nákup najdeme."
       }
     },
   "script": {

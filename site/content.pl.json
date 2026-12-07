@@ -161,7 +161,7 @@
         },
         {
           "q": "Czy mogę otrzymać zwrot pieniędzy?",
-          "a": "Tak. Napisz na support@swabbie.app albo odpowiedz na potwierdzenie od Link. Po zwrocie Swabbie staje się Swabbie Lite."
+          "a": "Tak. Napisz na swabbie@zohomail.eu albo odpowiedz na potwierdzenie od Link. Po zwrocie Swabbie staje się Swabbie Lite."
         },
         {
           "q": "Czy Swabbie sprawdza mój zakup przez internet?",
@@ -215,7 +215,7 @@
       },
       "statement": "Na wyciągu bankowym płatność widnieje jako LINK.COM* SWABBIE.",
       "help": "Coś nie działa?",
-      "support": "Pytania? support@swabbie.app — odpowiadamy w ciągu 2 dni roboczych."
+      "support": "Pytania? swabbie@zohomail.eu — odpowiadamy w ciągu 2 dni roboczych."
     },
   "activate": {
       "meta_title": "Aktywuj Swabbie",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Zwroty",
-          "a": "Napisz na support@swabbie.app albo odpowiedz na potwierdzenie od Link. Po zwrocie Swabbie staje się Swabbie Lite; ustawienia zostają."
+          "a": "Napisz na swabbie@zohomail.eu albo odpowiedz na potwierdzenie od Link. Po zwrocie Swabbie staje się Swabbie Lite; ustawienia zostają."
         }
       ],
       "contact": {
         "title": "Nadal coś nie działa?",
-        "text": "Napisz na support@swabbie.app — odpowiadamy w ciągu 2 dni roboczych. Jeśli możesz, pisz ze Swabbie: Ustawienia → Licencja → Napisz do nas… dodaje Twój Swabbie ID, dzięki któremu znajdziemy zakup."
+        "text": "Napisz na swabbie@zohomail.eu — odpowiadamy w ciągu 2 dni roboczych. Jeśli możesz, pisz ze Swabbie: Ustawienia → Licencja → Napisz do nas… dodaje Twój Swabbie ID, dzięki któremu znajdziemy zakup."
       }
     },
   "script": {

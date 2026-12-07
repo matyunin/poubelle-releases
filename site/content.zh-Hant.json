@@ -211,7 +211,7 @@
         },
         {
           "q": "可以退款嗎？",
-          "a": "可以。請寫信至 support@swabbie.app 或回覆 Link 收據。退款後，Swabbie 會變成 Swabbie Lite。"
+          "a": "可以。請寫信至 swabbie@zohomail.eu 或回覆 Link 收據。退款後，Swabbie 會變成 Swabbie Lite。"
         },
         {
           "q": "Swabbie 會在線上檢查我的購買嗎？",
@@ -265,7 +265,7 @@
       },
       "statement": "在你的銀行對帳單上，這筆付款會顯示為 LINK.COM* SWABBIE。",
       "help": "遇到問題了嗎？",
-      "support": "有問題？請寫信至 support@swabbie.app——我們會在 2 個工作天內回覆。"
+      "support": "有問題？請寫信至 swabbie@zohomail.eu——我們會在 2 個工作天內回覆。"
     },
   "activate": {
       "meta_title": "啟用 Swabbie",
@@ -318,12 +318,12 @@
         },
         {
           "q": "退款",
-          "a": "請寫信至 support@swabbie.app 或回覆 Link 收據。退款後，Swabbie 會變成 Swabbie Lite；你的設定會保留。"
+          "a": "請寫信至 swabbie@zohomail.eu 或回覆 Link 收據。退款後，Swabbie 會變成 Swabbie Lite；你的設定會保留。"
         }
       ],
       "contact": {
         "title": "還是無法解決？",
-        "text": "請寫信至 support@swabbie.app——我們會在 2 個工作天內回覆。如果可以，請從 Swabbie 寫信：設定 → 授權 → 聯絡我們⋯ 會加入你的 Swabbie ID，幫助我們找到你的購買項目。"
+        "text": "請寫信至 swabbie@zohomail.eu——我們會在 2 個工作天內回覆。如果可以，請從 Swabbie 寫信：設定 → 授權 → 聯絡我們⋯ 會加入你的 Swabbie ID，幫助我們找到你的購買項目。"
       }
     },
   "script": {

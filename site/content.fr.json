@@ -161,7 +161,7 @@
         },
         {
           "q": "Puis-je être remboursé ?",
-          "a": "Oui. Écrivez à support@swabbie.app ou répondez à votre reçu Link. Après un remboursement, Swabbie devient Swabbie Lite."
+          "a": "Oui. Écrivez à swabbie@zohomail.eu ou répondez à votre reçu Link. Après un remboursement, Swabbie devient Swabbie Lite."
         },
         {
           "q": "Swabbie vérifie-t-il mon achat en ligne ?",
@@ -215,7 +215,7 @@
       },
       "statement": "Sur votre relevé bancaire, le paiement apparaît sous LINK.COM* SWABBIE.",
       "help": "Quelque chose ne marche pas ?",
-      "support": "Des questions ? support@swabbie.app — nous répondons sous 2 jours ouvrés."
+      "support": "Des questions ? swabbie@zohomail.eu — nous répondons sous 2 jours ouvrés."
     },
   "activate": {
       "meta_title": "Activer Swabbie",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Remboursements",
-          "a": "Écrivez à support@swabbie.app ou répondez à votre reçu Link. Après un remboursement, Swabbie devient Swabbie Lite ; vos réglages restent."
+          "a": "Écrivez à swabbie@zohomail.eu ou répondez à votre reçu Link. Après un remboursement, Swabbie devient Swabbie Lite ; vos réglages restent."
         }
       ],
       "contact": {
         "title": "Toujours bloqué ?",
-        "text": "Écrivez à support@swabbie.app — nous répondons sous 2 jours ouvrés. Si possible, écrivez depuis Swabbie : Réglages → Licence → Nous contacter… ajoute votre identifiant Swabbie, qui nous aide à retrouver votre achat."
+        "text": "Écrivez à swabbie@zohomail.eu — nous répondons sous 2 jours ouvrés. Si possible, écrivez depuis Swabbie : Réglages → Licence → Nous contacter… ajoute votre identifiant Swabbie, qui nous aide à retrouver votre achat."
       }
     },
   "script": {

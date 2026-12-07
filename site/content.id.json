@@ -161,7 +161,7 @@
         },
         {
           "q": "Bisakah saya meminta pengembalian dana?",
-          "a": "Bisa. Tulis ke support@swabbie.app atau balas tanda terima dari Link. Setelah pengembalian dana, Swabbie menjadi Swabbie Lite."
+          "a": "Bisa. Tulis ke swabbie@zohomail.eu atau balas tanda terima dari Link. Setelah pengembalian dana, Swabbie menjadi Swabbie Lite."
         },
         {
           "q": "Apakah Swabbie memeriksa pembelian saya secara online?",
@@ -215,7 +215,7 @@
       },
       "statement": "Di mutasi rekening Anda, pembayaran tercantum sebagai LINK.COM* SWABBIE.",
       "help": "Ada yang tidak berfungsi?",
-      "support": "Ada pertanyaan? support@swabbie.app — kami membalas dalam 2 hari kerja."
+      "support": "Ada pertanyaan? swabbie@zohomail.eu — kami membalas dalam 2 hari kerja."
     },
   "activate": {
       "meta_title": "Aktifkan Swabbie",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Pengembalian dana",
-          "a": "Tulis ke support@swabbie.app atau balas tanda terima dari Link. Setelah pengembalian dana, Swabbie menjadi Swabbie Lite; pengaturan Anda tetap ada."
+          "a": "Tulis ke swabbie@zohomail.eu atau balas tanda terima dari Link. Setelah pengembalian dana, Swabbie menjadi Swabbie Lite; pengaturan Anda tetap ada."
         }
       ],
       "contact": {
         "title": "Masih belum berhasil?",
-        "text": "Tulis ke support@swabbie.app — kami membalas dalam 2 hari kerja. Jika bisa, tulis dari Swabbie: Pengaturan → Lisensi → Hubungi Kami… menambahkan Swabbie ID Anda, yang membantu kami menemukan pembelian."
+        "text": "Tulis ke swabbie@zohomail.eu — kami membalas dalam 2 hari kerja. Jika bisa, tulis dari Swabbie: Pengaturan → Lisensi → Hubungi Kami… menambahkan Swabbie ID Anda, yang membantu kami menemukan pembelian."
       }
     },
   "script": {

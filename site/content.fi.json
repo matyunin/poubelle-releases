@@ -161,7 +161,7 @@
         },
         {
           "q": "Saanko rahat takaisin?",
-          "a": "Kyllä. Kirjoita osoitteeseen support@swabbie.app tai vastaa Linkin kuittiin. Hyvityksen jälkeen Swabbiesta tulee Swabbie Lite."
+          "a": "Kyllä. Kirjoita osoitteeseen swabbie@zohomail.eu tai vastaa Linkin kuittiin. Hyvityksen jälkeen Swabbiesta tulee Swabbie Lite."
         },
         {
           "q": "Tarkistaako Swabbie ostoni verkossa?",
@@ -215,7 +215,7 @@
       },
       "statement": "Tiliotteellasi maksu näkyy nimellä LINK.COM* SWABBIE.",
       "help": "Eikö jokin toimi?",
-      "support": "Kysyttävää? support@swabbie.app – vastaamme 2 arkipäivän kuluessa."
+      "support": "Kysyttävää? swabbie@zohomail.eu – vastaamme 2 arkipäivän kuluessa."
     },
   "activate": {
       "meta_title": "Aktivoi Swabbie",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Hyvitykset",
-          "a": "Kirjoita osoitteeseen support@swabbie.app tai vastaa Linkin kuittiin. Hyvityksen jälkeen Swabbiesta tulee Swabbie Lite; asetuksesi säilyvät."
+          "a": "Kirjoita osoitteeseen swabbie@zohomail.eu tai vastaa Linkin kuittiin. Hyvityksen jälkeen Swabbiesta tulee Swabbie Lite; asetuksesi säilyvät."
         }
       ],
       "contact": {
         "title": "Etkö vieläkään pääse eteenpäin?",
-        "text": "Kirjoita osoitteeseen support@swabbie.app – vastaamme 2 arkipäivän kuluessa. Kirjoita mieluiten Swabbiesta: Asetukset → Lisenssi → Ota yhteyttä… lisää Swabbie-tunnuksesi, jonka avulla löydämme ostosi."
+        "text": "Kirjoita osoitteeseen swabbie@zohomail.eu – vastaamme 2 arkipäivän kuluessa. Kirjoita mieluiten Swabbiesta: Asetukset → Lisenssi → Ota yhteyttä… lisää Swabbie-tunnuksesi, jonka avulla löydämme ostosi."
       }
     },
   "script": {

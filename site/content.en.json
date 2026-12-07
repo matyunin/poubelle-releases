@@ -134,7 +134,7 @@
       { "q": "How many Macs can I use it on?", "a": "All your Macs signed in with the same Apple Account — they turn into the full version by themselves. On a Mac that isn’t signed in to iCloud, the purchase works on that one Mac." },
       { "q": "I got a new Mac or reinstalled macOS", "a": "Sign in with the same Apple Account and Swabbie finds your purchase. No iCloud? Open the most recent email from Swabbie on the new Mac and click “Open app and redeem”." },
       { "q": "Who is Link on my receipt?", "a": "Payments for Swabbie are handled by Stripe through Link. Your bank statement shows LINK.COM* SWABBIE. You don’t need a Link account." },
-      { "q": "Can I get a refund?", "a": "Yes. Write to support@swabbie.app or reply to your Link receipt. After a refund, Swabbie becomes Swabbie Lite." },
+      { "q": "Can I get a refund?", "a": "Yes. Write to swabbie@zohomail.eu or reply to your Link receipt. After a refund, Swabbie becomes Swabbie Lite." },
       { "q": "Does Swabbie check my purchase online?", "a": "Once a day, and when you buy, Swabbie asks the purchase service whether this Apple Account has bought it. It sends an anonymous ID, the app and macOS versions and your language — nothing about your files." },
       { "q": "Family Sharing or two user accounts on one Mac?", "a": "A purchase belongs to one Apple Account. Family Sharing isn’t supported, and each macOS user with their own Apple Account has their own trial." }
     ]
@@ -181,7 +181,7 @@
     },
     "statement": "On your bank statement, the payment shows as LINK.COM* SWABBIE.",
     "help": "Something not working?",
-    "support": "Questions? support@swabbie.app — we reply within 2 business days."
+    "support": "Questions? swabbie@zohomail.eu — we reply within 2 business days."
   },
   "activate": {
     "meta_title": "Activate Swabbie",
@@ -202,11 +202,11 @@
       { "q": "A Mac with a different Apple Account", "a": "One purchase belongs to one Apple Account — or to one Mac without iCloud. Using the email link on a Mac with a different Apple Account moves the full version there; the previous Mac becomes Swabbie Lite and says why." },
       { "q": "I want to move the full version to another Mac", "a": "On the new Mac, open the most recent email from Swabbie and click “Open app and redeem”. Each time you use a link, a fresh one arrives for next time." },
       { "q": "Swabbie says the purchase belongs to another Apple Account", "a": "Write to us from Swabbie (Settings → License → Contact Us…) — the email already includes your Swabbie ID, and we’ll move the purchase." },
-      { "q": "Refunds", "a": "Write to support@swabbie.app or reply to your Link receipt. After a refund, Swabbie becomes Swabbie Lite; your settings stay." }
+      { "q": "Refunds", "a": "Write to swabbie@zohomail.eu or reply to your Link receipt. After a refund, Swabbie becomes Swabbie Lite; your settings stay." }
     ],
     "contact": {
       "title": "Still stuck?",
-      "text": "Write to support@swabbie.app — we reply within 2 business days. If you can, write from Swabbie: Settings → License → Contact Us… adds your Swabbie ID, which helps us find your purchase."
+      "text": "Write to swabbie@zohomail.eu — we reply within 2 business days. If you can, write from Swabbie: Settings → License → Contact Us… adds your Swabbie ID, which helps us find your purchase."
     }
   },
   "script": {

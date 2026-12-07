@@ -211,7 +211,7 @@
         },
         {
           "q": "返金してもらえますか？",
-          "a": "はい。support@swabbie.app にご連絡いただくか、Linkの領収書に返信してください。返金後、SwabbieはSwabbie Liteになります。"
+          "a": "はい。swabbie@zohomail.eu にご連絡いただくか、Linkの領収書に返信してください。返金後、SwabbieはSwabbie Liteになります。"
         },
         {
           "q": "Swabbieはオンラインで購入を確認しますか？",
@@ -265,7 +265,7 @@
       },
       "statement": "銀行の明細には LINK.COM* SWABBIE と表示されます。",
       "help": "うまくいきませんか？",
-      "support": "ご質問は support@swabbie.app へ。2営業日以内に返信します。"
+      "support": "ご質問は swabbie@zohomail.eu へ。2営業日以内に返信します。"
     },
   "activate": {
       "meta_title": "Swabbieのアクティベート",
@@ -318,12 +318,12 @@
         },
         {
           "q": "返金",
-          "a": "support@swabbie.app にご連絡いただくか、Linkの領収書に返信してください。返金後、SwabbieはSwabbie Liteになり、設定はそのまま残ります。"
+          "a": "swabbie@zohomail.eu にご連絡いただくか、Linkの領収書に返信してください。返金後、SwabbieはSwabbie Liteになり、設定はそのまま残ります。"
         }
       ],
       "contact": {
         "title": "それでも解決しない場合",
-        "text": "support@swabbie.app にご連絡ください。2営業日以内に返信します。できればSwabbieからご連絡ください。設定 → ライセンス → お問い合わせ… からだとSwabbie IDが追加され、購入を探しやすくなります。"
+        "text": "swabbie@zohomail.eu にご連絡ください。2営業日以内に返信します。できればSwabbieからご連絡ください。設定 → ライセンス → お問い合わせ… からだとSwabbie IDが追加され、購入を探しやすくなります。"
       }
     },
   "script": {

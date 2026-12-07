@@ -161,7 +161,7 @@
         },
         {
           "q": "Posso pedir reembolso?",
-          "a": "Sim. Escreva para support@swabbie.app ou responda ao recibo do Link. Depois do reembolso, o Swabbie vira Swabbie Lite."
+          "a": "Sim. Escreva para swabbie@zohomail.eu ou responda ao recibo do Link. Depois do reembolso, o Swabbie vira Swabbie Lite."
         },
         {
           "q": "O Swabbie verifica minha compra online?",
@@ -215,7 +215,7 @@
       },
       "statement": "No seu extrato bancário, o pagamento aparece como LINK.COM* SWABBIE.",
       "help": "Algo não está funcionando?",
-      "support": "Dúvidas? support@swabbie.app — respondemos em até 2 dias úteis."
+      "support": "Dúvidas? swabbie@zohomail.eu — respondemos em até 2 dias úteis."
     },
   "activate": {
       "meta_title": "Ativar o Swabbie",
@@ -268,12 +268,12 @@
         },
         {
           "q": "Reembolsos",
-          "a": "Escreva para support@swabbie.app ou responda ao recibo do Link. Depois do reembolso, o Swabbie vira Swabbie Lite; seus ajustes continuam."
+          "a": "Escreva para swabbie@zohomail.eu ou responda ao recibo do Link. Depois do reembolso, o Swabbie vira Swabbie Lite; seus ajustes continuam."
         }
       ],
       "contact": {
         "title": "Ainda com problemas?",
-        "text": "Escreva para support@swabbie.app — respondemos em até 2 dias úteis. Se puder, escreva pelo Swabbie: Ajustes → Licença → Fale Conosco… adiciona seu ID do Swabbie, que nos ajuda a encontrar sua compra."
+        "text": "Escreva para swabbie@zohomail.eu — respondemos em até 2 dias úteis. Se puder, escreva pelo Swabbie: Ajustes → Licença → Fale Conosco… adiciona seu ID do Swabbie, que nos ajuda a encontrar sua compra."
       }
     },
   "script": {
