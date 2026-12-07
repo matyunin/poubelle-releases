@@ -19,7 +19,7 @@ BASE_URL = "https://swabbie.app/"
 # Ссылка на оплату полной версии без ID покупателя (путь 2 — покупка на сайте, флоу F-003). Пока — песочница
 # RevenueCat; боевую ссылку подставляют при включении продаж (F-003, часть F). Сервис оплаты возвращает на
 # {BASE_URL}thanks/ с параметрами redeem_url и app_user_id.
-PURCHASE_URL = "https://pay.rev.cat/sandbox/vjfmpemozdctpenc/"
+PURCHASE_URL = "https://pay.rev.cat/fziiqraefyujtzus/"                # боевая ссылка (предложение «live»), F-002
 # Страницы одного языка: путь внутри /<язык>/ и признак для шаблона. thanks/ поисковикам не показываем.
 PAGES = [("", "page_home"), ("thanks/", "page_thanks"), ("activate/", "page_activate")]
 
