@@ -7,1012 +7,266 @@
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
     <item>
-      <title>Swabbie 2.2.0</title>
-      <pubDate>Thu, 03 Dec 2026 17:03:21 GMT</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <title>Swabbie 2.3.0</title>
+      <pubDate>Mon, 07 Dec 2026 22:20:29 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description xml:lang="en"><![CDATA[
 <h3>New</h3>
 <ul>
-<li><b>Install in one click.</b> Open Swabbie right from the downloaded disk image: it offers to move itself to the Applications folder and replaces an older version, even one that is running.</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li>Right after an install or update, widgets could show old numbers for up to two minutes. Now they catch up right away.</li>
+<li><b>Buy once, use it on all your Macs.</b> The full Swabbie is a one-time purchase, no subscription. It works on every Mac signed in to the same Apple Account and includes every update in Swabbie 2. Settings → License shows where you stand.</li>
+<li><b>Clear caches right from the low-space warning.</b> When the disk is almost full, the warning finds caches that apps will recreate and clears them in one click. Nothing personal is touched.</li>
+<li><b>Remove apps with their leftovers.</b> In Not Opened in a While, remove an app together with its caches, settings and other leftovers. Everything goes to the Trash — or is deleted right away, if you turn that on in Settings → Cleanup.</li>
+<li><b>What Swabbie sends.</b> Once a day Swabbie now checks whether the full version is bought, with an anonymous ID — never anything about your files. Everything it sends is listed in the new Privacy Policy at swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="zh-Hans"><![CDATA[
 <h3>新功能</h3>
 <ul>
-<li><b>一键安装。</b> 直接从下载的磁盘映像打开 Swabbie：它会主动提出移到“应用程序”文件夹，并替换旧版本，即使旧版本正在运行。</li>
-</ul>
-<h3>修复</h3>
-<ul>
-<li>安装或更新后，小组件可能会在最多两分钟内显示旧数字。现在会立即更新。</li>
-</ul>
-      ]]></description>
-      <description xml:lang="hi"><![CDATA[
-<h3>नया क्या है</h3>
-<ul>
-<li><b>एक क्लिक में इंस्टॉल।</b> डाउनलोड की गई डिस्क इमेज से ही Swabbie खोलें: यह खुद ऐप्लिकेशन फ़ोल्डर में जाने का सुझाव देता है और पुराने संस्करण को बदल देता है, भले ही वह चल रहा हो।</li>
-</ul>
-<h3>सुधार</h3>
-<ul>
-<li>इंस्टॉल या अपडेट के ठीक बाद विजेट दो मिनट तक पुराने आँकड़े दिखा सकते थे। अब वे तुरंत अपडेट होते हैं।</li>
-</ul>
-      ]]></description>
-      <description xml:lang="es"><![CDATA[
-<h3>Novedades</h3>
-<ul>
-<li><b>Instalación con un clic.</b> Abre Swabbie directamente desde la imagen de disco descargada: se ofrece a moverse a la carpeta Aplicaciones y sustituye una versión anterior, aunque esté abierta.</li>
-</ul>
-<h3>Correcciones</h3>
-<ul>
-<li>Justo después de instalar o actualizar, los widgets podían mostrar cifras antiguas durante hasta dos minutos. Ahora se ponen al día enseguida.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="fr"><![CDATA[
-<h3>Nouveautés</h3>
-<ul>
-<li><b>Installation en un clic.</b> Ouvrez Swabbie directement depuis l’image disque téléchargée : elle propose de se déplacer dans le dossier Applications et remplace une version plus ancienne, même en cours d’exécution.</li>
-</ul>
-<h3>Corrections</h3>
-<ul>
-<li>Juste après une installation ou une mise à jour, les widgets pouvaient afficher d’anciens chiffres pendant deux minutes. Ils se mettent désormais à jour tout de suite.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="bn"><![CDATA[
-<h3>নতুন কী</h3>
-<ul>
-<li><b>এক ক্লিকে ইনস্টল।</b> ডাউনলোড করা ডিস্ক ইমেজ থেকেই Swabbie খুলুন: এটি নিজেই অ্যাপ্লিকেশন ফোল্ডারে যাওয়ার প্রস্তাব দেয় এবং পুরোনো সংস্করণ বদলে দেয়, সেটি চালু থাকলেও।</li>
-</ul>
-<h3>সংশোধন</h3>
-<ul>
-<li>ইনস্টল বা আপডেটের ঠিক পরে উইজেট দুই মিনিট পর্যন্ত পুরোনো সংখ্যা দেখাতে পারত। এখন সেগুলো সঙ্গে সঙ্গে আপডেট হয়।</li>
-</ul>
-      ]]></description>
-      <description xml:lang="pt-BR"><![CDATA[
-<h3>Novidades</h3>
-<ul>
-<li><b>Instalação com um clique.</b> Abra o Swabbie direto da imagem de disco baixada: ele se oferece para ir para a pasta Aplicativos e substitui uma versão anterior, mesmo que esteja aberta.</li>
-</ul>
-<h3>Correções</h3>
-<ul>
-<li>Logo após instalar ou atualizar, os widgets podiam mostrar números antigos por até dois minutos. Agora eles se atualizam na hora.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="ru"><![CDATA[
-<h3>Новое</h3>
-<ul>
-<li><b>Установка в один клик.</b> Откройте Swabbie прямо из скачанного образа — она сама предложит переместиться в папку «Программы» и заменит старую версию, даже запущенную.</li>
-</ul>
-<h3>Исправления</h3>
-<ul>
-<li>Сразу после установки или обновления виджеты могли до двух минут показывать старые цифры. Теперь они обновляются сразу.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="id"><![CDATA[
-<h3>Yang baru</h3>
-<ul>
-<li><b>Instal dengan satu klik.</b> Buka Swabbie langsung dari image disk yang diunduh: Swabbie menawarkan untuk pindah ke folder Aplikasi dan mengganti versi lama, meskipun sedang berjalan.</li>
-</ul>
-<h3>Perbaikan</h3>
-<ul>
-<li>Tepat setelah instalasi atau pembaruan, widget bisa menampilkan angka lama hingga dua menit. Kini widget langsung diperbarui.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="de"><![CDATA[
-<h3>Neu</h3>
-<ul>
-<li><b>Installation mit einem Klick.</b> Öffne Swabbie direkt aus dem geladenen Image: Die App bietet an, sich in den Ordner „Programme“ zu bewegen, und ersetzt eine ältere Version – auch wenn diese gerade läuft.</li>
-</ul>
-<h3>Fehlerbehebungen</h3>
-<ul>
-<li>Direkt nach einer Installation oder einem Update konnten Widgets bis zu zwei Minuten alte Werte zeigen. Jetzt sind sie sofort aktuell.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="ja"><![CDATA[
-<h3>新機能</h3>
-<ul>
-<li><b>ワンクリックでインストール。</b> ダウンロードしたディスクイメージからSwabbieをそのまま開くと、「アプリケーション」フォルダへの移動を提案し、古いバージョンを実行中でも置き換えます。</li>
-</ul>
-<h3>修正</h3>
-<ul>
-<li>インストールやアップデートの直後、ウィジェットが最大2分間古い数値を表示することがありました。今はすぐに更新されます。</li>
-</ul>
-      ]]></description>
-      <description xml:lang="mr"><![CDATA[
-<h3>नवीन काय</h3>
-<ul>
-<li><b>एका क्लिकमध्ये इंस्टॉल.</b> डाउनलोड केलेल्या डिस्क इमेजमधूनच Swabbie उघडा: ते स्वतः ॲप्लिकेशन्स फोल्डरमध्ये जाण्याचे सुचवते आणि जुनी आवृत्ती चालू असली तरी ती बदलते.</li>
-</ul>
-<h3>दुरुस्त्या</h3>
-<ul>
-<li>इंस्टॉल किंवा अपडेटनंतर लगेच विजेट्स दोन मिनिटांपर्यंत जुने आकडे दाखवू शकत होते. आता ते लगेच अपडेट होतात.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="vi"><![CDATA[
-<h3>Có gì mới</h3>
-<ul>
-<li><b>Cài đặt bằng một cú nhấp.</b> Mở Swabbie ngay từ ảnh đĩa đã tải về: ứng dụng sẽ đề nghị tự chuyển vào thư mục Ứng dụng và thay thế phiên bản cũ, kể cả khi phiên bản đó đang chạy.</li>
-</ul>
-<h3>Sửa lỗi</h3>
-<ul>
-<li>Ngay sau khi cài đặt hoặc cập nhật, widget có thể hiển thị số liệu cũ trong tối đa hai phút. Giờ đây widget được cập nhật ngay.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="te"><![CDATA[
-<h3>కొత్తవి</h3>
-<ul>
-<li><b>ఒక్క క్లిక్‌తో ఇన్‌స్టాల్.</b> డౌన్‌లోడ్ చేసిన డిస్క్ ఇమేజ్ నుండే Swabbieను తెరవండి: అది స్వయంగా అప్లికేషన్‌లు ఫోల్డర్‌కు వెళ్లాలని సూచిస్తుంది, పాత వెర్షన్ నడుస్తున్నా దాన్ని భర్తీ చేస్తుంది.</li>
-</ul>
-<h3>సవరణలు</h3>
-<ul>
-<li>ఇన్‌స్టాల్ లేదా అప్‌డేట్ అయిన వెంటనే విడ్జెట్‌లు రెండు నిమిషాల వరకు పాత సంఖ్యలను చూపవచ్చు. ఇప్పుడు అవి వెంటనే అప్‌డేట్ అవుతాయి.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="tr"><![CDATA[
-<h3>Yenilikler</h3>
-<ul>
-<li><b>Tek tıkla kurulum.</b> Swabbie’yi indirilen disk görüntüsünden doğrudan açın: Uygulamalar klasörüne taşınmayı kendisi önerir ve çalışıyor olsa bile eski sürümü değiştirir.</li>
-</ul>
-<h3>Düzeltmeler</h3>
-<ul>
-<li>Kurulumdan veya güncellemeden hemen sonra widget’lar iki dakikaya kadar eski sayıları gösterebiliyordu. Artık hemen güncelleniyorlar.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="ta"><![CDATA[
-<h3>புதியவை</h3>
-<ul>
-<li><b>ஒரே கிளிக்கில் நிறுவல்.</b> பதிவிறக்கிய டிஸ்க் இமேஜிலிருந்தே Swabbie-ஐத் திறங்கள்: அது “அப்ளிகேஷன்கள்” கோப்புறைக்குச் செல்ல தானே முன்வந்து, பழைய பதிப்பு இயங்கிக்கொண்டிருந்தாலும் அதை மாற்றும்.</li>
-</ul>
-<h3>திருத்தங்கள்</h3>
-<ul>
-<li>நிறுவிய அல்லது புதுப்பித்த உடனே விட்ஜெட்கள் இரண்டு நிமிடம் வரை பழைய எண்களைக் காட்டக்கூடும். இப்போது அவை உடனே புதுப்பிக்கப்படும்.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="zh-Hant"><![CDATA[
-<h3>新功能</h3>
-<ul>
-<li><b>一鍵安裝。</b> 直接從下載的磁碟映像檔打開 Swabbie：它會主動提議移到「應用程式」檔案夾，並取代舊版本，即使舊版本正在執行。</li>
-</ul>
-<h3>修正</h3>
-<ul>
-<li>安裝或更新後，小工具可能在最多兩分鐘內顯示舊數字。現在會立即更新。</li>
-</ul>
-      ]]></description>
-      <description xml:lang="ko"><![CDATA[
-<h3>새로운 기능</h3>
-<ul>
-<li><b>클릭 한 번으로 설치.</b> 다운로드한 디스크 이미지에서 Swabbie를 바로 열면 응용 프로그램 폴더로 이동할지 묻고, 실행 중인 이전 버전도 대체합니다.</li>
-</ul>
-<h3>수정 사항</h3>
-<ul>
-<li>설치나 업데이트 직후 위젯이 최대 2분 동안 이전 수치를 표시할 수 있었습니다. 이제 바로 업데이트됩니다.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="it"><![CDATA[
-<h3>Novità</h3>
-<ul>
-<li><b>Installazione con un clic.</b> Apri Swabbie direttamente dall’immagine disco scaricata: propone di spostarsi nella cartella Applicazioni e sostituisce una versione precedente, anche se è in esecuzione.</li>
-</ul>
-<h3>Correzioni</h3>
-<ul>
-<li>Subito dopo un’installazione o un aggiornamento, i widget potevano mostrare numeri vecchi fino a due minuti. Ora si aggiornano subito.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="th"><![CDATA[
-<h3>มีอะไรใหม่</h3>
-<ul>
-<li><b>ติดตั้งได้ในคลิกเดียว</b> เปิด Swabbie จากไฟล์ดิสก์อิมเมจที่ดาวน์โหลดมาได้เลย แอปจะเสนอย้ายตัวเองไปยังโฟลเดอร์แอปพลิเคชัน และแทนที่เวอร์ชันเก่าแม้ว่ากำลังทำงานอยู่</li>
-</ul>
-<h3>การแก้ไข</h3>
-<ul>
-<li>ทันทีหลังติดตั้งหรืออัปเดต วิดเจ็ตอาจแสดงตัวเลขเก่านานถึงสองนาที ตอนนี้วิดเจ็ตอัปเดตทันที</li>
-</ul>
-      ]]></description>
-      <description xml:lang="pl"><![CDATA[
-<h3>Nowości</h3>
-<ul>
-<li><b>Instalacja jednym kliknięciem.</b> Otwórz Swabbie prosto z pobranego obrazu dysku: aplikacja zaproponuje przeniesienie do folderu Aplikacje i zastąpi starszą wersję, nawet uruchomioną.</li>
-</ul>
-<h3>Poprawki</h3>
-<ul>
-<li>Tuż po instalacji lub uaktualnieniu widżety mogły nawet przez dwie minuty pokazywać stare liczby. Teraz odświeżają się od razu.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="uk"><![CDATA[
-<h3>Нове</h3>
-<ul>
-<li><b>Встановлення в один клік.</b> Відкрийте Swabbie просто зі завантаженого образу — програма сама запропонує переміститися до папки «Програми» й замінить стару версію, навіть запущену.</li>
-</ul>
-<h3>Виправлення</h3>
-<ul>
-<li>Одразу після встановлення чи оновлення віджети могли до двох хвилин показувати старі цифри. Тепер вони оновлюються одразу.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="nl"><![CDATA[
-<h3>Nieuw</h3>
-<ul>
-<li><b>Installeren met één klik.</b> Open Swabbie direct vanuit de gedownloade schijfkopie: de app biedt aan zichzelf naar de map Apps te verplaatsen en vervangt een oudere versie, ook als die nog draait.</li>
-</ul>
-<h3>Oplossingen</h3>
-<ul>
-<li>Direct na een installatie of update konden widgets tot twee minuten oude cijfers tonen. Nu zijn ze meteen bij.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="sv"><![CDATA[
-<h3>Nytt</h3>
-<ul>
-<li><b>Installera med ett klick.</b> Öppna Swabbie direkt från den hämtade skivavbilden: appen erbjuder sig att flytta sig till mappen Appar och ersätter en äldre version, även om den är igång.</li>
-</ul>
-<h3>Rättningar</h3>
-<ul>
-<li>Direkt efter en installation eller uppdatering kunde widgetar visa gamla siffror i upp till två minuter. Nu uppdateras de direkt.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="cs"><![CDATA[
-<h3>Novinky</h3>
-<ul>
-<li><b>Instalace jedním kliknutím.</b> Otevřete Swabbie přímo ze staženého obrazu disku: sama nabídne přesun do složky Aplikace a nahradí starší verzi, i když právě běží.</li>
-</ul>
-<h3>Opravy</h3>
-<ul>
-<li>Hned po instalaci nebo aktualizaci mohly widgety až dvě minuty ukazovat stará čísla. Teď se aktualizují hned.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="da"><![CDATA[
-<h3>Nyt</h3>
-<ul>
-<li><b>Installation med ét klik.</b> Åbn Swabbie direkte fra det hentede diskbillede: Appen tilbyder at flytte sig til mappen Apps og erstatter en ældre version, også selvom den kører.</li>
-</ul>
-<h3>Rettelser</h3>
-<ul>
-<li>Lige efter en installation eller opdatering kunne widgets vise gamle tal i op til to minutter. Nu er de opdateret med det samme.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="fi"><![CDATA[
-<h3>Uutta</h3>
-<ul>
-<li><b>Asennus yhdellä klikkauksella.</b> Avaa Swabbie suoraan ladatusta levytiedostosta: se tarjoutuu siirtymään Ohjelmat-kansioon ja korvaa vanhemman version, vaikka se olisi käynnissä.</li>
-</ul>
-<h3>Korjaukset</h3>
-<ul>
-<li>Heti asennuksen tai päivityksen jälkeen widgetit saattoivat näyttää vanhoja lukuja jopa kaksi minuuttia. Nyt ne päivittyvät heti.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="nb"><![CDATA[
-<h3>Nytt</h3>
-<ul>
-<li><b>Installering med ett klikk.</b> Åpne Swabbie rett fra det nedlastede diskbildet: Appen tilbyr å flytte seg til Apper-mappen og erstatter en eldre versjon, også om den kjører.</li>
-</ul>
-<h3>Rettelser</h3>
-<ul>
-<li>Rett etter en installering eller oppdatering kunne widgeter vise gamle tall i opptil to minutter. Nå oppdateres de med en gang.</li>
-</ul>
-      ]]></description>
-      <swabbie:dmg url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.2.0/Swabbie-2.2.0.dmg" length="7319078"/>
-      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.2.0/Swabbie-2.2.0.zip" length="6661640" type="application/octet-stream"
-                 sparkle:edSignature="RgDEjJ79i2HpJF0vxhMK0YocHpN3BgIBKRSjcqyV4IiCTfXjw/5WNhfj7vuCMQ0r365Jd/I2iijzz1n+BYbGBA=="/>
-    </item>
-    <item>
-      <title>Swabbie 2.1.0</title>
-      <pubDate>Thu, 03 Dec 2026 16:32:01 GMT</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[
-<h3>New</h3>
-<ul>
-<li><b>Widgets update every 30 seconds</b> while Swabbie is running, and right away when the status changes. Prefer less often? Choose 1, 5 or 15 minutes in Settings.</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li>Swabbie 2.0.0 could quit right after launch. It now starts normally.</li>
-<li>Widgets no longer freeze after Swabbie updates itself.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="zh-Hans"><![CDATA[
-<h3>新功能</h3>
-<ul>
-<li><b>小组件每 30 秒更新一次</b>（Swabbie 运行时），状态变化时立即更新。想要更低频率？可在“设置”中选择 1、5 或 15 分钟。</li>
-</ul>
-<h3>修复</h3>
-<ul>
-<li>Swabbie 2.0.0 可能在启动后立即退出，现已能正常启动。</li>
-<li>Swabbie 自动更新后，小组件不再停止更新。</li>
+<li><b>一次购买，所有 Mac 通用。</b> 完整版 Swabbie 一次性购买，无需订阅。它可在登录同一个 Apple 账户的所有 Mac 上使用，并包含 Swabbie 2 的所有更新。在“设置 → 许可证”中可查看当前状态。</li>
+<li><b>直接在空间不足警告中清除缓存。</b> 磁盘快满时，警告会找出 App 会重新生成的缓存，一键清除。不会触及任何个人内容。</li>
+<li><b>移除 App 及其残留文件。</b> 在“长期未打开”中，可将 App 连同其缓存、设置和其他残留文件一起移除。所有内容都会移到废纸篓——如果你在“设置 → 清理”中开启了相应选项，则会立即删除。</li>
+<li><b>Swabbie 发送什么。</b> 现在 Swabbie 每天会用匿名 ID 检查一次完整版是否已购买——绝不发送任何关于你文件的信息。它发送的所有内容都列在 swabbie.app/privacy 上新的隐私政策中。</li>
 </ul>
       ]]></description>
       <description xml:lang="hi"><![CDATA[
 <h3>नया क्या है</h3>
 <ul>
-<li><b>विजेट हर 30 सेकंड में अपडेट होते हैं</b>, जब तक Swabbie चालू है, और स्थिति बदलते ही तुरंत। कम बार चाहिए? सेटिंग्स में 1, 5 या 15 मिनट चुनें।</li>
-</ul>
-<h3>सुधार</h3>
-<ul>
-<li>Swabbie 2.0.0 खुलते ही बंद हो सकता था। अब यह सामान्य रूप से शुरू होता है।</li>
-<li>Swabbie के अपडेट होने के बाद विजेट अब नहीं रुकते।</li>
+<li><b>एक बार ख़रीदें, अपने सभी Mac पर इस्तेमाल करें।</b> पूरा Swabbie एक बार की ख़रीदारी है, कोई सब्सक्रिप्शन नहीं। यह एक ही Apple खाते से साइन इन किए हर Mac पर चलता है और इसमें Swabbie 2 के सभी अपडेट शामिल हैं। आपकी स्थिति सेटिंग्ज़ → लाइसेंस में दिखती है।</li>
+<li><b>कम जगह की चेतावनी से ही सीधे कैश साफ़ करें।</b> जब डिस्क लगभग भर जाती है, तो चेतावनी वे कैश ढूँढती है जिन्हें ऐप्स फिर से बना लेंगे, और एक क्लिक में उन्हें साफ़ कर देती है। कुछ भी निजी नहीं छुआ जाता।</li>
+<li><b>ऐप्स को उनके बचे हुए हिस्सों समेत हटाएँ।</b> “काफ़ी समय से नहीं खोले गए” में किसी ऐप को उसके कैश, सेटिंग्ज़ और बाक़ी बचे हिस्सों समेत हटाएँ। सब कुछ ट्रैश में जाता है — या तुरंत डिलीट हो जाता है, अगर आप इसे सेटिंग्ज़ → सफ़ाई में चालू करें।</li>
+<li><b>Swabbie क्या भेजता है।</b> अब दिन में एक बार Swabbie एक गुमनाम ID के साथ जाँचता है कि फ़ुल वर्ज़न ख़रीदा गया है या नहीं — आपकी फ़ाइलों के बारे में कभी कुछ नहीं। यह जो कुछ भी भेजता है, वह swabbie.app/privacy पर नई निजता नीति में लिखा है।</li>
 </ul>
       ]]></description>
       <description xml:lang="es"><![CDATA[
 <h3>Novedades</h3>
 <ul>
-<li><b>Los widgets se actualizan cada 30 segundos</b> mientras Swabbie está abierta, y al instante si cambia el estado. ¿Prefieres menos a menudo? Elige 1, 5 o 15 minutos en Ajustes.</li>
-</ul>
-<h3>Correcciones</h3>
-<ul>
-<li>Swabbie 2.0.0 podía cerrarse justo después de abrirse. Ahora se inicia con normalidad.</li>
-<li>Los widgets ya no se quedan congelados después de que Swabbie se actualice.</li>
+<li><b>Compra una vez y úsalo en todos tus Mac.</b> El Swabbie completo es una compra única, sin suscripción. Funciona en todos los Mac con sesión iniciada en la misma cuenta de Apple e incluye todas las actualizaciones de Swabbie 2. En Ajustes → Licencia ves en qué punto estás.</li>
+<li><b>Limpia cachés directamente desde el aviso de poco espacio.</b> Cuando el disco está casi lleno, el aviso encuentra las cachés que las apps volverán a crear y las limpia con un clic. No se toca nada personal.</li>
+<li><b>Elimina apps junto con sus restos.</b> En «Sin abrir desde hace tiempo», elimina una app junto con sus cachés, ajustes y otros restos. Todo va a la Papelera, o se elimina al momento si lo activas en Ajustes → Limpieza.</li>
+<li><b>Lo que envía Swabbie.</b> Ahora, una vez al día, Swabbie comprueba si la versión completa está comprada, con un ID anónimo; nunca nada sobre tus archivos. Todo lo que envía figura en la nueva Política de privacidad en swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="fr"><![CDATA[
 <h3>Nouveautés</h3>
 <ul>
-<li><b>Les widgets s’actualisent toutes les 30 secondes</b> tant que Swabbie est ouverte, et immédiatement si l’état change. Vous préférez moins souvent ? Choisissez 1, 5 ou 15 minutes dans les Réglages.</li>
-</ul>
-<h3>Corrections</h3>
-<ul>
-<li>Swabbie 2.0.0 pouvait se fermer juste après son ouverture. Elle démarre désormais normalement.</li>
-<li>Les widgets ne se figent plus après une mise à jour de Swabbie.</li>
+<li><b>Achetez une fois, utilisez-le sur tous vos Mac.</b> Le Swabbie complet s’achète une seule fois, sans abonnement. Il fonctionne sur tous les Mac connectés au même compte Apple et inclut toutes les mises à jour de Swabbie 2. Réglages → Licence indique où vous en êtes.</li>
+<li><b>Vider les caches directement depuis l’alerte d’espace faible.</b> Quand le disque est presque plein, l’alerte trouve les caches que les apps recréeront et les vide en un clic. Rien de personnel n’est touché.</li>
+<li><b>Supprimer les apps avec leurs restes.</b> Dans « Non ouvertes depuis longtemps », supprimez une app avec ses caches, ses réglages et ses autres restes. Tout va à la Corbeille — ou est supprimé tout de suite, si vous l’activez dans Réglages → Nettoyage.</li>
+<li><b>Ce que Swabbie envoie.</b> Une fois par jour, Swabbie vérifie désormais si la version complète est achetée, avec un identifiant anonyme — jamais rien sur vos fichiers. Tout ce qu’il envoie est listé dans la nouvelle politique de confidentialité sur swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="bn"><![CDATA[
 <h3>নতুন কী</h3>
 <ul>
-<li><b>Swabbie চালু থাকলে উইজেট প্রতি 30 সেকেন্ডে হালনাগাদ হয়</b>, আর অবস্থা বদলালে সঙ্গে সঙ্গে। কম ঘন ঘন চান? সেটিংসে 1, 5 বা 15 মিনিট বেছে নিন।</li>
-</ul>
-<h3>সংশোধন</h3>
-<ul>
-<li>Swabbie 2.0.0 চালু হওয়ার পরপরই বন্ধ হয়ে যেতে পারত। এখন এটি স্বাভাবিকভাবে চালু হয়।</li>
-<li>Swabbie হালনাগাদ হওয়ার পর উইজেট আর আটকে থাকে না।</li>
+<li><b>একবার কিনুন, আপনার সব Mac-এ ব্যবহার করুন।</b> পুরো Swabbie এককালীন কেনাকাটা, কোনো সাবস্ক্রিপশন নেই। একই Apple অ্যাকাউন্টে সাইন ইন করা প্রতিটি Mac-এ এটি চলে এবং Swabbie 2-এর সব আপডেট এতে অন্তর্ভুক্ত। আপনার অবস্থা দেখা যায় সেটিংস → লাইসেন্সে।</li>
+<li><b>কম জায়গার সতর্কবার্তা থেকেই সরাসরি ক্যাশে পরিষ্কার।</b> ডিস্ক প্রায় ভরে গেলে সতর্কবার্তা সেই ক্যাশেগুলো খুঁজে বের করে যা অ্যাপ আবার তৈরি করে নেবে, আর এক ক্লিকে পরিষ্কার করে। ব্যক্তিগত কিছুতে হাত দেওয়া হয় না।</li>
+<li><b>অ্যাপ তাদের অবশিষ্ট ফাইলসহ সরান।</b> “অনেকদিন খোলা হয়নি”-তে কোনো অ্যাপকে তার ক্যাশে, সেটিংস ও অন্যান্য অবশিষ্ট ফাইলসহ সরান। সবকিছু ট্র্যাশে যায় — অথবা সেটিংস → পরিষ্কার-এ চালু করলে সঙ্গে সঙ্গে মুছে যায়।</li>
+<li><b>Swabbie কী পাঠায়।</b> এখন দিনে একবার Swabbie একটি বেনামি ID দিয়ে যাচাই করে ফুল ভার্সন কেনা হয়েছে কি না — আপনার ফাইল সম্পর্কে কখনও কিছু নয়। এটি যা পাঠায় তার সবই swabbie.app/privacy-তে নতুন গোপনীয়তা নীতিতে দেওয়া আছে।</li>
 </ul>
       ]]></description>
       <description xml:lang="pt-BR"><![CDATA[
 <h3>Novidades</h3>
 <ul>
-<li><b>Os widgets são atualizados a cada 30 segundos</b> enquanto o Swabbie estiver aberto, e na hora quando o estado muda. Prefere com menos frequência? Escolha 1, 5 ou 15 minutos nos Ajustes.</li>
-</ul>
-<h3>Correções</h3>
-<ul>
-<li>O Swabbie 2.0.0 podia fechar logo depois de abrir. Agora ele inicia normalmente.</li>
-<li>Os widgets não ficam mais congelados depois que o Swabbie se atualiza.</li>
+<li><b>Compre uma vez e use em todos os seus Macs.</b> O Swabbie completo é uma compra única, sem assinatura. Funciona em todos os Macs com sessão iniciada na mesma Conta Apple e inclui todas as atualizações do Swabbie 2. Em Ajustes → Licença você vê sua situação.</li>
+<li><b>Limpe caches direto do aviso de pouco espaço.</b> Quando o disco está quase cheio, o aviso encontra caches que os apps vão recriar e os limpa com um clique. Nada pessoal é tocado.</li>
+<li><b>Remova apps junto com seus restos.</b> Em “Sem Uso Recente”, remova um app junto com seus caches, ajustes e outros restos. Tudo vai para o Lixo — ou é apagado na hora, se você ativar isso em Ajustes → Limpeza.</li>
+<li><b>O que o Swabbie envia.</b> Agora, uma vez por dia, o Swabbie verifica se a versão completa foi comprada, com um ID anônimo — nunca nada sobre seus arquivos. Tudo o que ele envia está listado na nova Política de Privacidade em swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="ru"><![CDATA[
 <h3>Новое</h3>
 <ul>
-<li><b>Виджеты обновляются каждые 30 секунд</b>, пока Swabbie запущена, а при смене статуса — сразу. Хотите реже? Выберите 1, 5 или 15 минут в Настройках.</li>
-</ul>
-<h3>Исправления</h3>
-<ul>
-<li>Swabbie 2.0.0 могла закрываться сразу после запуска. Теперь запускается как положено.</li>
-<li>Виджеты больше не замирают после обновления Swabbie.</li>
+<li><b>Купите один раз — пользуйтесь на всех своих Mac.</b> Полный Swabbie покупается один раз, без подписки. Он работает на всех Mac, где выполнен вход в один и тот же Аккаунт Apple, и включает все обновления Swabbie 2. Где вы сейчас — видно в Настройках → Лицензия.</li>
+<li><b>Очистка кэшей прямо из предупреждения о месте.</b> Когда диск почти заполнен, предупреждение находит кэши, которые программы создадут заново, и очищает их одним нажатием. Ничего личного не трогается.</li>
+<li><b>Удаление программ вместе с остатками.</b> В «Давно не запускались» программу можно удалить вместе с её кэшами, настройками и другими остатками. Всё попадает в Корзину — или удаляется сразу, если включить это в Настройках → Очистка.</li>
+<li><b>Что отправляет Swabbie.</b> Теперь раз в день Swabbie проверяет, куплена ли полная версия, — с обезличенным ID и никогда ничего о ваших файлах. Всё, что он отправляет, перечислено в новой Политике конфиденциальности на swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="id"><![CDATA[
 <h3>Yang baru</h3>
 <ul>
-<li><b>Widget diperbarui setiap 30 detik</b> selama Swabbie berjalan, dan langsung saat status berubah. Ingin lebih jarang? Pilih 1, 5, atau 15 menit di Pengaturan.</li>
-</ul>
-<h3>Perbaikan</h3>
-<ul>
-<li>Swabbie 2.0.0 bisa langsung tertutup setelah dibuka. Kini Swabbie terbuka dengan normal.</li>
-<li>Widget tidak lagi berhenti diperbarui setelah Swabbie memperbarui dirinya.</li>
+<li><b>Beli sekali, pakai di semua Mac Anda.</b> Swabbie lengkap adalah pembelian sekali bayar, tanpa langganan. Berfungsi di setiap Mac yang masuk dengan Akun Apple yang sama dan mencakup semua pembaruan di Swabbie 2. Status Anda terlihat di Pengaturan → Lisensi.</li>
+<li><b>Bersihkan cache langsung dari peringatan ruang hampir penuh.</b> Saat disk hampir penuh, peringatan menemukan cache yang akan dibuat ulang oleh app dan membersihkannya dengan sekali klik. Tidak ada data pribadi yang disentuh.</li>
+<li><b>Hapus app beserta sisa filenya.</b> Di “Lama Tidak Dibuka”, hapus app bersama cache, pengaturan, dan sisa file lainnya. Semuanya masuk ke Tong Sampah — atau langsung dihapus, jika Anda menyalakannya di Pengaturan → Pembersihan.</li>
+<li><b>Apa yang dikirim Swabbie.</b> Kini sekali sehari Swabbie memeriksa apakah versi lengkap sudah dibeli, dengan ID anonim — tidak pernah apa pun tentang file Anda. Semua yang dikirimnya tercantum di Kebijakan Privasi baru di swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="de"><![CDATA[
 <h3>Neu</h3>
 <ul>
-<li><b>Widgets aktualisieren sich alle 30 Sekunden</b>, solange Swabbie läuft – und sofort, wenn sich der Status ändert. Lieber seltener? Wähle in den Einstellungen 1, 5 oder 15 Minuten.</li>
-</ul>
-<h3>Fehlerbehebungen</h3>
-<ul>
-<li>Swabbie 2.0.0 konnte sich direkt nach dem Start beenden. Jetzt startet die App normal.</li>
-<li>Widgets bleiben nach einem Update von Swabbie nicht mehr stehen.</li>
+<li><b>Einmal kaufen, auf all deinen Macs nutzen.</b> Das volle Swabbie ist ein Einmalkauf, ohne Abo. Es funktioniert auf jedem Mac, der mit demselben Apple Account angemeldet ist, und enthält jedes Update von Swabbie 2. Unter Einstellungen → Lizenz siehst du, wo du stehst.</li>
+<li><b>Caches direkt aus der Warnung bei knappem Speicher leeren.</b> Wenn die Festplatte fast voll ist, findet die Warnung Caches, die Apps neu anlegen, und leert sie mit einem Klick. Persönliches bleibt unberührt.</li>
+<li><b>Apps samt Resten entfernen.</b> Unter „Länger nicht geöffnet“ entfernst du eine App zusammen mit ihren Caches, Einstellungen und anderen Resten. Alles landet im Papierkorb – oder wird sofort gelöscht, wenn du das unter Einstellungen → Aufräumen einschaltest.</li>
+<li><b>Was Swabbie sendet.</b> Einmal am Tag prüft Swabbie jetzt, ob die Vollversion gekauft ist – mit einer anonymen ID, nie mit etwas über deine Dateien. Alles, was gesendet wird, steht in der neuen Datenschutzerklärung unter swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="ja"><![CDATA[
 <h3>新機能</h3>
 <ul>
-<li><b>Swabbieの起動中、ウィジェットは30秒ごとに更新</b>され、状態が変わったときはすぐに更新されます。頻度を下げたい場合は、設定で1分・5分・15分から選べます。</li>
-</ul>
-<h3>修正</h3>
-<ul>
-<li>Swabbie 2.0.0が起動直後に終了することがある問題を修正しました。</li>
-<li>Swabbieのアップデート後にウィジェットの更新が止まる問題を修正しました。</li>
+<li><b>一度の購入で、お使いのすべてのMacで。</b> フル版のSwabbieはサブスクリプションなしの買い切りです。同じApple AccountでサインインしているすべてのMacで使え、Swabbie 2のすべてのアップデートが含まれます。現在の状態は「設定 → ライセンス」で確認できます。</li>
+<li><b>空き容量の警告から直接キャッシュを消去。</b> ディスクがいっぱいに近づくと、警告がアプリが再作成するキャッシュを見つけ、ワンクリックで消去します。個人的なものには触れません。</li>
+<li><b>アプリを残りのファイルごと削除。</b> 「しばらく開いていないアプリ」で、アプリをキャッシュや設定などの残りのファイルごと削除できます。すべてゴミ箱に移動します。「設定 → クリーンアップ」でオンにすれば、すぐに削除することもできます。</li>
+<li><b>Swabbieが送信するもの。</b> Swabbieは1日に1回、匿名のIDでフル版が購入済みかどうかを確認するようになりました。ファイルに関する情報は一切送信しません。送信するものはすべて、swabbie.app/privacyの新しいプライバシーポリシーに記載しています。</li>
 </ul>
       ]]></description>
       <description xml:lang="mr"><![CDATA[
 <h3>नवीन काय</h3>
 <ul>
-<li><b>Swabbie चालू असताना विजेट्स दर 30 सेकंदांनी अपडेट होतात</b>, आणि स्थिती बदलल्यावर लगेच. कमी वेळा हवे? सेटिंग्जमध्ये 1, 5 किंवा 15 मिनिटे निवडा.</li>
-</ul>
-<h3>दुरुस्त्या</h3>
-<ul>
-<li>Swabbie 2.0.0 सुरू होताच बंद होऊ शकत होते. आता ते नेहमीप्रमाणे सुरू होते.</li>
-<li>Swabbie अपडेट झाल्यानंतर विजेट्स आता थांबत नाहीत.</li>
+<li><b>एकदा खरेदी करा, तुमच्या सर्व Mac वर वापरा.</b> पूर्ण Swabbie ही एकदाची खरेदी आहे, सबस्क्रिप्शन नाही. एकाच Apple खात्याने साइन इन केलेल्या प्रत्येक Mac वर ते चालते आणि त्यात Swabbie 2 मधील सर्व अपडेट्स समाविष्ट आहेत. तुमची स्थिती सेटिंग्ज → परवाना मध्ये दिसते.</li>
+<li><b>कमी जागेच्या इशाऱ्यातूनच थेट कॅशे साफ करा.</b> डिस्क जवळजवळ भरल्यावर इशारा ॲप्स पुन्हा तयार करतील असे कॅशे शोधतो आणि एका क्लिकमध्ये साफ करतो. काहीही वैयक्तिक हाताळले जात नाही.</li>
+<li><b>ॲप्स त्यांच्या उरलेल्या फाइल्ससह काढा.</b> “बऱ्याच काळापासून न उघडलेली” मध्ये ॲप त्याच्या कॅशे, सेटिंग्ज आणि इतर उरलेल्या फाइल्ससह काढा. सर्व काही कचरापेटीत जाते — किंवा सेटिंग्ज → साफसफाई मध्ये चालू केल्यास लगेच हटवले जाते.</li>
+<li><b>Swabbie काय पाठवते.</b> आता दिवसातून एकदा Swabbie एका अनामिक ID सह फुल व्हर्जन खरेदी केले आहे का ते तपासते — तुमच्या फाइल्सबद्दल कधीही काहीही नाही. ते जे काही पाठवते ते swabbie.app/privacy वरील नवीन गोपनीयता धोरणात दिले आहे.</li>
 </ul>
       ]]></description>
       <description xml:lang="vi"><![CDATA[
 <h3>Có gì mới</h3>
 <ul>
-<li><b>Tiện ích cập nhật mỗi 30 giây</b> khi Swabbie đang chạy, và ngay lập tức khi trạng thái thay đổi. Muốn thưa hơn? Chọn 1, 5 hoặc 15 phút trong Cài đặt.</li>
-</ul>
-<h3>Sửa lỗi</h3>
-<ul>
-<li>Swabbie 2.0.0 có thể thoát ngay sau khi mở. Giờ ứng dụng khởi động bình thường.</li>
-<li>Tiện ích không còn bị đứng sau khi Swabbie tự cập nhật.</li>
+<li><b>Mua một lần, dùng trên mọi máy Mac của bạn.</b> Swabbie đầy đủ là giao dịch mua một lần, không thuê bao. Ứng dụng chạy trên mọi máy Mac đăng nhập cùng một Tài khoản Apple và bao gồm mọi bản cập nhật của Swabbie 2. Xem tình trạng của bạn trong Cài đặt → Giấy phép.</li>
+<li><b>Xóa bộ nhớ đệm ngay từ cảnh báo sắp hết dung lượng.</b> Khi ổ đĩa gần đầy, cảnh báo tìm các bộ nhớ đệm mà ứng dụng sẽ tạo lại và xóa chúng chỉ bằng một lần bấm. Không động đến dữ liệu cá nhân.</li>
+<li><b>Xóa ứng dụng cùng các tệp còn sót lại.</b> Trong “Lâu chưa mở”, xóa một ứng dụng cùng bộ nhớ đệm, cài đặt và các tệp còn sót lại khác. Tất cả vào Thùng rác — hoặc bị xóa ngay nếu bạn bật tùy chọn này trong Cài đặt → Dọn dẹp.</li>
+<li><b>Swabbie gửi những gì.</b> Giờ đây mỗi ngày một lần Swabbie kiểm tra xem bản đầy đủ đã được mua chưa, với một ID ẩn danh — không bao giờ gửi gì về tệp của bạn. Mọi thứ ứng dụng gửi đi đều được liệt kê trong Chính sách quyền riêng tư mới tại swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="te"><![CDATA[
 <h3>కొత్తవి</h3>
 <ul>
-<li><b>Swabbie నడుస్తున్నంతసేపు విడ్జెట్‌లు ప్రతి 30 సెకన్లకు నవీకరించబడతాయి</b>, స్థితి మారితే వెంటనే. తక్కువసార్లు కావాలా? సెట్టింగ్స్‌లో 1, 5 లేదా 15 నిమిషాలు ఎంచుకోండి.</li>
-</ul>
-<h3>సవరణలు</h3>
-<ul>
-<li>Swabbie 2.0.0 ప్రారంభమైన వెంటనే మూసుకుపోయేది. ఇప్పుడు సాధారణంగా ప్రారంభమవుతుంది.</li>
-<li>Swabbie నవీకరణ తర్వాత విడ్జెట్‌లు ఇక ఆగిపోవు.</li>
+<li><b>ఒక్కసారి కొనండి, మీ అన్ని Macలలో వాడండి.</b> పూర్తి Swabbie ఒకేసారి కొనుగోలు, సబ్‌స్క్రిప్షన్ లేదు. ఒకే Apple ఖాతాతో సైన్ ఇన్ చేసిన ప్రతి Macలో ఇది పనిచేస్తుంది, Swabbie 2లోని అన్ని అప్‌డేట్‌లు ఇందులో ఉంటాయి. మీ స్థితి సెట్టింగ్‌లు → లైసెన్స్‌లో కనిపిస్తుంది.</li>
+<li><b>తక్కువ స్థలం హెచ్చరిక నుండే నేరుగా కాష్‌లను క్లియర్ చేయండి.</b> డిస్క్ దాదాపు నిండినప్పుడు, యాప్‌లు మళ్లీ సృష్టించే కాష్‌లను హెచ్చరిక కనుగొని ఒక్క క్లిక్‌తో క్లియర్ చేస్తుంది. వ్యక్తిగతమైనదేదీ తాకబడదు.</li>
+<li><b>యాప్‌లను మిగిలిన ఫైల్‌లతో సహా తొలగించండి.</b> “చాలాకాలంగా తెరవనివి”లో ఒక యాప్‌ను దాని కాష్‌లు, సెట్టింగ్‌లు, ఇతర మిగిలిన ఫైల్‌లతో సహా తొలగించండి. అన్నీ ట్రాష్‌కు వెళ్తాయి — లేదా సెట్టింగ్‌లు → క్లీనప్‌లో ఆన్ చేస్తే వెంటనే తొలగించబడతాయి.</li>
+<li><b>Swabbie ఏమి పంపుతుంది.</b> ఇప్పుడు రోజుకు ఒకసారి Swabbie అనామక IDతో ఫుల్ వెర్షన్ కొన్నారా అని తనిఖీ చేస్తుంది — మీ ఫైల్‌ల గురించి ఎప్పుడూ ఏమీ పంపదు. అది పంపే ప్రతిదీ swabbie.app/privacyలోని కొత్త గోప్యతా విధానంలో ఉంది.</li>
 </ul>
       ]]></description>
       <description xml:lang="tr"><![CDATA[
 <h3>Yenilikler</h3>
 <ul>
-<li><b>Swabbie çalışırken widget’lar 30 saniyede bir güncellenir</b>, durum değiştiğinde ise hemen. Daha seyrek mi olsun? Ayarlar’da 1, 5 veya 15 dakikayı seçin.</li>
-</ul>
-<h3>Düzeltmeler</h3>
-<ul>
-<li>Swabbie 2.0.0 açılır açılmaz kapanabiliyordu. Artık normal şekilde başlıyor.</li>
-<li>Swabbie kendini güncelledikten sonra widget’lar artık donmuyor.</li>
+<li><b>Bir kez satın alın, tüm Mac’lerinizde kullanın.</b> Tam Swabbie, aboneliksiz tek seferlik bir satın alımdır. Aynı Apple Hesabı ile giriş yapılmış her Mac’te çalışır ve Swabbie 2’deki tüm güncellemeleri içerir. Durumunuzu Ayarlar → Lisans’ta görebilirsiniz.</li>
+<li><b>Az alan uyarısından doğrudan önbellek temizleme.</b> Disk neredeyse dolduğunda uyarı, uygulamaların yeniden oluşturacağı önbellekleri bulur ve tek tıklamayla temizler. Kişisel hiçbir şeye dokunulmaz.</li>
+<li><b>Uygulamaları kalıntılarıyla birlikte kaldırma.</b> “Uzun Süredir Açılmayanlar”da bir uygulamayı önbellekleri, ayarları ve diğer kalıntılarıyla birlikte kaldırın. Her şey Çöp Sepeti’ne gider — ya da Ayarlar → Temizlik’te açarsanız hemen silinir.</li>
+<li><b>Swabbie ne gönderir.</b> Swabbie artık günde bir kez tam sürümün satın alınıp alınmadığını anonim bir kimlikle denetler — dosyalarınız hakkında asla hiçbir şey göndermez. Gönderdiği her şey swabbie.app/privacy adresindeki yeni Gizlilik Politikası’nda listelenir.</li>
 </ul>
       ]]></description>
       <description xml:lang="ta"><![CDATA[
 <h3>புதியவை</h3>
 <ul>
-<li><b>Swabbie இயங்கும்போது விட்ஜெட்கள் ஒவ்வொரு 30 வினாடிக்கும் புதுப்பிக்கப்படுகின்றன</b>; நிலை மாறினால் உடனே. குறைவாக வேண்டுமா? அமைப்புகளில் 1, 5 அல்லது 15 நிமிடங்களைத் தேர்ந்தெடுக்கவும்.</li>
-</ul>
-<h3>திருத்தங்கள்</h3>
-<ul>
-<li>Swabbie 2.0.0 தொடங்கியவுடன் மூடப்படக்கூடும். இப்போது வழக்கம்போல் தொடங்குகிறது.</li>
-<li>Swabbie புதுப்பிக்கப்பட்ட பிறகு விட்ஜெட்கள் இனி உறைவதில்லை.</li>
+<li><b>ஒருமுறை வாங்குங்கள், உங்கள் எல்லா Mac-களிலும் பயன்படுத்துங்கள்.</b> முழு Swabbie ஒருமுறை வாங்குதல், சந்தா இல்லை. ஒரே Apple கணக்கில் உள்நுழைந்த ஒவ்வொரு Mac-இலும் இது வேலை செய்யும், Swabbie 2-இன் எல்லாப் புதுப்பிப்புகளும் இதில் அடங்கும். உங்கள் நிலையை அமைப்புகள் → உரிமம் என்பதில் பார்க்கலாம்.</li>
+<li><b>இடம் குறைவு எச்சரிக்கையிலிருந்தே நேரடியாகக் கேஷ்களை அழித்தல்.</b> வட்டு கிட்டத்தட்ட நிரம்பியதும், ஆப்கள் மீண்டும் உருவாக்கும் கேஷ்களை எச்சரிக்கை கண்டறிந்து ஒரே கிளிக்கில் அழிக்கும். தனிப்பட்ட எதுவும் தொடப்படாது.</li>
+<li><b>ஆப்களை மீதமுள்ள கோப்புகளுடன் நீக்குங்கள்.</b> “நீண்ட நாளாகத் திறக்காதவை” என்பதில் ஒரு ஆப்பை அதன் கேஷ்கள், அமைப்புகள், பிற மீதமுள்ள கோப்புகளுடன் நீக்கலாம். எல்லாம் குப்பைத்தொட்டிக்குச் செல்லும் — அல்லது அமைப்புகள் → சுத்தம் என்பதில் இயக்கினால் உடனே நீக்கப்படும்.</li>
+<li><b>Swabbie எதை அனுப்புகிறது.</b> இப்போது நாளுக்கு ஒருமுறை Swabbie ஒரு அநாமதேய ID மூலம் முழுப் பதிப்பு வாங்கப்பட்டதா எனச் சரிபார்க்கிறது — உங்கள் கோப்புகள் பற்றி ஒருபோதும் எதுவும் இல்லை. அது அனுப்பும் அனைத்தும் swabbie.app/privacy-இல் உள்ள புதிய தனியுரிமைக் கொள்கையில் பட்டியலிடப்பட்டுள்ளன.</li>
 </ul>
       ]]></description>
       <description xml:lang="zh-Hant"><![CDATA[
 <h3>新功能</h3>
 <ul>
-<li><b>小工具每 30 秒更新一次</b>（Swabbie 執行時），狀態改變時則立即更新。想降低頻率？可在「設定」中選擇 1、5 或 15 分鐘。</li>
-</ul>
-<h3>修正</h3>
-<ul>
-<li>Swabbie 2.0.0 可能在開啟後立即結束，現在已能正常啟動。</li>
-<li>Swabbie 自動更新後，小工具不再停止更新。</li>
+<li><b>一次購買，所有 Mac 通用。</b> 完整版 Swabbie 一次購買，不需訂閱。它可在登入同一個 Apple 帳號的所有 Mac 上使用，並包含 Swabbie 2 的所有更新。在「設定 → 授權」中可查看目前狀態。</li>
+<li><b>直接在空間不足警告中清除快取。</b> 磁碟快滿時，警告會找出 App 會重新建立的快取，一鍵清除。不會動到任何個人內容。</li>
+<li><b>移除 App 及其殘留檔案。</b> 在「很久沒打開」中，可將 App 連同其快取、設定和其他殘留檔案一起移除。所有內容都會移到垃圾桶——如果你在「設定 → 清理」中開啟了相應選項，則會立即刪除。</li>
+<li><b>Swabbie 傳送什麼。</b> 現在 Swabbie 每天會以匿名 ID 檢查一次是否已購買完整版——絕不傳送任何關於你檔案的資訊。它傳送的所有內容都列在 swabbie.app/privacy 上新的隱私權政策中。</li>
 </ul>
       ]]></description>
       <description xml:lang="ko"><![CDATA[
 <h3>새로운 기능</h3>
 <ul>
-<li><b>Swabbie가 실행 중이면 위젯이 30초마다 업데이트</b>되고, 상태가 바뀌면 즉시 업데이트됩니다. 더 드물게 원하시나요? 설정에서 1분, 5분 또는 15분을 선택하세요.</li>
-</ul>
-<h3>수정 사항</h3>
-<ul>
-<li>Swabbie 2.0.0이 실행 직후 종료될 수 있던 문제를 수정했습니다.</li>
-<li>Swabbie가 업데이트된 후 위젯이 멈추던 문제를 수정했습니다.</li>
+<li><b>한 번 구입으로 모든 Mac에서.</b> 정식 Swabbie는 구독 없는 일회성 구입입니다. 같은 Apple 계정으로 로그인한 모든 Mac에서 작동하며 Swabbie 2의 모든 업데이트가 포함됩니다. 현재 상태는 설정 → 라이선스에서 확인할 수 있습니다.</li>
+<li><b>공간 부족 경고에서 바로 캐시 지우기.</b> 디스크가 거의 가득 차면 경고가 앱이 다시 만들 캐시를 찾아 한 번의 클릭으로 지웁니다. 개인적인 항목은 건드리지 않습니다.</li>
+<li><b>앱을 남은 파일과 함께 제거.</b> '오랫동안 열지 않은 앱'에서 앱을 캐시, 설정 및 기타 남은 파일과 함께 제거할 수 있습니다. 모두 휴지통으로 이동하며, 설정 → 정리에서 켜면 바로 삭제됩니다.</li>
+<li><b>Swabbie가 보내는 정보.</b> 이제 Swabbie는 하루에 한 번 익명 ID로 정식 버전 구입 여부를 확인합니다. 파일에 관한 정보는 절대 보내지 않습니다. 보내는 모든 정보는 swabbie.app/privacy의 새 개인정보 처리방침에 나와 있습니다.</li>
 </ul>
       ]]></description>
       <description xml:lang="it"><![CDATA[
 <h3>Novità</h3>
 <ul>
-<li><b>I widget si aggiornano ogni 30 secondi</b> mentre Swabbie è in esecuzione, e subito quando cambia lo stato. Preferisci meno spesso? Scegli 1, 5 o 15 minuti nelle Impostazioni.</li>
-</ul>
-<h3>Correzioni</h3>
-<ul>
-<li>Swabbie 2.0.0 poteva chiudersi subito dopo l’avvio. Ora si avvia normalmente.</li>
-<li>I widget non si bloccano più dopo che Swabbie si è aggiornata.</li>
+<li><b>Acquista una volta, usalo su tutti i tuoi Mac.</b> Swabbie completo si acquista una sola volta, senza abbonamento. Funziona su tutti i Mac con accesso allo stesso Account Apple e include tutti gli aggiornamenti di Swabbie 2. In Impostazioni → Licenza vedi a che punto sei.</li>
+<li><b>Svuota le cache direttamente dall’avviso di spazio insufficiente.</b> Quando il disco è quasi pieno, l’avviso trova le cache che le app ricreeranno e le svuota con un clic. Niente di personale viene toccato.</li>
+<li><b>Rimuovi le app con i loro residui.</b> In «Non aperte da tempo», rimuovi un’app insieme a cache, impostazioni e altri residui. Tutto va nel Cestino, oppure viene eliminato subito se lo attivi in Impostazioni → Pulizia.</li>
+<li><b>Cosa invia Swabbie.</b> Ora, una volta al giorno, Swabbie controlla se la versione completa è stata acquistata, con un ID anonimo: mai nulla sui tuoi file. Tutto ciò che invia è elencato nella nuova Informativa sulla privacy su swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="th"><![CDATA[
 <h3>มีอะไรใหม่</h3>
 <ul>
-<li><b>วิดเจ็ตอัปเดตทุก 30 วินาที</b> ขณะที่ Swabbie ทำงานอยู่ และทันทีเมื่อสถานะเปลี่ยน อยากให้อัปเดตน้อยลง? เลือก 1, 5 หรือ 15 นาทีในการตั้งค่า</li>
-</ul>
-<h3>การแก้ไข</h3>
-<ul>
-<li>Swabbie 2.0.0 อาจปิดตัวทันทีหลังเปิด ตอนนี้เปิดใช้งานได้ตามปกติแล้ว</li>
-<li>วิดเจ็ตไม่ค้างอีกต่อไปหลังจาก Swabbie อัปเดตตัวเอง</li>
+<li><b>ซื้อครั้งเดียว ใช้ได้กับ Mac ทุกเครื่องของคุณ</b> Swabbie เวอร์ชันเต็มซื้อครั้งเดียว ไม่ต้องสมัครสมาชิก ใช้ได้กับ Mac ทุกเครื่องที่ลงชื่อเข้าบัญชี Apple เดียวกัน และรวมอัปเดตทั้งหมดของ Swabbie 2 ดูสถานะของคุณได้ที่ การตั้งค่า → ใบอนุญาต</li>
+<li><b>ล้างแคชได้จากคำเตือนพื้นที่เหลือน้อยโดยตรง</b> เมื่อดิสก์ใกล้เต็ม คำเตือนจะหาแคชที่แอปจะสร้างใหม่เอง แล้วล้างให้ในคลิกเดียว ไม่แตะต้องข้อมูลส่วนตัว</li>
+<li><b>ลบแอปพร้อมไฟล์ที่หลงเหลือ</b> ใน “ไม่ได้เปิดมานาน” ลบแอปพร้อมแคช การตั้งค่า และไฟล์ที่หลงเหลืออื่น ๆ ได้ ทุกอย่างจะไปอยู่ในถังขยะ — หรือถูกลบทันที หากคุณเปิดใช้ใน การตั้งค่า → ล้างข้อมูล</li>
+<li><b>Swabbie ส่งอะไรบ้าง</b> ตอนนี้ Swabbie ตรวจสอบวันละครั้งว่าซื้อเวอร์ชันเต็มแล้วหรือยัง ด้วย ID นิรนาม — ไม่ส่งอะไรเกี่ยวกับไฟล์ของคุณเลย ทุกอย่างที่ส่งระบุไว้ในนโยบายความเป็นส่วนตัวฉบับใหม่ที่ swabbie.app/privacy</li>
 </ul>
       ]]></description>
       <description xml:lang="pl"><![CDATA[
 <h3>Nowości</h3>
 <ul>
-<li><b>Widżety odświeżają się co 30 sekund</b>, gdy Swabbie działa, a przy zmianie stanu – od razu. Wolisz rzadziej? Wybierz 1, 5 lub 15 minut w Ustawieniach.</li>
-</ul>
-<h3>Poprawki</h3>
-<ul>
-<li>Swabbie 2.0.0 mogła zamykać się zaraz po uruchomieniu. Teraz uruchamia się normalnie.</li>
-<li>Widżety nie zatrzymują się już po aktualizacji Swabbie.</li>
+<li><b>Kup raz i używaj na wszystkich swoich Macach.</b> Pełny Swabbie kupujesz raz, bez subskrypcji. Działa na każdym Macu zalogowanym na to samo Konto Apple i obejmuje wszystkie uaktualnienia Swabbie 2. W Ustawieniach → Licencja widzisz, na czym stoisz.</li>
+<li><b>Czyszczenie pamięci podręcznej prosto z ostrzeżenia o miejscu.</b> Gdy dysk jest prawie pełny, ostrzeżenie znajduje pamięć podręczną, którą aplikacje odtworzą, i czyści ją jednym kliknięciem. Nic osobistego nie jest ruszane.</li>
+<li><b>Usuwanie aplikacji z pozostałościami.</b> W „Dawno nieotwierane” usuniesz aplikację razem z jej pamięcią podręczną, ustawieniami i innymi pozostałościami. Wszystko trafia do Kosza — albo jest usuwane od razu, jeśli włączysz to w Ustawieniach → Czyszczenie.</li>
+<li><b>Co wysyła Swabbie.</b> Teraz raz dziennie Swabbie sprawdza, czy pełna wersja jest kupiona — z anonimowym ID, nigdy nic o Twoich plikach. Wszystko, co wysyła, opisuje nowa Polityka prywatności na swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="uk"><![CDATA[
 <h3>Нове</h3>
 <ul>
-<li><b>Віджети оновлюються кожні 30 секунд</b>, поки Swabbie запущена, а при зміні статусу — одразу. Хочете рідше? Виберіть 1, 5 або 15 хвилин у Налаштуваннях.</li>
-</ul>
-<h3>Виправлення</h3>
-<ul>
-<li>Swabbie 2.0.0 могла закриватися одразу після запуску. Тепер запускається як слід.</li>
-<li>Віджети більше не завмирають після оновлення Swabbie.</li>
+<li><b>Купіть один раз — користуйтеся на всіх своїх Mac.</b> Повний Swabbie купується один раз, без підписки. Він працює на всіх Mac, де виконано вхід в один і той самий обліковий запис Apple, і містить усі оновлення Swabbie 2. Де ви зараз — видно в Параметрах → Ліцензія.</li>
+<li><b>Очищення кешів просто з попередження про місце.</b> Коли диск майже заповнений, попередження знаходить кеші, які програми створять знову, і очищає їх одним натисканням. Нічого особистого не зачіпається.</li>
+<li><b>Видалення програм разом із залишками.</b> У «Давно не відкривалися» програму можна видалити разом із її кешами, налаштуваннями та іншими залишками. Усе потрапляє в Смітник — або видаляється одразу, якщо ввімкнути це в Параметрах → Очищення.</li>
+<li><b>Що надсилає Swabbie.</b> Тепер раз на день Swabbie перевіряє, чи куплено повну версію, — з анонімним ID і ніколи нічого про ваші файли. Усе, що він надсилає, перелічено в новій Політиці конфіденційності на swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="nl"><![CDATA[
 <h3>Nieuw</h3>
 <ul>
-<li><b>Widgets worden elke 30 seconden bijgewerkt</b> zolang Swabbie draait, en meteen als de status verandert. Liever minder vaak? Kies 1, 5 of 15 minuten in Instellingen.</li>
-</ul>
-<h3>Oplossingen</h3>
-<ul>
-<li>Swabbie 2.0.0 kon direct na het openen stoppen. De app start nu normaal.</li>
-<li>Widgets blijven niet meer hangen nadat Swabbie zichzelf heeft bijgewerkt.</li>
+<li><b>Eén keer kopen, op al je Macs gebruiken.</b> De volledige Swabbie is een eenmalige aankoop, zonder abonnement. Hij werkt op elke Mac die met hetzelfde Apple Account is ingelogd en bevat elke update van Swabbie 2. In Instellingen → Licentie zie je waar je staat.</li>
+<li><b>Caches direct wissen vanuit de waarschuwing over weinig ruimte.</b> Als de schijf bijna vol is, vindt de waarschuwing caches die apps opnieuw aanmaken en wist ze met één klik. Niets persoonlijks wordt aangeraakt.</li>
+<li><b>Apps verwijderen met hun restanten.</b> Verwijder in ‘Lang niet geopend’ een app samen met zijn caches, instellingen en andere restanten. Alles gaat naar de prullenmand — of wordt meteen verwijderd als je dat aanzet in Instellingen → Opschonen.</li>
+<li><b>Wat Swabbie verstuurt.</b> Eén keer per dag controleert Swabbie nu of de volledige versie is gekocht, met een anonieme ID — nooit iets over je bestanden. Alles wat hij verstuurt, staat in het nieuwe privacybeleid op swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="sv"><![CDATA[
 <h3>Nytt</h3>
 <ul>
-<li><b>Widgetarna uppdateras var 30:e sekund</b> medan Swabbie körs – och direkt när statusen ändras. Vill du ha det mer sällan? Välj 1, 5 eller 15 minuter i Inställningar.</li>
-</ul>
-<h3>Rättningar</h3>
-<ul>
-<li>Swabbie 2.0.0 kunde avslutas direkt efter start. Nu startar appen som vanligt.</li>
-<li>Widgetarna fryser inte längre efter att Swabbie har uppdaterats.</li>
+<li><b>Köp en gång, använd på alla dina Mac-datorer.</b> Hela Swabbie är ett engångsköp, utan prenumeration. Det fungerar på alla Mac-datorer som är inloggade med samma Apple-konto och omfattar alla uppdateringar i Swabbie 2. Under Inställningar → Licens ser du var du står.</li>
+<li><b>Rensa cacheminnen direkt från varningen om lite utrymme.</b> När disken nästan är full hittar varningen cacheminnen som appar skapar igen och rensar dem med ett klick. Inget personligt rörs.</li>
+<li><b>Ta bort appar med deras rester.</b> I ”Inte öppnade på länge” tar du bort en app tillsammans med dess cacheminnen, inställningar och andra rester. Allt hamnar i papperskorgen – eller raderas direkt, om du slår på det under Inställningar → Rensning.</li>
+<li><b>Vad Swabbie skickar.</b> En gång om dagen kontrollerar Swabbie nu om fullversionen är köpt, med ett anonymt ID – aldrig något om dina filer. Allt det skickar står i den nya integritetspolicyn på swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="cs"><![CDATA[
 <h3>Novinky</h3>
 <ul>
-<li><b>Widgety se aktualizují každých 30 sekund</b>, dokud Swabbie běží, a při změně stavu hned. Chcete méně často? V Nastavení zvolte 1, 5 nebo 15 minut.</li>
-</ul>
-<h3>Opravy</h3>
-<ul>
-<li>Swabbie 2.0.0 se mohla ukončit hned po spuštění. Teď se spouští normálně.</li>
-<li>Widgety po aktualizaci Swabbie už nezamrzají.</li>
+<li><b>Kupte jednou, používejte na všech svých Macích.</b> Plný Swabbie se kupuje jednou, bez předplatného. Funguje na každém Macu přihlášeném ke stejnému účtu Apple a zahrnuje všechny aktualizace Swabbie 2. V Nastavení → Licence uvidíte, jak na tom jste.</li>
+<li><b>Čištění mezipamětí přímo z upozornění na místo.</b> Když je disk téměř plný, upozornění najde mezipaměti, které si aplikace vytvoří znovu, a jedním kliknutím je vyčistí. Na nic osobního nesahá.</li>
+<li><b>Odstranění aplikací i se zbytky.</b> V „Dlouho neotevřené“ odstraníte aplikaci i s její mezipamětí, nastavením a dalšími zbytky. Vše jde do Koše — nebo se smaže hned, pokud to zapnete v Nastavení → Úklid.</li>
+<li><b>Co Swabbie posílá.</b> Jednou denně teď Swabbie kontroluje, zda je plná verze koupena, s anonymním ID — nikdy nic o vašich souborech. Vše, co posílá, je uvedeno v nových Zásadách ochrany soukromí na swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="da"><![CDATA[
 <h3>Nyt</h3>
 <ul>
-<li><b>Widgets opdateres hvert 30. sekund</b>, mens Swabbie kører – og med det samme, når status ændrer sig. Vil du hellere have sjældnere? Vælg 1, 5 eller 15 minutter i Indstillinger.</li>
-</ul>
-<h3>Rettelser</h3>
-<ul>
-<li>Swabbie 2.0.0 kunne lukke lige efter start. Nu starter den normalt.</li>
-<li>Widgets fryser ikke længere, efter at Swabbie har opdateret sig selv.</li>
+<li><b>Køb én gang, brug den på alle dine Mac-computere.</b> Den fulde Swabbie er et engangskøb uden abonnement. Den virker på alle Mac-computere, der er logget ind med samme Apple-konto, og omfatter alle opdateringer i Swabbie 2. Under Indstillinger → Licens kan du se, hvor du står.</li>
+<li><b>Ryd caches direkte fra advarslen om lav plads.</b> Når disken næsten er fuld, finder advarslen caches, som apps opretter igen, og rydder dem med ét klik. Intet personligt røres.</li>
+<li><b>Fjern apps sammen med deres rester.</b> Under “Ikke åbnet længe” fjerner du en app sammen med dens caches, indstillinger og andre rester. Alt havner i papirkurven – eller slettes med det samme, hvis du slår det til under Indstillinger → Oprydning.</li>
+<li><b>Hvad Swabbie sender.</b> Én gang om dagen tjekker Swabbie nu, om den fulde version er købt, med et anonymt id – aldrig noget om dine filer. Alt, hvad den sender, står i den nye privatlivspolitik på swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="fi"><![CDATA[
 <h3>Uutta</h3>
 <ul>
-<li><b>Widgetit päivittyvät 30 sekunnin välein</b>, kun Swabbie on käynnissä, ja heti, kun tila muuttuu. Haluatko harvemmin? Valitse asetuksista 1, 5 tai 15 minuuttia.</li>
-</ul>
-<h3>Korjaukset</h3>
-<ul>
-<li>Swabbie 2.0.0 saattoi sulkeutua heti käynnistyksen jälkeen. Nyt se käynnistyy normaalisti.</li>
-<li>Widgetit eivät enää jähmety, kun Swabbie on päivittänyt itsensä.</li>
+<li><b>Osta kerran, käytä kaikilla Maceillasi.</b> Täysi Swabbie on kertaosto ilman tilausta. Se toimii jokaisella Macilla, jolla on kirjauduttu samalle Apple-tilille, ja sisältää kaikki Swabbie 2:n päivitykset. Asetukset → Lisenssi kertoo, missä mennään.</li>
+<li><b>Välimuistien tyhjennys suoraan vähäisen tilan varoituksesta.</b> Kun levy on melkein täynnä, varoitus löytää välimuistit, jotka apit luovat uudelleen, ja tyhjentää ne yhdellä napsautuksella. Mitään henkilökohtaista ei kosketa.</li>
+<li><b>Poista apit jäänteineen.</b> Kohdassa ”Ei avattu pitkään aikaan” voit poistaa apin välimuisteineen, asetuksineen ja muine jäänteineen. Kaikki menee Roskakoriin – tai poistetaan heti, jos laitat sen päälle kohdassa Asetukset → Siivous.</li>
+<li><b>Mitä Swabbie lähettää.</b> Kerran päivässä Swabbie tarkistaa nyt, onko täysversio ostettu, nimettömällä tunnuksella – ei koskaan mitään tiedostoistasi. Kaikki, mitä se lähettää, on lueteltu uudessa tietosuojakäytännössä osoitteessa swabbie.app/privacy.</li>
 </ul>
       ]]></description>
       <description xml:lang="nb"><![CDATA[
 <h3>Nytt</h3>
 <ul>
-<li><b>Widgetene oppdateres hvert 30. sekund</b> mens Swabbie kjører – og med en gang når statusen endres. Vil du ha det sjeldnere? Velg 1, 5 eller 15 minutter i Innstillinger.</li>
-</ul>
-<h3>Rettelser</h3>
-<ul>
-<li>Swabbie 2.0.0 kunne avslutte rett etter oppstart. Nå starter den som normalt.</li>
-<li>Widgetene fryser ikke lenger etter at Swabbie har oppdatert seg selv.</li>
+<li><b>Kjøp én gang, bruk den på alle Macene dine.</b> Hele Swabbie er et engangskjøp, uten abonnement. Det virker på alle Macer som er logget på med samme Apple-konto, og omfatter alle oppdateringer i Swabbie 2. Under Innstillinger → Lisens ser du hvor du står.</li>
+<li><b>Tøm buffere rett fra varselet om lite plass.</b> Når disken nesten er full, finner varselet buffere som apper lager på nytt, og tømmer dem med ett klikk. Ingenting personlig røres.</li>
+<li><b>Fjern apper sammen med restene.</b> I «Ikke åpnet på lenge» fjerner du en app sammen med buffere, innstillinger og andre rester. Alt havner i papirkurven – eller slettes med en gang, hvis du slår det på under Innstillinger → Opprydding.</li>
+<li><b>Hva Swabbie sender.</b> Én gang om dagen sjekker Swabbie nå om fullversjonen er kjøpt, med en anonym ID – aldri noe om filene dine. Alt den sender, står i den nye personvernerklæringen på swabbie.app/privacy.</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.1.0/Swabbie-2.1.0.zip" length="6621145" type="application/octet-stream"
-                 sparkle:edSignature="Cj8Nf8hmrTzgXepxpYtTDvoend0FgBwyxezV7HRA3rzSSk4Ex33NWJmCUkqT3w/iU5UD0raT+7hEePNcQIrPCA=="/>
-    </item>
-    <item>
-      <title>Swabbie 2.0.0</title>
-      <pubDate>Thu, 03 Dec 2026 16:06:27 GMT</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[
-<h3>New</h3>
-<ul>
-<li><b>Swabbie speaks your language.</b> The interface comes in 28 languages: it follows your Mac, or pick another one in Settings.</li>
-<li><b>Light or dark.</b> Choose the appearance in Settings, or let it follow macOS.</li>
-<li><b>swabbie.app.</b> The website with downloads and release history — in your language too.</li>
-</ul>
-<h3>What Swabbie does</h3>
-<ul>
-<li>Warns you before swap fills the system disk, and offers to quit the heaviest app.</li>
-<li>Shows how much memory each app really uses, and frees up space safely: caches, forgotten installers, old downloads.</li>
-<li>Desktop widgets show free space, swap and memory at a glance.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="zh-Hans"><![CDATA[
-<h3>新功能</h3>
-<ul>
-<li><b>Swabbie 会说中文了。</b> 界面支持 28 种语言：默认跟随你的 Mac，也可以在“设置”中另选一种。</li>
-<li><b>浅色或深色。</b> 在“设置”中选择外观，或让它跟随 macOS。</li>
-<li><b>swabbie.app。</b> 提供下载和版本历史的网站，同样有中文版。</li>
-</ul>
-<h3>Swabbie 能做什么</h3>
-<ul>
-<li>在交换占满系统磁盘之前提醒你，并建议退出占用最多的 App。</li>
-<li>显示每个 App 真正占用了多少内存，并安全地释放空间：缓存、被遗忘的安装器、旧的下载文件。</li>
-<li>桌面小组件让你一眼看到可用空间、交换和内存。</li>
-</ul>
-      ]]></description>
-      <description xml:lang="hi"><![CDATA[
-<h3>नया क्या है</h3>
-<ul>
-<li><b>Swabbie अब आपकी भाषा बोलता है।</b> इंटरफ़ेस 28 भाषाओं में है: यह आपके Mac की भाषा अपनाता है, या सेटिंग्ज़ में कोई और भाषा चुनें।</li>
-<li><b>लाइट या डार्क।</b> सेटिंग्ज़ में दिखावट चुनें, या इसे macOS के अनुसार रहने दें।</li>
-<li><b>swabbie.app.</b> डाउनलोड और संस्करणों के इतिहास वाली वेबसाइट — वह भी आपकी भाषा में।</li>
-</ul>
-<h3>Swabbie क्या करता है</h3>
-<ul>
-<li>स्वैप से सिस्टम डिस्क भरने से पहले चेतावनी देता है और सबसे भारी ऐप बंद करने का सुझाव देता है।</li>
-<li>दिखाता है कि हर ऐप असल में कितनी मेमोरी लेता है, और सुरक्षित रूप से स्पेस खाली करता है: कैश, भूले हुए इंस्टॉलर, पुराने डाउनलोड।</li>
-<li>डेस्कटॉप विजेट एक नज़र में खाली स्पेस, स्वैप और मेमोरी दिखाते हैं।</li>
-</ul>
-      ]]></description>
-      <description xml:lang="es"><![CDATA[
-<h3>Novedades</h3>
-<ul>
-<li><b>Swabbie habla tu idioma.</b> La interfaz está en 28 idiomas: usa el de tu Mac, o elige otro en Ajustes.</li>
-<li><b>Claro u oscuro.</b> Elige la apariencia en Ajustes o deja que siga a macOS.</li>
-<li><b>swabbie.app.</b> La web con descargas e historial de versiones, también en tu idioma.</li>
-</ul>
-<h3>Qué hace Swabbie</h3>
-<ul>
-<li>Te avisa antes de que el swap llene el disco del sistema y te ofrece cerrar la app más pesada.</li>
-<li>Muestra cuánta memoria usa de verdad cada app y libera espacio sin riesgo: cachés, instaladores olvidados, descargas antiguas.</li>
-<li>Los widgets del escritorio muestran espacio libre, swap y memoria de un vistazo.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="fr"><![CDATA[
-<h3>Nouveautés</h3>
-<ul>
-<li><b>Swabbie parle votre langue.</b> L’interface existe en 28 langues : elle suit votre Mac, ou choisissez-en une autre dans les Réglages.</li>
-<li><b>Clair ou sombre.</b> Choisissez l’apparence dans les Réglages, ou laissez-la suivre macOS.</li>
-<li><b>swabbie.app.</b> Le site, avec les téléchargements et l’historique des versions — dans votre langue aussi.</li>
-</ul>
-<h3>Ce que fait Swabbie</h3>
-<ul>
-<li>Vous prévient avant que le swap ne remplisse le disque système, et propose de quitter l’app la plus gourmande.</li>
-<li>Montre la mémoire réellement utilisée par chaque app et libère de l’espace sans risque : caches, installeurs oubliés, anciens téléchargements.</li>
-<li>Les widgets de bureau affichent l’espace libre, le swap et la mémoire en un coup d’œil.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="bn"><![CDATA[
-<h3>নতুন কী</h3>
-<ul>
-<li><b>Swabbie এখন আপনার ভাষায় কথা বলে।</b> ইন্টারফেস ২৮টি ভাষায়: আপনার Mac-এর ভাষা মেনে চলে, চাইলে সেটিংসে অন্য ভাষা বেছে নিন।</li>
-<li><b>হালকা বা গাঢ়।</b> সেটিংসে চেহারা বেছে নিন, অথবা macOS-এর মতোই থাকতে দিন।</li>
-<li><b>swabbie.app.</b> ডাউনলোড আর সংস্করণের ইতিহাসসহ ওয়েবসাইট — সেটাও আপনার ভাষায়।</li>
-</ul>
-<h3>Swabbie কী করে</h3>
-<ul>
-<li>সোয়াপ সিস্টেম ডিস্ক ভরিয়ে ফেলার আগেই সতর্ক করে, আর সবচেয়ে ভারী অ্যাপটি বন্ধ করার প্রস্তাব দেয়।</li>
-<li>দেখায় প্রতিটি অ্যাপ আসলে কতটা মেমরি নিচ্ছে, আর নিরাপদে জায়গা খালি করে: ক্যাশে, ভুলে যাওয়া ইনস্টলার, পুরোনো ডাউনলোড।</li>
-<li>ডেস্কটপ উইজেটে এক নজরে খালি জায়গা, সোয়াপ ও মেমরি।</li>
-</ul>
-      ]]></description>
-      <description xml:lang="pt-BR"><![CDATA[
-<h3>Novidades</h3>
-<ul>
-<li><b>O Swabbie fala a sua língua.</b> A interface está em 28 idiomas: segue o seu Mac, ou escolha outro em Ajustes.</li>
-<li><b>Claro ou escuro.</b> Escolha a aparência em Ajustes ou deixe que ela siga o macOS.</li>
-<li><b>swabbie.app.</b> O site com downloads e histórico de versões — também no seu idioma.</li>
-</ul>
-<h3>O que o Swabbie faz</h3>
-<ul>
-<li>Avisa antes que o swap encha o disco do sistema e sugere encerrar o app mais pesado.</li>
-<li>Mostra quanta memória cada app usa de verdade e libera espaço com segurança: caches, instaladores esquecidos, downloads antigos.</li>
-<li>Os widgets na mesa mostram espaço livre, swap e memória num relance.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="ru"><![CDATA[
-<h3>Новое</h3>
-<ul>
-<li><b>Swabbie говорит на вашем языке.</b> Интерфейс переведён на 28 языков: Swabbie подхватит язык вашего Mac, а другой можно выбрать в Настройках.</li>
-<li><b>Светлая или тёмная.</b> Выберите оформление в Настройках или оставьте как в macOS.</li>
-<li><b>swabbie.app.</b> Сайт с загрузками и историей версий — тоже на вашем языке.</li>
-</ul>
-<h3>Что умеет Swabbie</h3>
-<ul>
-<li>Предупреждает, пока swap не заполнил системный диск, и предлагает закрыть самую тяжёлую программу.</li>
-<li>Показывает, сколько памяти на самом деле занимает каждая программа, и безопасно освобождает место: кэши, забытые установщики, старые загрузки.</li>
-<li>Виджеты на рабочем столе — свободное место, swap и память с первого взгляда.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="id"><![CDATA[
-<h3>Yang baru</h3>
-<ul>
-<li><b>Swabbie kini berbahasa Indonesia.</b> Tersedia dalam 28 bahasa: mengikuti bahasa Mac Anda, atau pilih bahasa lain di Pengaturan.</li>
-<li><b>Terang atau gelap.</b> Pilih tampilan di Pengaturan, atau biarkan mengikuti macOS.</li>
-<li><b>swabbie.app.</b> Situs web untuk unduhan dan riwayat rilis — juga dalam bahasa Indonesia.</li>
-</ul>
-<h3>Apa yang dilakukan Swabbie</h3>
-<ul>
-<li>Memperingatkan sebelum swap memenuhi disk sistem, dan menawarkan untuk menutup app terberat.</li>
-<li>Menunjukkan berapa banyak memori yang benar-benar dipakai tiap app, dan membebaskan ruang dengan aman: cache, penginstal yang terlupakan, unduhan lama.</li>
-<li>Widget desktop menampilkan ruang kosong, swap, dan memori sekilas pandang.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="de"><![CDATA[
-<h3>Neu</h3>
-<ul>
-<li><b>Swabbie spricht deine Sprache.</b> Die Oberfläche gibt es in 28 Sprachen: Sie folgt deinem Mac, oder du wählst in den Einstellungen eine andere.</li>
-<li><b>Hell oder dunkel.</b> Wähle das Erscheinungsbild in den Einstellungen – oder übernimm es von macOS.</li>
-<li><b>swabbie.app.</b> Die Website mit Downloads und Versionsverlauf – auch in deiner Sprache.</li>
-</ul>
-<h3>Was Swabbie macht</h3>
-<ul>
-<li>Warnt dich, bevor der Swap das Startvolume füllt, und bietet an, die größte App zu beenden.</li>
-<li>Zeigt, wie viel Speicher jede App wirklich braucht, und gibt sicher Speicherplatz frei: Caches, vergessene Installer, alte Downloads.</li>
-<li>Widgets auf dem Schreibtisch zeigen freien Speicherplatz, Swap und Speicher auf einen Blick.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="ja"><![CDATA[
-<h3>新機能</h3>
-<ul>
-<li><b>Swabbieが日本語に対応しました。</b> 28言語に対応し、Macの言語に合わせて表示されます。「設定」でほかの言語を選ぶこともできます。</li>
-<li><b>ライトもダークも。</b> 「設定」で外観を選ぶか、macOSに合わせることができます。</li>
-<li><b>swabbie.app。</b> ダウンロードとリリース履歴を掲載したWebサイトも日本語で読めます。</li>
-</ul>
-<h3>Swabbieでできること</h3>
-<ul>
-<li>スワップがシステムディスクをいっぱいにする前に知らせ、メモリ使用量が最も多いアプリの終了を提案します。</li>
-<li>各アプリが実際に使っているメモリを表示し、キャッシュ、忘れられたインストーラ、古いダウンロードを安全に削除して空き容量を確保します。</li>
-<li>デスクトップウィジェットで、空き容量、スワップ、メモリがひと目でわかります。</li>
-</ul>
-      ]]></description>
-      <description xml:lang="mr"><![CDATA[
-<h3>नवीन काय</h3>
-<ul>
-<li><b>Swabbie आता तुमची भाषा बोलते.</b> इंटरफेस 28 भाषांमध्ये आहे: तो तुमच्या Mac ची भाषा वापरतो, किंवा सेटिंग्जमध्ये दुसरी भाषा निवडा.</li>
-<li><b>फिकट किंवा गडद.</b> सेटिंग्जमध्ये स्वरूप निवडा, किंवा ते macOS प्रमाणे राहू द्या.</li>
-<li><b>swabbie.app.</b> डाउनलोड्स आणि आवृत्त्यांच्या इतिहासासह वेबसाइट — तीही तुमच्या भाषेत.</li>
-</ul>
-<h3>Swabbie काय करते</h3>
-<ul>
-<li>स्वॅपने सिस्टम डिस्क भरण्यापूर्वीच चेतावणी देते आणि सर्वात जड ॲप बंद करण्याचा पर्याय देते.</li>
-<li>प्रत्येक ॲप प्रत्यक्षात किती मेमरी वापरते ते दाखवते आणि सुरक्षितपणे जागा मोकळी करते: कॅशे, विसरलेले इंस्टॉलर्स, जुने डाउनलोड्स.</li>
-<li>डेस्कटॉप विजेट्स मोकळी जागा, स्वॅप आणि मेमरी एका नजरेत दाखवतात.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="vi"><![CDATA[
-<h3>Có gì mới</h3>
-<ul>
-<li><b>Swabbie giờ đã nói tiếng Việt.</b> Ứng dụng có sẵn 28 ngôn ngữ: tự theo ngôn ngữ của máy Mac, hoặc bạn chọn ngôn ngữ khác trong Cài đặt.</li>
-<li><b>Sáng hoặc tối.</b> Chọn giao diện trong Cài đặt, hoặc để theo macOS.</li>
-<li><b>swabbie.app.</b> Trang web có bản tải về và lịch sử phiên bản — cũng bằng tiếng Việt.</li>
-</ul>
-<h3>Swabbie làm được gì</h3>
-<ul>
-<li>Cảnh báo trước khi bộ nhớ hoán đổi lấp đầy ổ đĩa hệ thống và đề nghị thoát ứng dụng nặng nhất.</li>
-<li>Cho biết mỗi ứng dụng thực sự dùng bao nhiêu bộ nhớ và giải phóng dung lượng an toàn: bộ nhớ đệm, trình cài đặt bị bỏ quên, tệp tải về cũ.</li>
-<li>Tiện ích trên màn hình nền cho thấy dung lượng trống, bộ nhớ hoán đổi và bộ nhớ chỉ trong nháy mắt.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="te"><![CDATA[
-<h3>కొత్తవి</h3>
-<ul>
-<li><b>Swabbie ఇప్పుడు మీ భాషలో మాట్లాడుతుంది.</b> ఇంటర్‌ఫేస్ 28 భాషల్లో ఉంది: మీ Mac భాషనే అనుసరిస్తుంది, లేదా సెట్టింగ్‌లలో వేరే భాషను ఎంచుకోండి.</li>
-<li><b>లైట్ లేదా డార్క్.</b> సెట్టింగ్‌లలో రూపాన్ని ఎంచుకోండి, లేదా macOS ప్రకారమే ఉండనివ్వండి.</li>
-<li><b>swabbie.app.</b> డౌన్‌లోడ్‌లు, వెర్షన్‌ల చరిత్రతో వెబ్‌సైట్ — అది కూడా మీ భాషలోనే.</li>
-</ul>
-<h3>Swabbie ఏం చేస్తుంది</h3>
-<ul>
-<li>స్వాప్ సిస్టమ్ డిస్క్‌ను నింపేయకముందే హెచ్చరిస్తుంది, అత్యంత భారీ యాప్‌ను మూసివేయమని సూచిస్తుంది.</li>
-<li>ప్రతి యాప్ నిజంగా ఎంత మెమరీ వాడుతోందో చూపిస్తుంది, సురక్షితంగా స్థలాన్ని ఖాళీ చేస్తుంది: కాష్‌లు, మర్చిపోయిన ఇన్‌స్టాలర్‌లు, పాత డౌన్‌లోడ్‌లు.</li>
-<li>డెస్క్‌టాప్ విడ్జెట్‌లు ఖాళీ స్థలం, స్వాప్, మెమరీని ఒక్క చూపులో చూపిస్తాయి.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="tr"><![CDATA[
-<h3>Yenilikler</h3>
-<ul>
-<li><b>Swabbie artık sizin dilinizi konuşuyor.</b> Arayüz 28 dilde: Mac’inizin dilini kullanır, dilerseniz Ayarlar’dan başka bir dil seçebilirsiniz.</li>
-<li><b>Açık veya koyu.</b> Görünümü Ayarlar’dan seçin ya da macOS’e bırakın.</li>
-<li><b>swabbie.app.</b> İndirmeler ve sürüm geçmişiyle web sitesi — o da sizin dilinizde.</li>
-</ul>
-<h3>Swabbie neler yapar</h3>
-<ul>
-<li>Takas alanı sistem diskini doldurmadan önce uyarır ve en ağır uygulamadan çıkmayı önerir.</li>
-<li>Her uygulamanın gerçekte ne kadar bellek kullandığını gösterir ve güvenle yer açar: önbellekler, unutulmuş yükleyiciler, eski indirmeler.</li>
-<li>Masaüstü widget’ları boş alanı, takas alanını ve belleği bir bakışta gösterir.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="ta"><![CDATA[
-<h3>புதியவை</h3>
-<ul>
-<li><b>Swabbie இப்போது உங்கள் மொழியில் பேசுகிறது.</b> இடைமுகம் 28 மொழிகளில்: உங்கள் Mac-இன் மொழியைப் பின்பற்றும், அல்லது அமைப்புகளில் வேறு மொழியைத் தேர்வுசெய்யலாம்.</li>
-<li><b>லைட் அல்லது டார்க்.</b> அமைப்புகளில் தோற்றத்தைத் தேர்வுசெய்யுங்கள், அல்லது macOS போலவே இருக்கட்டும்.</li>
-<li><b>swabbie.app.</b> பதிவிறக்கங்களும் பதிப்பு வரலாறும் கொண்ட இணையதளம் — அதுவும் உங்கள் மொழியில்.</li>
-</ul>
-<h3>Swabbie என்ன செய்கிறது</h3>
-<ul>
-<li>ஸ்வாப் சிஸ்டம் டிஸ்க்கை நிரப்புவதற்கு முன்பே எச்சரிக்கிறது, மிகக் கனமான ஆப்பை மூடப் பரிந்துரைக்கிறது.</li>
-<li>ஒவ்வொரு ஆப்பும் உண்மையில் எவ்வளவு நினைவகம் பயன்படுத்துகிறது என்று காட்டுகிறது, பாதுகாப்பாக இடத்தை விடுவிக்கிறது: கேஷ்கள், மறந்துபோன நிறுவிகள், பழைய பதிவிறக்கங்கள்.</li>
-<li>டெஸ்க்டாப் விட்ஜெட்கள் காலி இடம், ஸ்வாப், நினைவகத்தை ஒரே பார்வையில் காட்டுகின்றன.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="zh-Hant"><![CDATA[
-<h3>新功能</h3>
-<ul>
-<li><b>Swabbie 會說中文了。</b> 介面提供 28 種語言：預設跟隨你的 Mac，也可以在「設定」中另選一種。</li>
-<li><b>淺色或深色。</b> 在「設定」中選擇外觀，或讓它跟隨 macOS。</li>
-<li><b>swabbie.app。</b> 提供下載與版本紀錄的網站，也有中文版。</li>
-</ul>
-<h3>Swabbie 能做什麼</h3>
-<ul>
-<li>在置換填滿系統磁碟之前提醒你，並建議結束最耗記憶體的 App。</li>
-<li>顯示每個 App 實際用了多少記憶體，並安全地釋放空間：快取、被遺忘的安裝程式、舊的下載檔案。</li>
-<li>桌面小工具讓你一眼看到可用空間、置換與記憶體。</li>
-</ul>
-      ]]></description>
-      <description xml:lang="ko"><![CDATA[
-<h3>새로운 기능</h3>
-<ul>
-<li><b>Swabbie가 한국어를 지원합니다.</b> 28개 언어를 지원하며 Mac의 언어를 따릅니다. 설정에서 다른 언어를 선택할 수도 있습니다.</li>
-<li><b>밝게 또는 어둡게.</b> 설정에서 화면 모드를 선택하거나 macOS를 따르도록 할 수 있습니다.</li>
-<li><b>swabbie.app.</b> 다운로드와 릴리스 기록을 제공하는 웹사이트도 한국어로 볼 수 있습니다.</li>
-</ul>
-<h3>Swabbie로 할 수 있는 일</h3>
-<ul>
-<li>스왑이 시스템 디스크를 가득 채우기 전에 알려 주고, 가장 무거운 앱의 종료를 제안합니다.</li>
-<li>각 앱이 실제로 사용하는 메모리를 보여 주고, 캐시, 잊힌 설치 프로그램, 오래된 다운로드 파일을 정리해 안전하게 공간을 확보합니다.</li>
-<li>데스크탑 위젯으로 여유 공간, 스왑, 메모리를 한눈에 확인할 수 있습니다.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="it"><![CDATA[
-<h3>Novità</h3>
-<ul>
-<li><b>Swabbie parla la tua lingua.</b> L’interfaccia è in 28 lingue: segue il tuo Mac, oppure scegline un’altra in Impostazioni.</li>
-<li><b>Chiaro o scuro.</b> Scegli l’aspetto in Impostazioni, oppure lascia che segua macOS.</li>
-<li><b>swabbie.app.</b> Il sito con i download e la cronologia delle versioni, anche nella tua lingua.</li>
-</ul>
-<h3>Cosa fa Swabbie</h3>
-<ul>
-<li>Ti avvisa prima che lo swap riempia il disco di sistema e propone di chiudere l’app più pesante.</li>
-<li>Mostra quanta memoria usa davvero ogni app e libera spazio in sicurezza: cache, installer dimenticati, vecchi download.</li>
-<li>I widget per la scrivania mostrano spazio libero, swap e memoria a colpo d’occhio.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="th"><![CDATA[
-<h3>มีอะไรใหม่</h3>
-<ul>
-<li><b>Swabbie พูดภาษาไทยแล้ว</b> แอปมีให้ใช้ 28 ภาษา โดยจะใช้ภาษาตาม Mac ของคุณ หรือเลือกภาษาอื่นได้ในการตั้งค่า</li>
-<li><b>สว่างหรือมืด</b> เลือกลักษณะที่ปรากฏได้ในการตั้งค่า หรือให้เป็นไปตาม macOS</li>
-<li><b>swabbie.app</b> เว็บไซต์สำหรับดาวน์โหลดและดูประวัติเวอร์ชัน มีภาษาไทยด้วย</li>
-</ul>
-<h3>Swabbie ทำอะไรได้บ้าง</h3>
-<ul>
-<li>เตือนก่อนที่ swap จะใช้ดิสก์ระบบจนเต็ม และเสนอให้ออกจากแอปที่ใช้หน่วยความจำมากที่สุด</li>
-<li>แสดงว่าแต่ละแอปใช้หน่วยความจำจริงเท่าไร และช่วยเพิ่มพื้นที่ว่างอย่างปลอดภัย ทั้งแคช ตัวติดตั้งที่ลืมไว้ และไฟล์ดาวน์โหลดเก่า</li>
-<li>วิดเจ็ตบนเดสก์ท็อปแสดงพื้นที่ว่าง swap และหน่วยความจำให้เห็นได้ในพริบตา</li>
-</ul>
-      ]]></description>
-      <description xml:lang="pl"><![CDATA[
-<h3>Nowości</h3>
-<ul>
-<li><b>Swabbie mówi w Twoim języku.</b> Interfejs jest dostępny w 28 językach: dopasowuje się do Twojego Maca, a inny język wybierzesz w Ustawieniach.</li>
-<li><b>Jasny lub ciemny.</b> Wybierz wygląd w Ustawieniach albo pozwól mu podążać za macOS.</li>
-<li><b>swabbie.app.</b> Strona z plikami do pobrania i historią wersji – również w Twoim języku.</li>
-</ul>
-<h3>Co robi Swabbie</h3>
-<ul>
-<li>Ostrzega, zanim pamięć wymiany zapełni dysk systemowy, i proponuje zakończenie najcięższej aplikacji.</li>
-<li>Pokazuje, ile pamięci naprawdę zużywa każda aplikacja, i bezpiecznie zwalnia miejsce: pamięć podręczna, zapomniane instalatory, stare pobrane pliki.</li>
-<li>Widżety na biurku pokazują wolne miejsce, pamięć wymiany i pamięć na pierwszy rzut oka.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="uk"><![CDATA[
-<h3>Нове</h3>
-<ul>
-<li><b>Swabbie говорить вашою мовою.</b> Інтерфейс доступний 28 мовами: він бере мову вашого Mac, а іншу можна вибрати в Параметрах.</li>
-<li><b>Світла або темна.</b> Виберіть вигляд у Параметрах або залиште його таким, як у macOS.</li>
-<li><b>swabbie.app.</b> Сайт із завантаженнями та історією версій — теж вашою мовою.</li>
-</ul>
-<h3>Що робить Swabbie</h3>
-<ul>
-<li>Попереджає, перш ніж підкачка заповнить системний диск, і пропонує закрити найважчу програму.</li>
-<li>Показує, скільки пам’яті насправді витрачає кожна програма, і безпечно звільняє місце: кеші, забуті інсталятори, старі завантаження.</li>
-<li>Віджети на робочому столі з першого погляду показують вільне місце, підкачку й пам’ять.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="nl"><![CDATA[
-<h3>Nieuw</h3>
-<ul>
-<li><b>Swabbie spreekt jouw taal.</b> De interface is er in 28 talen en volgt je Mac — of kies zelf een andere taal in Instellingen.</li>
-<li><b>Licht of donker.</b> Kies de weergave in Instellingen, of laat macOS het bepalen.</li>
-<li><b>swabbie.app.</b> De website met downloads en versiegeschiedenis — ook in jouw taal.</li>
-</ul>
-<h3>Wat Swabbie doet</h3>
-<ul>
-<li>Waarschuwt je voordat swap de systeemschijf vult, en biedt aan de zwaarste app te stoppen.</li>
-<li>Laat zien hoeveel geheugen elke app echt gebruikt en maakt veilig ruimte vrij: caches, vergeten installatieprogramma’s, oude downloads.</li>
-<li>Widgets op je bureaublad tonen vrije ruimte, swap en geheugen in één oogopslag.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="sv"><![CDATA[
-<h3>Nytt</h3>
-<ul>
-<li><b>Swabbie talar ditt språk.</b> Gränssnittet finns på 28 språk: det följer din Mac, eller så väljer du ett annat i Inställningar.</li>
-<li><b>Ljust eller mörkt.</b> Välj utseende i Inställningar eller låt det följa macOS.</li>
-<li><b>swabbie.app.</b> Webbplatsen där du hämtar appen och ser versionshistoriken – också på ditt språk.</li>
-</ul>
-<h3>Det här gör Swabbie</h3>
-<ul>
-<li>Varnar innan växlingsminnet fyller systemskivan och erbjuder att avsluta den tyngsta appen.</li>
-<li>Visar hur mycket minne varje app verkligen använder och frigör utrymme på ett säkert sätt: cacheminnen, bortglömda installationsprogram, gamla hämtade filer.</li>
-<li>Widgetar på skrivbordet visar ledigt utrymme, växlingsminne och minne i en blick.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="cs"><![CDATA[
-<h3>Novinky</h3>
-<ul>
-<li><b>Swabbie mluví vaším jazykem.</b> Rozhraní je ve 28 jazycích: řídí se nastavením vašeho Macu, nebo si jiný jazyk vyberte v Nastavení.</li>
-<li><b>Světlý, nebo tmavý.</b> Vzhled si zvolte v Nastavení, nebo ho nechte sladěný s macOS.</li>
-<li><b>swabbie.app.</b> Web se stažením a historií verzí – také ve vašem jazyce.</li>
-</ul>
-<h3>Co Swabbie umí</h3>
-<ul>
-<li>Varuje, než odkládací prostor zaplní systémový disk, a nabízí ukončení nejnáročnější aplikace.</li>
-<li>Ukazuje, kolik paměti každá aplikace skutečně spotřebovává, a bezpečně uvolňuje místo: mezipaměti, zapomenuté instalátory, staré stažené soubory.</li>
-<li>Widgety na ploše ukazují volné místo, odkládací prostor a paměť na první pohled.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="da"><![CDATA[
-<h3>Nyt</h3>
-<ul>
-<li><b>Swabbie taler dit sprog.</b> Brugerfladen findes på 28 sprog: den følger din Mac, eller du kan vælge et andet i Indstillinger.</li>
-<li><b>Lys eller mørk.</b> Vælg udseende i Indstillinger, eller lad det følge macOS.</li>
-<li><b>swabbie.app.</b> Webstedet, hvor du henter appen og ser versionshistorikken – også på dit sprog.</li>
-</ul>
-<h3>Det gør Swabbie</h3>
-<ul>
-<li>Advarer, før swap fylder systemdisken, og tilbyder at afslutte den tungeste app.</li>
-<li>Viser, hvor meget hukommelse hver app reelt bruger, og frigør plads sikkert: caches, glemte installationsfiler, gamle overførsler.</li>
-<li>Widgets på skrivebordet viser ledig plads, swap og hukommelse med ét blik.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="fi"><![CDATA[
-<h3>Uutta</h3>
-<ul>
-<li><b>Swabbie puhuu kieltäsi.</b> Käyttöliittymä toimii 28 kielellä: se seuraa Macisi kieltä, tai voit valita toisen Asetuksissa.</li>
-<li><b>Vaalea tai tumma.</b> Valitse ulkoasu Asetuksissa tai anna sen seurata macOS:ää.</li>
-<li><b>swabbie.app.</b> Sivusto, jolta lataat apin ja näet versiohistorian — myös omalla kielelläsi.</li>
-</ul>
-<h3>Mitä Swabbie tekee</h3>
-<ul>
-<li>Varoittaa, ennen kuin sivutus täyttää järjestelmälevyn, ja ehdottaa raskaimman apin lopettamista.</li>
-<li>Näyttää, paljonko muistia kukin appi todella käyttää, ja vapauttaa tilaa turvallisesti: välimuistit, unohtuneet asennusohjelmat, vanhat lataukset.</li>
-<li>Työpöydän widgetit näyttävät vapaan tilan, sivutuksen ja muistin yhdellä silmäyksellä.</li>
-</ul>
-      ]]></description>
-      <description xml:lang="nb"><![CDATA[
-<h3>Nytt</h3>
-<ul>
-<li><b>Swabbie snakker ditt språk.</b> Grensesnittet finnes på 28 språk: det følger Macen din, eller du kan velge et annet i Innstillinger.</li>
-<li><b>Lys eller mørk.</b> Velg utseende i Innstillinger, eller la det følge macOS.</li>
-<li><b>swabbie.app.</b> Nettstedet der du laster ned appen og ser versjonshistorikken – også på ditt språk.</li>
-</ul>
-<h3>Dette gjør Swabbie</h3>
-<ul>
-<li>Varsler før swap fyller systemdisken, og foreslår å avslutte den tyngste appen.</li>
-<li>Viser hvor mye minne hver app faktisk bruker, og frigjør plass trygt: buffere, glemte installerere, gamle nedlastinger.</li>
-<li>Widgeter på skrivebordet viser ledig plass, swap og minne med et blikk.</li>
-</ul>
-      ]]></description>
-      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.0.0/Swabbie-2.0.0.zip" length="6607984" type="application/octet-stream"
-                 sparkle:edSignature="ATOmsHy2OCE02gFwx9GEA1bZK3GvzHSN39171XaPGi4OAUotF9wwp7a7RXEu75GWqGLglgDm2JUJJHpgWdqgCQ=="/>
+      <swabbie:dmg url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.3.0/Swabbie-2.3.0.dmg" length="14437369"/>
+      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.3.0/Swabbie-2.3.0.zip" length="13882881" type="application/octet-stream"
+                 sparkle:edSignature="Gd1GKCmLtz99zn7i4mrtVQaSnZ0rliAN78xLxsc8prxEL7Ban3nN+oo9Wked9YAeEfe5qz/w2sy8YWvPDUFXDg=="/>
     </item>
   </channel>
 </rss>
