@@ -7,6 +7,184 @@
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
     <item>
+      <title>Swabbie 2.3.1</title>
+      <pubDate>Mon, 07 Dec 2026 22:43:10 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en"><![CDATA[
+<h3>Fixed</h3>
+<ul>
+<li>Widgets update again after you install a new version. Previously they could stay blank until you restarted your Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[
+<h3>修复</h3>
+<ul>
+<li>安装新版本后，小组件会重新正常更新。之前它们可能一直空白，直到重新启动 Mac。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="hi"><![CDATA[
+<h3>ठीक किया गया</h3>
+<ul>
+<li>नया वर्शन इंस्टॉल करने के बाद विजेट फिर से अपडेट होते हैं। पहले वे Mac को रीस्टार्ट करने तक खाली रह सकते थे।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="es"><![CDATA[
+<h3>Correcciones</h3>
+<ul>
+<li>Los widgets vuelven a actualizarse después de instalar una nueva versión. Antes podían quedarse en blanco hasta que reiniciabas el Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fr"><![CDATA[
+<h3>Corrections</h3>
+<ul>
+<li>Les widgets se mettent de nouveau à jour après l’installation d’une nouvelle version. Auparavant, ils pouvaient rester vides jusqu’au redémarrage de votre Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="bn"><![CDATA[
+<h3>যা ঠিক করা হয়েছে</h3>
+<ul>
+<li>নতুন ভার্সন ইনস্টল করার পর উইজেট আবার আপডেট হয়। আগে Mac রিস্টার্ট না করা পর্যন্ত সেগুলো ফাঁকা থেকে যেতে পারত।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+<h3>Correções</h3>
+<ul>
+<li>Os widgets voltam a ser atualizados depois que você instala uma nova versão. Antes, eles podiam ficar em branco até você reiniciar o Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<h3>Исправлено</h3>
+<ul>
+<li>Виджеты снова обновляются после установки новой версии. Раньше они могли оставаться пустыми до перезагрузки Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="id"><![CDATA[
+<h3>Perbaikan</h3>
+<ul>
+<li>Widget kembali diperbarui setelah Anda menginstal versi baru. Sebelumnya widget bisa tetap kosong sampai Mac Anda dinyalakan ulang.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="de"><![CDATA[
+<h3>Behoben</h3>
+<ul>
+<li>Widgets werden nach der Installation einer neuen Version wieder aktualisiert. Bisher konnten sie leer bleiben, bis du deinen Mac neu gestartet hast.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ja"><![CDATA[
+<h3>修正</h3>
+<ul>
+<li>新しいバージョンをインストールした後も、ウィジェットが正しく更新されるようになりました。以前は Mac を再起動するまで空白のままになることがありました。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="mr"><![CDATA[
+<h3>दुरुस्त्या</h3>
+<ul>
+<li>नवीन आवृत्ती इंस्टॉल केल्यानंतर विजेट पुन्हा अपडेट होतात. आधी Mac रीस्टार्ट करेपर्यंत ते रिकामे राहू शकत होते.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="vi"><![CDATA[
+<h3>Đã sửa</h3>
+<ul>
+<li>Tiện ích lại được cập nhật sau khi bạn cài đặt phiên bản mới. Trước đây chúng có thể bị trống cho đến khi bạn khởi động lại máy Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="te"><![CDATA[
+<h3>సరిచేసినవి</h3>
+<ul>
+<li>కొత్త వెర్షన్ ఇన్‌స్టాల్ చేసిన తర్వాత విడ్జెట్‌లు మళ్లీ అప్‌డేట్ అవుతాయి. ఇంతకుముందు Mac ని రీస్టార్ట్ చేసే వరకు అవి ఖాళీగా ఉండిపోయేవి.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="tr"><![CDATA[
+<h3>Düzeltmeler</h3>
+<ul>
+<li>Yeni bir sürüm yükledikten sonra widget’lar yeniden güncelleniyor. Önceden Mac’inizi yeniden başlatana kadar boş kalabiliyorlardı.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ta"><![CDATA[
+<h3>சரிசெய்யப்பட்டவை</h3>
+<ul>
+<li>புதிய பதிப்பை நிறுவிய பிறகு விட்ஜெட்டுகள் மீண்டும் புதுப்பிக்கப்படுகின்றன. முன்பு Mac-ஐ மறுதொடக்கம் செய்யும் வரை அவை காலியாக இருக்கக்கூடும்.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[
+<h3>修正</h3>
+<ul>
+<li>安裝新版本後，小工具會再次正常更新。先前它們可能會一直空白，直到重新啟動 Mac。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ko"><![CDATA[
+<h3>수정됨</h3>
+<ul>
+<li>새 버전을 설치한 후에도 위젯이 다시 업데이트됩니다. 이전에는 Mac을 재시동할 때까지 위젯이 빈 상태로 남아 있을 수 있었습니다.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="it"><![CDATA[
+<h3>Correzioni</h3>
+<ul>
+<li>I widget tornano ad aggiornarsi dopo l’installazione di una nuova versione. Prima potevano restare vuoti finché non riavviavi il Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="th"><![CDATA[
+<h3>สิ่งที่แก้ไข</h3>
+<ul>
+<li>วิดเจ็ตกลับมาอัปเดตได้ตามปกติหลังจากติดตั้งเวอร์ชันใหม่ ก่อนหน้านี้วิดเจ็ตอาจว่างเปล่าจนกว่าจะรีสตาร์ท Mac</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pl"><![CDATA[
+<h3>Poprawki</h3>
+<ul>
+<li>Widżety znów się odświeżają po zainstalowaniu nowej wersji. Wcześniej mogły pozostawać puste aż do ponownego uruchomienia Maca.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="uk"><![CDATA[
+<h3>Виправлено</h3>
+<ul>
+<li>Віджети знову оновлюються після встановлення нової версії. Раніше вони могли залишатися порожніми до перезавантаження Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nl"><![CDATA[
+<h3>Opgelost</h3>
+<ul>
+<li>Widgets worden weer bijgewerkt nadat je een nieuwe versie hebt geïnstalleerd. Eerder konden ze leeg blijven tot je je Mac opnieuw opstartte.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="sv"><![CDATA[
+<h3>Åtgärdat</h3>
+<ul>
+<li>Widgetar uppdateras igen efter att du har installerat en ny version. Tidigare kunde de förbli tomma tills du startade om din Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="cs"><![CDATA[
+<h3>Opraveno</h3>
+<ul>
+<li>Widgety se po instalaci nové verze znovu aktualizují. Dříve mohly zůstat prázdné až do restartu Macu.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="da"><![CDATA[
+<h3>Rettet</h3>
+<ul>
+<li>Widgets opdateres igen, når du har installeret en ny version. Før kunne de forblive tomme, indtil du genstartede din Mac.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fi"><![CDATA[
+<h3>Korjattu</h3>
+<ul>
+<li>Widgetit päivittyvät taas, kun olet asentanut uuden version. Aiemmin ne saattoivat jäädä tyhjiksi, kunnes Mac käynnistettiin uudelleen.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nb"><![CDATA[
+<h3>Rettet</h3>
+<ul>
+<li>Widgeter oppdateres igjen etter at du har installert en ny versjon. Før kunne de forbli tomme til du startet Macen på nytt.</li>
+</ul>
+      ]]></description>
+      <swabbie:dmg url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.3.1/Swabbie-2.3.1.dmg" length="14812765"/>
+      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.3.1/Swabbie-2.3.1.zip" length="13884529" type="application/octet-stream"
+                 sparkle:edSignature="GAjP8zTq9ciPc6T2s5LEemkTGr6aIebw16PD6oBY0zqiU+EYR4C1D4hFcmgG+zur1CWc1QeKrLYofCgSazDMAg=="/>
+    </item>
+    <item>
       <title>Swabbie 2.3.0</title>
       <pubDate>Mon, 07 Dec 2026 22:20:29 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
