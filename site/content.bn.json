@@ -180,7 +180,6 @@
     "download": "macOS-এর জন্য ডাউনলোড করুন"
   },
   "footer": {
-    "all_versions": "সব সংস্করণ",
     "feed": "আপডেটের RSS",
     "privacy": "গোপনীয়তা",
     "terms": "শর্তাবলি"
@@ -314,7 +313,6 @@
   "script": {
     "version": "সংস্করণ {version}",
     "latest": "সর্বশেষ",
-    "all_versions": "সব সংস্করণ",
     "released": "সংস্করণ {version} প্রকাশিত হয়েছে",
     "released_more": "দেখুন নতুন কী",
     "size_mb": "{n} MB",

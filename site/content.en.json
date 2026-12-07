@@ -145,7 +145,6 @@
     "download": "Download for macOS"
   },
   "footer": {
-    "all_versions": "All versions",
     "feed": "Updates RSS",
     "privacy": "Privacy",
     "terms": "Terms"
@@ -246,7 +245,6 @@
   "script": {
     "version": "Version {version}",
     "latest": "Latest",
-    "all_versions": "All versions",
     "released": "Version {version} is out",
     "released_more": "see what’s new",
     "size_mb": "{n} MB",

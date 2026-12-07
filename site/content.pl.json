@@ -180,7 +180,6 @@
     "download": "Pobierz dla macOS"
   },
   "footer": {
-    "all_versions": "Wszystkie wersje",
     "feed": "Kanał RSS uaktualnień",
     "privacy": "Prywatność",
     "terms": "Warunki"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Wersja {version}",
     "latest": "Najnowsza",
-    "all_versions": "Wszystkie wersje",
     "released": "Jest już wersja {version}",
     "released_more": "zobacz, co nowego",
     "size_mb": "{n} MB",

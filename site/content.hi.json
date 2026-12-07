@@ -180,7 +180,6 @@
     "download": "macOS के लिए डाउनलोड करें"
   },
   "footer": {
-    "all_versions": "सभी संस्करण",
     "feed": "अपडेट का RSS",
     "privacy": "निजता",
     "terms": "शर्तें"
@@ -314,7 +313,6 @@
   "script": {
     "version": "संस्करण {version}",
     "latest": "नवीनतम",
-    "all_versions": "सभी संस्करण",
     "released": "संस्करण {version} आ गया है",
     "released_more": "देखें नया क्या है",
     "size_mb": "{n} MB",

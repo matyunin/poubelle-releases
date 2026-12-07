@@ -180,7 +180,6 @@
     "download": "Lataa macOS:lle"
   },
   "footer": {
-    "all_versions": "Kaikki versiot",
     "feed": "Päivitysten RSS",
     "privacy": "Tietosuoja",
     "terms": "Ehdot"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Versio {version}",
     "latest": "Uusin",
-    "all_versions": "Kaikki versiot",
     "released": "Versio {version} on julkaistu",
     "released_more": "katso, mitä uutta",
     "size_mb": "{n} Mt",

@@ -230,7 +230,6 @@
     "download": "下载 macOS 版"
   },
   "footer": {
-    "all_versions": "所有版本",
     "feed": "更新 RSS",
     "privacy": "隐私",
     "terms": "条款"
@@ -364,7 +363,6 @@
   "script": {
     "version": "版本 {version}",
     "latest": "最新",
-    "all_versions": "所有版本",
     "released": "版本 {version} 已发布",
     "released_more": "看看有什么新功能",
     "size_mb": "{n} MB",

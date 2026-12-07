@@ -230,7 +230,6 @@
     "download": "macOS용 다운로드"
   },
   "footer": {
-    "all_versions": "모든 버전",
     "feed": "업데이트 RSS",
     "privacy": "개인정보 보호",
     "terms": "이용 약관"
@@ -364,7 +363,6 @@
   "script": {
     "version": "버전 {version}",
     "latest": "최신",
-    "all_versions": "모든 버전",
     "released": "버전 {version} 출시",
     "released_more": "새로운 기능 보기",
     "size_mb": "{n}MB",

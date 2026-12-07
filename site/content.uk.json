@@ -180,7 +180,6 @@
     "download": "Завантажити для macOS"
   },
   "footer": {
-    "all_versions": "Усі версії",
     "feed": "RSS оновлень",
     "privacy": "Конфіденційність",
     "terms": "Умови"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Версія {version}",
     "latest": "Остання",
-    "all_versions": "Усі версії",
     "released": "Вийшла версія {version}",
     "released_more": "дивіться, що нового",
     "size_mb": "{n} МБ",

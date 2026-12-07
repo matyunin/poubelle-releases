@@ -180,7 +180,6 @@
     "download": "Download voor macOS"
   },
   "footer": {
-    "all_versions": "Alle versies",
     "feed": "Updates via RSS",
     "privacy": "Privacy",
     "terms": "Voorwaarden"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Versie {version}",
     "latest": "Nieuwste",
-    "all_versions": "Alle versies",
     "released": "Versie {version} is uit",
     "released_more": "bekijk wat er nieuw is",
     "size_mb": "{n} MB",

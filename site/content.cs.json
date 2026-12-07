@@ -180,7 +180,6 @@
     "download": "Stáhnout pro macOS"
   },
   "footer": {
-    "all_versions": "Všechny verze",
     "feed": "RSS aktualizací",
     "privacy": "Soukromí",
     "terms": "Podmínky"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Verze {version}",
     "latest": "Nejnovější",
-    "all_versions": "Všechny verze",
     "released": "Vyšla verze {version}",
     "released_more": "podívejte se, co je nového",
     "size_mb": "{n} MB",

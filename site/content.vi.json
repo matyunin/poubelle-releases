@@ -180,7 +180,6 @@
     "download": "Tải về cho macOS"
   },
   "footer": {
-    "all_versions": "Tất cả phiên bản",
     "feed": "RSS bản cập nhật",
     "privacy": "Quyền riêng tư",
     "terms": "Điều khoản"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Phiên bản {version}",
     "latest": "Mới nhất",
-    "all_versions": "Tất cả phiên bản",
     "released": "Đã có phiên bản {version}",
     "released_more": "xem có gì mới",
     "size_mb": "{n} MB",

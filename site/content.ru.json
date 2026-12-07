@@ -180,7 +180,6 @@
     "download": "Скачать для macOS"
   },
   "footer": {
-    "all_versions": "Все версии",
     "feed": "RSS обновлений",
     "privacy": "Конфиденциальность",
     "terms": "Условия"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Версия {version}",
     "latest": "Последняя",
-    "all_versions": "Все версии",
     "released": "Вышла версия {version}",
     "released_more": "смотрите, что нового",
     "size_mb": "{n} МБ",

@@ -230,7 +230,6 @@
     "download": "macOS版をダウンロード"
   },
   "footer": {
-    "all_versions": "すべてのバージョン",
     "feed": "アップデートのRSS",
     "privacy": "プライバシー",
     "terms": "利用規約"
@@ -364,7 +363,6 @@
   "script": {
     "version": "バージョン {version}",
     "latest": "最新",
-    "all_versions": "すべてのバージョン",
     "released": "バージョン {version} が登場",
     "released_more": "新機能を見る",
     "size_mb": "{n} MB",

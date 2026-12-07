@@ -180,7 +180,6 @@
     "download": "Hämta för macOS"
   },
   "footer": {
-    "all_versions": "Alla versioner",
     "feed": "Uppdateringar via RSS",
     "privacy": "Integritet",
     "terms": "Villkor"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Version {version}",
     "latest": "Senaste",
-    "all_versions": "Alla versioner",
     "released": "Version {version} är här",
     "released_more": "se vad som är nytt",
     "size_mb": "{n} MB",

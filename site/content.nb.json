@@ -180,7 +180,6 @@
     "download": "Last ned for macOS"
   },
   "footer": {
-    "all_versions": "Alle versjoner",
     "feed": "Oppdateringer via RSS",
     "privacy": "Personvern",
     "terms": "Vilkår"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Versjon {version}",
     "latest": "Nyeste",
-    "all_versions": "Alle versjoner",
     "released": "Versjon {version} er ute",
     "released_more": "se hva som er nytt",
     "size_mb": "{n} MB",

@@ -753,7 +753,6 @@ a.more { font-weight: 600; }
   <div class="wrap">
     <span>© <span class="js-year">2026</span> Swabbie</span>
     <div class="links">
-      <a href="https://github.com/matyunin/poubelle-releases/releases">Alle versioner</a>
       <a href="../macos/feed.xml">Opdateringer via RSS</a>
       <a href="../da/privacy/">Privatliv</a>
       <a href="../da/terms/">Vilkår</a>
@@ -764,13 +763,12 @@ a.more { font-weight: 600; }
   </div>
 </footer>
 
-<script type="application/json" id="strings">{"lang": "da", "langs": ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"], "source": "en", "root": "../", "version": "Version {version}", "latest": "Nyeste", "all_versions": "Alle versioner", "released": "Version {version} er ude", "released_more": "se, hvad der er nyt", "size_mb": "{n} MB", "size_kb": "{n} kB"}</script>
+<script type="application/json" id="strings">{"lang": "da", "langs": ["en", "zh-Hans", "hi", "es", "fr", "bn", "pt-BR", "ru", "id", "de", "ja", "mr", "vi", "te", "tr", "ta", "zh-Hant", "ko", "it", "th", "pl", "uk", "nl", "sv", "cs", "da", "fi", "nb"], "source": "en", "root": "../", "version": "Version {version}", "latest": "Nyeste", "released": "Version {version} er ude", "released_more": "se, hvad der er nyt", "size_mb": "{n} MB", "size_kb": "{n} kB"}</script>
 <script>
 (() => {
   const S = JSON.parse(document.getElementById("strings").textContent);
   const L = S.lang;
   const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
-  const RELEASES = "https://github.com/matyunin/poubelle-releases/releases";
   const $$ = (s) => document.querySelectorAll(s);
   const nav = document.getElementById("nav");
   addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 8), { passive: true });
@@ -863,7 +861,7 @@ a.more { font-weight: 600; }
   }), { rootMargin: "0px 0px -8% 0px" });
   $$(".reveal").forEach((el) => io.observe(el));
 
-  // Последняя версия и история — из той же ленты, по которой обновляется приложение.
+  // Последняя версия и история (три последние версии, без ссылок на GitHub — решение 2026-12-07) — из той же ленты, по которой обновляется приложение.
   // Описание — на языке страницы (<description xml:lang>), иначе английское.
   // Скачивание — установочный образ (<swabbie:dmg>); у версий без образа — архив для Sparkle (<enclosure>).
   const SP = "http://www.andymatuschak.org/xml-namespaces/sparkle", XML = "http://www.w3.org/XML/1998/namespace";
@@ -904,18 +902,13 @@ a.more { font-weight: 600; }
         `${esc(before)}<b>${esc(latest.version)}</b>${esc(after)}<span class="hide-sm"> — ${esc(S.released_more)}</span>`;
       const fmtDate = new Intl.DateTimeFormat(L, { day: "numeric", month: "long", year: "numeric" });
       box.innerHTML = "";
-      items.slice(0, 6).forEach((it, i) => {
+      items.slice(0, 3).forEach((it, i) => {
         const el = document.createElement("article");
         el.className = "rel";
         el.innerHTML = `<header><h3>${esc(fill(S.version, { version: it.version }))}</h3>${i === 0 ? `<span class="latest">${esc(S.latest)}</span>` : ""}
           <time>${isNaN(it.date) ? "" : fmtDate.format(it.date)}</time></header><div class="body">${it.notes}</div>`;
         box.appendChild(el);
       });
-      if (items.length > 6) {
-        const more = document.createElement("a");
-        more.href = RELEASES; more.className = "btn btn-ghost btn-sm"; more.textContent = S.all_versions;
-        box.appendChild(more);
-      }
     })
     .catch(() => {});
 })();

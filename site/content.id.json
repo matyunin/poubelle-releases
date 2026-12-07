@@ -180,7 +180,6 @@
     "download": "Unduh untuk macOS"
   },
   "footer": {
-    "all_versions": "Semua versi",
     "feed": "RSS pembaruan",
     "privacy": "Privasi",
     "terms": "Ketentuan"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Versi {version}",
     "latest": "Terbaru",
-    "all_versions": "Semua versi",
     "released": "Versi {version} telah rilis",
     "released_more": "lihat yang baru",
     "size_mb": "{n} MB",

@@ -180,7 +180,6 @@
     "download": "macOS-க்குப் பதிவிறக்கவும்"
   },
   "footer": {
-    "all_versions": "எல்லாப் பதிப்புகளும்",
     "feed": "புதுப்பிப்புகள் RSS",
     "privacy": "தனியுரிமை",
     "terms": "விதிமுறைகள்"
@@ -314,7 +313,6 @@
   "script": {
     "version": "பதிப்பு {version}",
     "latest": "சமீபத்தியது",
-    "all_versions": "எல்லாப் பதிப்புகளும்",
     "released": "பதிப்பு {version} வெளியானது",
     "released_more": "புதியவற்றைப் பாருங்கள்",
     "size_mb": "{n} MB",

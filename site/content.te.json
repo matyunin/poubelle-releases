@@ -180,7 +180,6 @@
     "download": "macOS కోసం డౌన్‌లోడ్ చేయండి"
   },
   "footer": {
-    "all_versions": "అన్ని వెర్షన్‌లు",
     "feed": "అప్‌డేట్‌ల RSS",
     "privacy": "గోప్యత",
     "terms": "నిబంధనలు"
@@ -314,7 +313,6 @@
   "script": {
     "version": "వెర్షన్ {version}",
     "latest": "తాజాది",
-    "all_versions": "అన్ని వెర్షన్‌లు",
     "released": "వెర్షన్ {version} విడుదలైంది",
     "released_more": "కొత్తవి ఏమిటో చూడండి",
     "size_mb": "{n} MB",

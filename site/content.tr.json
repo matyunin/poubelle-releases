@@ -180,7 +180,6 @@
     "download": "macOS için indir"
   },
   "footer": {
-    "all_versions": "Tüm sürümler",
     "feed": "Güncelleme RSS’i",
     "privacy": "Gizlilik",
     "terms": "Koşullar"
@@ -314,7 +313,6 @@
   "script": {
     "version": "Sürüm {version}",
     "latest": "En son",
-    "all_versions": "Tüm sürümler",
     "released": "{version} sürümü çıktı",
     "released_more": "yeniliklere göz atın",
     "size_mb": "{n} MB",

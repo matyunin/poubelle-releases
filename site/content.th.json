@@ -180,7 +180,6 @@
     "download": "ดาวน์โหลดสำหรับ macOS"
   },
   "footer": {
-    "all_versions": "ทุกเวอร์ชัน",
     "feed": "RSS อัปเดต",
     "privacy": "ความเป็นส่วนตัว",
     "terms": "ข้อกำหนด"
@@ -314,7 +313,6 @@
   "script": {
     "version": "เวอร์ชัน {version}",
     "latest": "ล่าสุด",
-    "all_versions": "ทุกเวอร์ชัน",
     "released": "เวอร์ชัน {version} มาแล้ว",
     "released_more": "ดูว่ามีอะไรใหม่",
     "size_mb": "{n} MB",

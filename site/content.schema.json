@@ -242,9 +242,9 @@
     "footer": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["all_versions", "feed", "privacy", "terms"],
+      "required": ["feed", "privacy", "terms"],
       "properties": {
-        "all_versions": { "$ref": "#/$defs/short" }, "feed": { "$ref": "#/$defs/short" },
+        "feed": { "$ref": "#/$defs/short" },
         "privacy": { "$ref": "#/$defs/short" }, "terms": { "$ref": "#/$defs/short" }
       }
     },
@@ -345,11 +345,10 @@
       "description": "Строки, которые подставляет скрипт страницы. {version} и {n} — подстановки, их не переводят и не убирают.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["version", "latest", "all_versions", "released", "released_more", "size_mb", "size_kb"],
+      "required": ["version", "latest", "released", "released_more", "size_mb", "size_kb"],
       "properties": {
         "version": { "$ref": "#/$defs/short", "pattern": "\\{version\\}", "description": "Заголовок версии в истории." },
         "latest": { "$ref": "#/$defs/short", "description": "Метка последней версии." },
-        "all_versions": { "$ref": "#/$defs/short" },
         "released": {
           "$ref": "#/$defs/short",
           "pattern": "\\{version\\}",
