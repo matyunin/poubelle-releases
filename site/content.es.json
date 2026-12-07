@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Precio",
       "title": "Descarga gratis.\nTodo incluido durante 14 días.",
-      "lead": "Tras la prueba, Swabbie pasa a ser Swabbie Lite: la supervisión, los avisos, los widgets y toda la limpieza manual siguen siendo gratis para siempre. El Swabbie completo es un pago único.",
+      "lead": "Tras la prueba, Swabbie pasa a ser Swabbie Lite: el espacio libre y el swap en la barra de menús, los widgets y toda la limpieza manual siguen siendo gratis para siempre. El Swabbie completo es un pago único.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Gratis",
         "price_note": "Tras la prueba de 14 días, para siempre",
         "items": [
           "Espacio libre y swap en la barra de menús",
-          "Avisos antes de que se llene el disco",
           "Toda la limpieza manual",
           "Widgets en el escritorio"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Pago único · impuestos incluidos · en tu moneda al pagar",
         "items": [
           "Todo lo de Lite",
+          "Avisos antes de que se llene el disco",
           "Detalles de apps: procesos, memoria, red",
           "Limpiar cachés desde el aviso de poco espacio",
           "Eliminar apps junto con sus restos",
@@ -146,7 +146,7 @@
         },
         {
           "q": "¿Qué pasa cuando termina la prueba?",
-          "a": "Swabbie pasa a ser Swabbie Lite. No se borra nada y tus ajustes se conservan; la supervisión, los avisos, los widgets y toda la limpieza manual siguen funcionando gratis. Compra Swabbie cuando quieras para recuperar las funciones completas."
+          "a": "Swabbie pasa a ser Swabbie Lite. No se borra nada y tus ajustes se conservan; el espacio libre y el swap en la barra de menús, los widgets y toda la limpieza manual siguen funcionando gratis. Compra Swabbie cuando quieras para recuperar los avisos y el resto de funciones completas."
         },
         {
           "q": "¿En cuántos Mac puedo usarlo?",

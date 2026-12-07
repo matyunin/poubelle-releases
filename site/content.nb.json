@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Pris",
       "title": "Gratis å laste ned.\nAlt er med i 14 dager.",
-      "lead": "Etter prøveperioden blir Swabbie til Swabbie Lite: overvåking, varsler, widgeter og all manuell opprydding forblir gratis for alltid. Hele Swabbie er et engangskjøp.",
+      "lead": "Etter prøveperioden blir Swabbie til Swabbie Lite: ledig plass og swap i menylinjen, widgeter og all manuell opprydding forblir gratis for alltid. Hele Swabbie er et engangskjøp.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Gratis",
         "price_note": "Etter prøveperioden på 14 dager – for alltid",
         "items": [
           "Ledig plass og swap i menylinjen",
-          "Varsler før disken blir full",
           "All manuell opprydding",
           "Widgeter på skrivebordet"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Engangsbeløp · inkl. avgifter · i din valuta ved betaling",
         "items": [
           "Alt i Lite",
+          "Varsler før disken blir full",
           "Appdetaljer: prosesser, minne, nettverk",
           "Tøm buffere rett fra varselet om lite plass",
           "Fjern apper sammen med restene",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Hva skjer når prøveperioden er over?",
-          "a": "Swabbie blir til Swabbie Lite. Ingenting slettes og innstillingene dine er beholdt; overvåking, varsler, widgeter og all manuell opprydding fortsetter å fungere gratis. Kjøp Swabbie når du vil for å få tilbake alle funksjonene."
+          "a": "Swabbie blir til Swabbie Lite. Ingenting slettes og innstillingene dine er beholdt; ledig plass og swap i menylinjen, widgeter og all manuell opprydding fortsetter å fungere gratis. Kjøp Swabbie når du vil for å få tilbake varsler og de andre fulle funksjonene."
         },
         {
           "q": "På hvor mange Macer kan jeg bruke den?",

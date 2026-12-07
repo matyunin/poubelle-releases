@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Prijs",
       "title": "Gratis te downloaden.\n14 dagen alles inbegrepen.",
-      "lead": "Na de proefperiode wordt Swabbie Swabbie Lite: bewaking, waarschuwingen, widgets en alle handmatige opschoning blijven voorgoed gratis. De volledige Swabbie koop je één keer.",
+      "lead": "Na de proefperiode wordt Swabbie Swabbie Lite: vrije ruimte en swap in de menubalk, widgets en alle handmatige opschoning blijven voorgoed gratis. De volledige Swabbie koop je één keer.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Gratis",
         "price_note": "Na de proefperiode van 14 dagen — voorgoed",
         "items": [
           "Vrije ruimte en swap in de menubalk",
-          "Waarschuwingen voordat de schijf vol raakt",
           "Alle handmatige opschoning",
           "Widgets op het bureaublad"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Eenmalig · inclusief belasting · in je eigen valuta bij het afrekenen",
         "items": [
           "Alles van Lite",
+          "Waarschuwingen voordat de schijf vol raakt",
           "Appdetails: processen, geheugen, netwerk",
           "Caches wissen vanuit de waarschuwing over weinig ruimte",
           "Apps verwijderen met hun restanten",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Wat gebeurt er als de proefperiode afloopt?",
-          "a": "Swabbie wordt Swabbie Lite. Er wordt niets verwijderd en je instellingen blijven bewaard; bewaking, waarschuwingen, widgets en alle handmatige opschoning blijven gratis werken. Koop Swabbie wanneer je wilt om de volledige functies terug te krijgen."
+          "a": "Swabbie wordt Swabbie Lite. Er wordt niets verwijderd en je instellingen blijven bewaard; vrije ruimte en swap in de menubalk, widgets en alle handmatige opschoning blijven gratis werken. Koop Swabbie wanneer je wilt om waarschuwingen en de andere volledige functies terug te krijgen."
         },
         {
           "q": "Op hoeveel Macs kan ik het gebruiken?",

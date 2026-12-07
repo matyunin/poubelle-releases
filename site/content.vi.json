@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Giá",
       "title": "Tải về miễn phí.\nĐầy đủ mọi tính năng trong 14 ngày.",
-      "lead": "Sau thời gian dùng thử, Swabbie trở thành Swabbie Lite: theo dõi, cảnh báo, tiện ích và toàn bộ tính năng dọn dẹp thủ công vẫn miễn phí mãi mãi. Swabbie bản đầy đủ chỉ cần mua một lần.",
+      "lead": "Sau thời gian dùng thử, Swabbie trở thành Swabbie Lite: dung lượng trống và swap trên thanh menu, tiện ích và toàn bộ tính năng dọn dẹp thủ công vẫn miễn phí mãi mãi. Swabbie bản đầy đủ chỉ cần mua một lần.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Miễn phí",
         "price_note": "Sau 14 ngày dùng thử — mãi mãi",
         "items": [
           "Dung lượng trống và swap trên thanh menu",
-          "Cảnh báo trước khi ổ đĩa đầy",
           "Toàn bộ tính năng dọn dẹp thủ công",
           "Tiện ích trên màn hình nền"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Một lần · đã gồm thuế · theo đơn vị tiền tệ của bạn khi thanh toán",
         "items": [
           "Mọi thứ của Lite",
+          "Cảnh báo trước khi ổ đĩa đầy",
           "Chi tiết ứng dụng: tiến trình, bộ nhớ, mạng",
           "Xóa bộ nhớ đệm ngay từ cảnh báo sắp hết dung lượng",
           "Xóa ứng dụng cùng các tệp còn sót lại",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Điều gì xảy ra khi hết thời gian dùng thử?",
-          "a": "Swabbie trở thành Swabbie Lite. Không có gì bị xóa và cài đặt của bạn vẫn được giữ; theo dõi, cảnh báo, tiện ích và toàn bộ tính năng dọn dẹp thủ công vẫn hoạt động miễn phí. Bạn có thể mua Swabbie bất cứ lúc nào để có lại đầy đủ tính năng."
+          "a": "Swabbie trở thành Swabbie Lite. Không có gì bị xóa và cài đặt của bạn vẫn được giữ; dung lượng trống và swap trên thanh menu, tiện ích và toàn bộ tính năng dọn dẹp thủ công vẫn hoạt động miễn phí. Bạn có thể mua Swabbie bất cứ lúc nào để có lại cảnh báo và các tính năng đầy đủ khác."
         },
         {
           "q": "Tôi dùng được trên bao nhiêu máy Mac?",

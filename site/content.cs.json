@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Cena",
       "title": "Stažení zdarma.\n14 dní je zahrnuto vše.",
-      "lead": "Po zkušebním období se ze Swabbie stane Swabbie Lite: sledování, upozornění, widgety a veškeré ruční čištění zůstávají natrvalo zdarma. Plné Swabbie se kupuje jednou.",
+      "lead": "Po zkušebním období se ze Swabbie stane Swabbie Lite: volné místo a swap na řádku nabídek, widgety a veškeré ruční čištění zůstávají natrvalo zdarma. Plné Swabbie se kupuje jednou.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Zdarma",
         "price_note": "Po 14denním zkušebním období – natrvalo",
         "items": [
           "Volné místo a swap na řádku nabídek",
-          "Upozornění dřív, než se disk zaplní",
           "Veškeré ruční čištění",
           "Widgety na ploše"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Jednorázově · včetně daní · ve vaší měně při platbě",
         "items": [
           "Vše z Lite",
+          "Upozornění dřív, než se disk zaplní",
           "Podrobnosti o aplikacích: procesy, paměť, síť",
           "Čištění mezipamětí z upozornění na místo",
           "Odstranění aplikací i se zbytky",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Co se stane, až zkušební období skončí?",
-          "a": "Ze Swabbie se stane Swabbie Lite. Nic se nesmaže a nastavení zůstane; sledování, upozornění, widgety a veškeré ruční čištění dál fungují zdarma. Kupte Swabbie kdykoli a plné funkce se vrátí."
+          "a": "Ze Swabbie se stane Swabbie Lite. Nic se nesmaže a nastavení zůstane; volné místo a swap na řádku nabídek, widgety a veškeré ruční čištění dál fungují zdarma. Kupte Swabbie kdykoli a upozornění i další plné funkce se vrátí."
         },
         {
           "q": "Na kolika Macích ho můžu používat?",

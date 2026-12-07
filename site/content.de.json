@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Preis",
       "title": "Kostenlos zum Download.\n14 Tage ist alles dabei.",
-      "lead": "Nach dem Testzeitraum wird Swabbie zu Swabbie Lite: Überwachung, Warnungen, Widgets und die gesamte manuelle Bereinigung bleiben dauerhaft kostenlos. Das volle Swabbie ist ein einmaliger Kauf.",
+      "lead": "Nach dem Testzeitraum wird Swabbie zu Swabbie Lite: freier Speicher und Swap in der Menüleiste, Widgets und die gesamte manuelle Bereinigung bleiben dauerhaft kostenlos. Das volle Swabbie ist ein einmaliger Kauf.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Kostenlos",
         "price_note": "Nach dem 14-tägigen Test – dauerhaft",
         "items": [
           "Freier Speicherplatz und Swap in der Menüleiste",
-          "Warnungen, bevor das Volume voll ist",
           "Gesamte manuelle Bereinigung",
           "Widgets auf dem Schreibtisch"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Einmalig · inkl. Steuern · in deiner Währung beim Bezahlen",
         "items": [
           "Alles aus Lite",
+          "Warnungen, bevor das Volume voll ist",
           "App-Details: Prozesse, Speicher, Netzwerk",
           "Caches direkt aus der Speicherwarnung leeren",
           "Apps samt Resten entfernen",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Was passiert, wenn der Testzeitraum endet?",
-          "a": "Swabbie wird zu Swabbie Lite. Nichts wird gelöscht und deine Einstellungen bleiben; Überwachung, Warnungen, Widgets und die gesamte manuelle Bereinigung funktionieren kostenlos weiter. Kauf Swabbie jederzeit, um die vollen Funktionen zurückzubekommen."
+          "a": "Swabbie wird zu Swabbie Lite. Nichts wird gelöscht und deine Einstellungen bleiben; freier Speicher und Swap in der Menüleiste, Widgets und die gesamte manuelle Bereinigung funktionieren kostenlos weiter. Kauf Swabbie jederzeit, um Warnungen und die übrigen vollen Funktionen zurückzubekommen."
         },
         {
           "q": "Auf wie vielen Macs kann ich es nutzen?",

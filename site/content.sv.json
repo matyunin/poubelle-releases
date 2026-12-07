@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Pris",
       "title": "Gratis att ladda ned.\nAllt ingår i 14 dagar.",
-      "lead": "Efter provperioden blir Swabbie Swabbie Lite: övervakning, varningar, widgetar och all manuell rensning förblir gratis för alltid. Hela Swabbie är ett engångsköp.",
+      "lead": "Efter provperioden blir Swabbie Swabbie Lite: ledigt utrymme och swap i menyraden, widgetar och all manuell rensning förblir gratis för alltid. Hela Swabbie är ett engångsköp.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Gratis",
         "price_note": "Efter provperioden på 14 dagar – för alltid",
         "items": [
           "Ledigt utrymme och swap i menyraden",
-          "Varningar innan disken blir full",
           "All manuell rensning",
           "Widgetar på skrivbordet"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Engångsköp · inklusive skatt · i din valuta i kassan",
         "items": [
           "Allt i Lite",
+          "Varningar innan disken blir full",
           "Appinfo: processer, minne, nätverk",
           "Rensa cacheminnen direkt från varningen om lite utrymme",
           "Ta bort appar med deras rester",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Vad händer när provperioden tar slut?",
-          "a": "Swabbie blir Swabbie Lite. Inget raderas och dina inställningar finns kvar; övervakning, varningar, widgetar och all manuell rensning fortsätter att fungera gratis. Köp Swabbie när du vill för att få tillbaka alla funktioner."
+          "a": "Swabbie blir Swabbie Lite. Inget raderas och dina inställningar finns kvar; ledigt utrymme och swap i menyraden, widgetar och all manuell rensning fortsätter att fungera gratis. Köp Swabbie när du vill för att få tillbaka varningar och de andra fullständiga funktionerna."
         },
         {
           "q": "På hur många Mac-datorer kan jag använda den?",

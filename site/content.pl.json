@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Cena",
       "title": "Pobierz za darmo.\nPrzez 14 dni wszystko w cenie.",
-      "lead": "Po okresie próbnym Swabbie staje się Swabbie Lite: monitorowanie, ostrzeżenia, widżety i całe ręczne czyszczenie pozostają darmowe na zawsze. Pełne Swabbie kupujesz raz.",
+      "lead": "Po okresie próbnym Swabbie staje się Swabbie Lite: wolne miejsce i swap na pasku menu, widżety i całe ręczne czyszczenie pozostają darmowe na zawsze. Pełne Swabbie kupujesz raz.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Za darmo",
         "price_note": "Po 14-dniowym okresie próbnym — na zawsze",
         "items": [
           "Wolne miejsce i swap na pasku menu",
-          "Ostrzeżenia, zanim dysk się zapełni",
           "Całe ręczne czyszczenie",
           "Widżety na biurku"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Jednorazowo · podatki wliczone · w Twojej walucie przy płatności",
         "items": [
           "Wszystko z Lite",
+          "Ostrzeżenia, zanim dysk się zapełni",
           "Szczegóły aplikacji: procesy, pamięć, sieć",
           "Czyszczenie pamięci podręcznej z ostrzeżenia o miejscu",
           "Usuwanie aplikacji z pozostałościami",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Co się stanie, gdy okres próbny się skończy?",
-          "a": "Swabbie stanie się Swabbie Lite. Nic nie zostanie usunięte, a ustawienia zostaną; monitorowanie, ostrzeżenia, widżety i całe ręczne czyszczenie działają dalej za darmo. Kup Swabbie w dowolnym momencie, aby odzyskać pełne funkcje."
+          "a": "Swabbie stanie się Swabbie Lite. Nic nie zostanie usunięte, a ustawienia zostaną; wolne miejsce i swap na pasku menu, widżety i całe ręczne czyszczenie działają dalej za darmo. Kup Swabbie w dowolnym momencie, aby odzyskać ostrzeżenia i pozostałe pełne funkcje."
         },
         {
           "q": "Na ilu Macach mogę go używać?",

@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Fiyat",
       "title": "İndirmesi ücretsiz.\n14 gün boyunca her şey dahil.",
-      "lead": "Deneme süresinin ardından Swabbie, Swabbie Lite olur: izleme, uyarılar, widget’lar ve tüm elle temizlik sonsuza dek ücretsiz kalır. Tam Swabbie tek seferlik bir satın alımdır.",
+      "lead": "Deneme süresinin ardından Swabbie, Swabbie Lite olur: menü çubuğunda boş alan ve swap, widget’lar ve tüm elle temizlik sonsuza dek ücretsiz kalır. Tam Swabbie tek seferlik bir satın alımdır.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Ücretsiz",
         "price_note": "14 günlük denemeden sonra — sonsuza dek",
         "items": [
           "Menü çubuğunda boş alan ve takas",
-          "Disk dolmadan önce uyarılar",
           "Tüm elle temizlik",
           "Masaüstü widget’ları"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Tek seferlik · vergiler dahil · ödemede kendi para biriminizde",
         "items": [
           "Lite’taki her şey",
+          "Disk dolmadan önce uyarılar",
           "Uygulama ayrıntıları: işlemler, bellek, ağ",
           "Az alan uyarısından doğrudan önbellek temizleme",
           "Uygulamaları kalıntılarıyla birlikte kaldırma",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Deneme süresi bitince ne olur?",
-          "a": "Swabbie, Swabbie Lite olur. Hiçbir şey silinmez ve ayarlarınız korunur; izleme, uyarılar, widget’lar ve tüm elle temizlik ücretsiz çalışmaya devam eder. Tam özellikleri geri almak için Swabbie’yi istediğiniz zaman satın alabilirsiniz."
+          "a": "Swabbie, Swabbie Lite olur. Hiçbir şey silinmez ve ayarlarınız korunur; menü çubuğunda boş alan ve swap, widget’lar ve tüm elle temizlik ücretsiz çalışmaya devam eder. Uyarıları ve diğer tam özellikleri geri almak için Swabbie’yi istediğiniz zaman satın alabilirsiniz."
         },
         {
           "q": "Kaç Mac’te kullanabilirim?",

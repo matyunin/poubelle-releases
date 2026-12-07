@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Prix",
       "title": "Gratuit à télécharger.\nTout est inclus pendant 14 jours.",
-      "lead": "Après l’essai, Swabbie devient Swabbie Lite : la surveillance, les alertes, les widgets et tout le nettoyage manuel restent gratuits pour toujours. Le Swabbie complet s’achète une seule fois.",
+      "lead": "Après l’essai, Swabbie devient Swabbie Lite : l’espace libre et le swap dans la barre des menus, les widgets et tout le nettoyage manuel restent gratuits pour toujours. Le Swabbie complet s’achète une seule fois.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Gratuit",
         "price_note": "Après l’essai de 14 jours — pour toujours",
         "items": [
           "Espace libre et swap dans la barre des menus",
-          "Alertes avant que le disque soit plein",
           "Tout le nettoyage manuel",
           "Widgets sur le bureau"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Paiement unique · taxes incluses · dans votre devise lors du paiement",
         "items": [
           "Tout ce qu’offre Lite",
+          "Alertes avant que le disque soit plein",
           "Détails des apps : processus, mémoire, réseau",
           "Vider les caches depuis l’alerte d’espace faible",
           "Suppression des apps avec leurs restes",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Que se passe-t-il à la fin de l’essai ?",
-          "a": "Swabbie devient Swabbie Lite. Rien n’est supprimé et vos réglages sont conservés ; la surveillance, les alertes, les widgets et tout le nettoyage manuel continuent de fonctionner gratuitement. Achetez Swabbie à tout moment pour retrouver toutes les fonctions."
+          "a": "Swabbie devient Swabbie Lite. Rien n’est supprimé et vos réglages sont conservés ; l’espace libre et le swap dans la barre des menus, les widgets et tout le nettoyage manuel continuent de fonctionner gratuitement. Achetez Swabbie à tout moment pour retrouver les alertes et toutes les autres fonctions."
         },
         {
           "q": "Sur combien de Mac puis-je l’utiliser ?",

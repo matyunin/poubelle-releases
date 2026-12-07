@@ -90,18 +90,18 @@
   "pricing": {
     "eyebrow": "Price",
     "title": "Free to download.\nEverything included for 14 days.",
-    "lead": "After the trial, Swabbie becomes Swabbie Lite: monitoring, warnings, widgets and all manual cleanup stay free for good. The full Swabbie is a one-time purchase.",
+    "lead": "After the trial, Swabbie becomes Swabbie Lite: free space and swap in the menu bar, widgets and all manual cleanup stay free for good. The full Swabbie is a one-time purchase.",
     "lite": {
       "name": "Swabbie Lite",
       "price": "Free",
       "price_note": "After the 14-day trial — for good",
-      "items": ["Free space and swap in the menu bar", "Warnings before the disk fills up", "All manual cleanup", "Desktop widgets"]
+      "items": ["Free space and swap in the menu bar", "All manual cleanup", "Desktop widgets"]
     },
     "full": {
       "name": "Swabbie",
       "price": "$9.99",
       "price_note": "One-time · taxes included · in your currency at checkout",
-      "items": ["Everything in Lite", "App details: processes, memory, network", "Clear caches from the low-space warning", "Remove apps with their leftovers", "Every new feature in Swabbie 2"],
+      "items": ["Everything in Lite", "Warnings before the disk fills up", "App details: processes, memory, network", "Clear caches from the low-space warning", "Remove apps with their leftovers", "Every new feature in Swabbie 2"],
       "devices": "Works on all your Macs with one Apple Account",
       "buy": "Buy Swabbie",
       "no_subscription": "No subscription"
@@ -130,7 +130,7 @@
     "title": "Questions and answers",
     "items": [
       { "q": "Is it a subscription?", "a": "No. You pay once and keep the full Swabbie, including every update in Swabbie 2." },
-      { "q": "What happens when the trial ends?", "a": "Swabbie becomes Swabbie Lite. Nothing is deleted and your settings are kept; monitoring, warnings, widgets and all manual cleanup keep working for free. Buy Swabbie at any time to get the full features back." },
+      { "q": "What happens when the trial ends?", "a": "Swabbie becomes Swabbie Lite. Nothing is deleted and your settings are kept; free space and swap in the menu bar, widgets and all manual cleanup keep working for free. Buy Swabbie at any time to get warnings and the other full features back." },
       { "q": "How many Macs can I use it on?", "a": "All your Macs signed in with the same Apple Account — they turn into the full version by themselves. On a Mac that isn’t signed in to iCloud, the purchase works on that one Mac." },
       { "q": "I got a new Mac or reinstalled macOS", "a": "Sign in with the same Apple Account and Swabbie finds your purchase. No iCloud? Open the most recent email from Swabbie on the new Mac and click “Open app and redeem”." },
       { "q": "Who is Link on my receipt?", "a": "Payments for Swabbie are handled by Stripe through Link. Your bank statement shows LINK.COM* SWABBIE. You don’t need a Link account." },

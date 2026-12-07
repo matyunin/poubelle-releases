@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Harga",
       "title": "Gratis diunduh.\nSemua fitur tersedia selama 14 hari.",
-      "lead": "Setelah masa uji coba, Swabbie menjadi Swabbie Lite: pemantauan, peringatan, widget, dan semua pembersihan manual tetap gratis selamanya. Swabbie lengkap cukup dibeli sekali.",
+      "lead": "Setelah masa uji coba, Swabbie menjadi Swabbie Lite: ruang kosong dan swap di bar menu, widget, dan semua pembersihan manual tetap gratis selamanya. Swabbie lengkap cukup dibeli sekali.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Gratis",
         "price_note": "Setelah uji coba 14 hari — selamanya",
         "items": [
           "Ruang kosong dan swap di bar menu",
-          "Peringatan sebelum disk penuh",
           "Semua pembersihan manual",
           "Widget desktop"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Sekali bayar · termasuk pajak · dalam mata uang Anda saat pembayaran",
         "items": [
           "Semua yang ada di Lite",
+          "Peringatan sebelum disk penuh",
           "Detail app: proses, memori, jaringan",
           "Bersihkan cache langsung dari peringatan ruang hampir penuh",
           "Hapus app beserta sisa filenya",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Apa yang terjadi saat masa uji coba berakhir?",
-          "a": "Swabbie menjadi Swabbie Lite. Tidak ada yang dihapus dan pengaturan Anda tetap tersimpan; pemantauan, peringatan, widget, dan semua pembersihan manual tetap berfungsi gratis. Beli Swabbie kapan saja untuk mendapatkan kembali fitur lengkap."
+          "a": "Swabbie menjadi Swabbie Lite. Tidak ada yang dihapus dan pengaturan Anda tetap tersimpan; ruang kosong dan swap di bar menu, widget, dan semua pembersihan manual tetap berfungsi gratis. Beli Swabbie kapan saja untuk mendapatkan kembali peringatan dan fitur lengkap lainnya."
         },
         {
           "q": "Di berapa Mac saya bisa menggunakannya?",

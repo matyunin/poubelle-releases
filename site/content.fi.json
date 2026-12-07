@@ -90,14 +90,13 @@
   "pricing": {
       "eyebrow": "Hinta",
       "title": "Ilmainen ladata.\nKaikki mukana 14 päivän ajan.",
-      "lead": "Kokeilun jälkeen Swabbiesta tulee Swabbie Lite: seuranta, varoitukset, widgetit ja kaikki manuaalinen siivous pysyvät ilmaisina pysyvästi. Täysi Swabbie on kertaosto.",
+      "lead": "Kokeilun jälkeen Swabbiesta tulee Swabbie Lite: vapaa tila ja swap valikkorivillä, widgetit ja kaikki manuaalinen siivous pysyvät ilmaisina pysyvästi. Täysi Swabbie on kertaosto.",
       "lite": {
         "name": "Swabbie Lite",
         "price": "Ilmainen",
         "price_note": "14 päivän kokeilun jälkeen – pysyvästi",
         "items": [
           "Vapaa tila ja sivutus valikkorivillä",
-          "Varoitukset ennen kuin levy täyttyy",
           "Kaikki manuaalinen siivous",
           "Widgetit työpöydällä"
         ]
@@ -108,6 +107,7 @@
         "price_note": "Kertamaksu · sisältää verot · omassa valuutassasi maksaessa",
         "items": [
           "Kaikki Liten ominaisuudet",
+          "Varoitukset ennen kuin levy täyttyy",
           "Apin tiedot: prosessit, muisti, verkko",
           "Välimuistien tyhjennys suoraan tilavaroituksesta",
           "Poista apit jäänteineen",
@@ -146,7 +146,7 @@
         },
         {
           "q": "Mitä tapahtuu, kun kokeilu päättyy?",
-          "a": "Swabbiesta tulee Swabbie Lite. Mitään ei poisteta ja asetuksesi säilyvät; seuranta, varoitukset, widgetit ja kaikki manuaalinen siivous toimivat edelleen ilmaiseksi. Osta Swabbie milloin tahansa, niin täydet ominaisuudet palaavat."
+          "a": "Swabbiesta tulee Swabbie Lite. Mitään ei poisteta ja asetuksesi säilyvät; vapaa tila ja swap valikkorivillä, widgetit ja kaikki manuaalinen siivous toimivat edelleen ilmaiseksi. Osta Swabbie milloin tahansa, niin varoitukset ja muut täydet ominaisuudet palaavat."
         },
         {
           "q": "Monella Macilla voin käyttää sitä?",

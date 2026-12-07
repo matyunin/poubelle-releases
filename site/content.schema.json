@@ -163,7 +163,7 @@
             "name": { "$ref": "#/$defs/short" },
             "price": { "$ref": "#/$defs/short" },
             "price_note": { "$ref": "#/$defs/text" },
-            "items": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "$ref": "#/$defs/short" } }
+            "items": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/short" } }
           }
         },
         "full": {
@@ -174,7 +174,7 @@
             "name": { "$ref": "#/$defs/short" },
             "price": { "$ref": "#/$defs/short" },
             "price_note": { "$ref": "#/$defs/text" },
-            "items": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "$ref": "#/$defs/short" } },
+            "items": { "type": "array", "minItems": 6, "maxItems": 6, "items": { "$ref": "#/$defs/short" } },
             "devices": { "$ref": "#/$defs/text" },
             "buy": { "$ref": "#/$defs/short" },
             "no_subscription": { "$ref": "#/$defs/short" }
