@@ -463,7 +463,7 @@ a.more { font-weight: 600; }
         {{/each}}
       </ul>
     </details>
-    <a class="btn btn-primary btn-sm js-download" href="https://github.com/matyunin/poubelle-releases/releases">{{nav.download}}</a>
+    <a class="btn btn-primary btn-sm js-download" href="{{download_url}}">{{nav.download}}</a>
   </div>
 </nav>
 
@@ -474,7 +474,7 @@ a.more { font-weight: 600; }
     <h1>{{hero.title}}<br><span class="grad">{{hero.title_highlight}}</span></h1>
     <p class="lead">{{hero.lead}}</p>
     <div class="cta">
-      <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases">
+      <a class="btn btn-primary js-download" href="{{download_url}}">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
         {{hero.download}} <small class="js-size"></small>
       </a>
@@ -612,7 +612,7 @@ a.more { font-weight: 600; }
         <div class="plan-price"><span class="amount">{{pricing.lite.price}}</span></div>
         <p class="plan-note">{{pricing.lite.price_note}}</p>
         <ul class="plan-items">{{#each pricing.lite.items}}<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>{{.}}</span></li>{{/each}}</ul>
-        <div class="plan-action"><a class="btn btn-ghost js-download" href="https://github.com/matyunin/poubelle-releases/releases">{{hero.download}}</a></div>
+        <div class="plan-action"><a class="btn btn-ghost js-download" href="{{download_url}}">{{hero.download}}</a></div>
       </div>
       <div class="plan plan-full reveal">
         <h3>{{pricing.full.name}}</h3>
@@ -670,7 +670,7 @@ a.more { font-weight: 600; }
     <h2>{{final.title}}</h2>
     <p class="section-lead" style="margin: 0 auto">{{final.text}}</p>
     <div class="cta">
-      <a class="btn btn-primary js-download" href="https://github.com/matyunin/poubelle-releases/releases">{{final.download}} <small class="js-size"></small></a>
+      <a class="btn btn-primary js-download" href="{{download_url}}">{{final.download}} <small class="js-size"></small></a>
     </div>
   </div>
 </div>
@@ -689,7 +689,7 @@ a.more { font-weight: 600; }
           <h2>{{thanks.web.fallback_title}}</h2>
           <div class="options">
             <div class="option"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg><h3>{{thanks.web.no_app.title}}</h3><p>{{thanks.web.no_app.text}}</p>
-              <a class="btn btn-ghost btn-sm js-download" href="https://github.com/matyunin/poubelle-releases/releases">{{thanks.web.no_app.button}}</a></div>
+              <a class="btn btn-ghost btn-sm js-download" href="{{download_url}}">{{thanks.web.no_app.button}}</a></div>
             <div class="option"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/></svg><h3>{{thanks.web.other_mac.title}}</h3><p>{{thanks.web.other_mac.text}}</p></div>
           </div>
         </div></div>

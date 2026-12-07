@@ -299,6 +299,19 @@ def load_all():
     return contents, errs
 
 
+def download_url():
+    """Установочный образ текущей версии — первая версия ленты macos/feed.xml (<swabbie:dmg>, иначе <enclosure>).
+    Это единственная ссылка сайта на GitHub (правило 2026-12-07): ни списка релизов, ни «All versions».
+    Скрипт страницы подставляет то же самое из ленты; здесь — для тех, у кого скрипт не работает."""
+    import xml.etree.ElementTree as ET
+    item = ET.parse(ROOT / "macos" / "feed.xml").getroot().find("channel/item")
+    if item is None:
+        return None
+    el = item.find("{https://swabbie.app/xml/feed}dmg")
+    el = el if el is not None else item.find("enclosure")
+    return el.get("url") if el is not None else None
+
+
 def page_context(code, data, built, errs, path="", flag="page_home"):
     shots = {k: screenshot(code, k, v["alt"], errs, f"content.{code}.json: screenshots.{k}")
              for k, v in data["screenshots"].items()}
@@ -317,6 +330,7 @@ def page_context(code, data, built, errs, path="", flag="page_home"):
         "og_locale": names[code][1], "url": f"{BASE_URL}{code}/{path}", "base_url": BASE_URL,
         "alternates": alternates, "root": root, "page_path": path, "page_title": title,
         "home_href": "#top" if flag == "page_home" else f"{root}{code}/", "purchase_url": PURCHASE_URL,
+        "download_url": DOWNLOAD_URL,
         **{f: f == flag for _, f in PAGES},
         "script_json": json.dumps(script, ensure_ascii=False).replace("</", "<\\/"),
     }
@@ -396,6 +410,9 @@ def sitemap(built):
         urls += "".join(f"\n  <url>\n    <loc>{BASE_URL}{c}/{path}</loc>{alt}\n  </url>" for c in built)
     return (f'<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             f'xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}\n</urlset>\n')
+
+
+DOWNLOAD_URL = download_url() or BASE_URL       # без ленты — на главную (такого на сайте не бывает)
 
 
 def main(argv):
