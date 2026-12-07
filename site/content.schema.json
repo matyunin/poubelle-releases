@@ -5,7 +5,7 @@
   "description": "Один файл site/content.<язык>.json на язык. Только текст: без HTML, перенос строки — \\n. Вёрстка — в site/template.html, правила — в site/AGENTS.md.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["lang", "meta", "nav", "hero", "stage", "screenshots", "why", "features", "pricing", "install", "changelog", "faq", "final", "footer", "thanks", "activate", "script"],
+  "required": ["lang", "meta", "nav", "hero", "stage", "screenshots", "why", "features", "pricing", "install", "changelog", "faq", "final", "footer", "thanks", "activate", "privacy", "terms", "script"],
   "properties": {
     "$schema": { "type": "string" },
     "lang": {
@@ -242,8 +242,11 @@
     "footer": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["all_versions", "feed"],
-      "properties": { "all_versions": { "$ref": "#/$defs/short" }, "feed": { "$ref": "#/$defs/short" } }
+      "required": ["all_versions", "feed", "privacy", "terms"],
+      "properties": {
+        "all_versions": { "$ref": "#/$defs/short" }, "feed": { "$ref": "#/$defs/short" },
+        "privacy": { "$ref": "#/$defs/short" }, "terms": { "$ref": "#/$defs/short" }
+      }
     },
     "thanks": {
       "description": "Страница /thanks: сюда сервис оплаты возвращает после покупки. Сама выбирает вариант: из приложения (app), с сайта (web), с телефона или Windows (mobile).",
@@ -336,6 +339,8 @@
         "contact": { "$ref": "#/$defs/card" }
       }
     },
+    "privacy": { "$ref": "#/$defs/legal", "description": "Страница /privacy — политика конфиденциальности (F-002)." },
+    "terms": { "$ref": "#/$defs/legal", "description": "Страница /terms — условия и обязательные сведения о компании (F-002)." },
     "script": {
       "description": "Строки, которые подставляет скрипт страницы. {version} и {n} — подстановки, их не переводят и не убирают.",
       "type": "object",
@@ -373,6 +378,30 @@
       "minLength": 1,
       "maxLength": 60,
       "pattern": "^[^<>\\n]*$"
+    },
+    "legal": {
+      "description": "Страница /privacy или /terms: заголовок и разделы-карточки; list — абзацы раздела показываются списком.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meta_title", "eyebrow", "title", "lead", "sections"],
+      "properties": {
+        "meta_title": { "$ref": "#/$defs/text" }, "eyebrow": { "$ref": "#/$defs/short" },
+        "title": { "$ref": "#/$defs/text" }, "lead": { "$ref": "#/$defs/text" },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "list", "text"],
+            "properties": {
+              "title": { "$ref": "#/$defs/text" },
+              "list": { "type": "boolean" },
+              "text": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } }
+            }
+          }
+        }
+      }
     },
     "card": {
       "type": "object",

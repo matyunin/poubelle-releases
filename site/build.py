@@ -4,7 +4,7 @@
 Контракт для авторов текстов — site/AGENTS.md.
 
   python3 site/build.py           — проверить все тексты и собрать сайт: /<язык>/index.html, /<язык>/thanks/,
-                                    /<язык>/activate/, переадресации /index.html, /thanks/, /activate/, /sitemap.xml;
+                                    /<язык>/activate/, /<язык>/privacy/, /<язык>/terms/, переадресации на них, /sitemap.xml;
                                     рядом с каждым скриншотом PNG — его WebP-копия (новая или обновлённая, если PNG свежее)
   python3 site/build.py --check   — только проверить, ничего не записывая (WebP-копии должны уже быть)
   python3 site/build.py langs     — коды языков сайта по одному в строке (порядок — как в приложении)
@@ -21,7 +21,8 @@ BASE_URL = "https://swabbie.app/"
 # {BASE_URL}thanks/ с параметрами redeem_url и app_user_id.
 PURCHASE_URL = "https://pay.rev.cat/fziiqraefyujtzus/"                # боевая ссылка (предложение «live»), F-002
 # Страницы одного языка: путь внутри /<язык>/ и признак для шаблона. thanks/ поисковикам не показываем.
-PAGES = [("", "page_home"), ("thanks/", "page_thanks"), ("activate/", "page_activate")]
+PAGES = [("", "page_home"), ("thanks/", "page_thanks"), ("activate/", "page_activate"),
+         ("privacy/", "page_privacy"), ("terms/", "page_terms")]          # privacy, terms — F-002
 
 # Языки — тот же список и порядок (по числу носителей), что AppLanguage.all в приложении и LANGUAGES в
 # scripts/l10n.py основного репозитория; release.sh сверяет их. Самоназвание и локаль для og:locale.
@@ -309,7 +310,8 @@ def page_context(code, data, built, errs, path="", flag="page_home"):
     root = "../" * (1 + path.count("/"))       # от /<язык>/[страница/] до корня сайта
     # Строки для скрипта страницы: история версий, размер архива, «вышла версия».
     script = {"lang": code, "langs": built, "source": SOURCE, "root": root, **data["script"]}
-    title = {"page_thanks": data["thanks"]["meta_title"], "page_activate": data["activate"]["meta_title"]}.get(flag, data["meta"]["title"])
+    title = {"page_thanks": data["thanks"]["meta_title"], "page_activate": data["activate"]["meta_title"],
+             "page_privacy": data["privacy"]["meta_title"], "page_terms": data["terms"]["meta_title"]}.get(flag, data["meta"]["title"])
     return {
         **data, "shots": shots, "langs": langs, "current_name": names[code][0],
         "og_locale": names[code][1], "url": f"{BASE_URL}{code}/{path}", "base_url": BASE_URL,
@@ -389,7 +391,7 @@ PICK_JS = """const pick = (prefs, langs) => {
 
 def sitemap(built):
     urls = ""
-    for path in ("", "activate/"):            # thanks/ — страница после оплаты, в поиск не нужна
+    for path in ("", "activate/", "privacy/", "terms/"):   # thanks/ — страница после оплаты, в поиск не нужна
         alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/{path}"/>' for c in built)
         urls += "".join(f"\n  <url>\n    <loc>{BASE_URL}{c}/{path}</loc>{alt}\n  </url>" for c in built)
     return (f'<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

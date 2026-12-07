@@ -445,13 +445,19 @@ footer .lang-list a[aria-current] { color: var(--text); }
 .notes { margin-top: 26px; display: grid; gap: 8px; font-size: 15px; color: var(--faint); }
 .notes p { margin: 0; }
 a.more { font-weight: 600; }
-.page-activate { padding-top: 80px; }
+.page-activate, .page-legal { padding-top: 80px; }
 .steps-title { margin: 40px 0 0; text-align: center; font-size: 20px; }
 .page-activate .steps { margin-top: 18px; }
 .page-activate .qa-list { margin-top: 44px; }
 .contact { max-width: 820px; margin: 30px auto 0; padding: 28px; border-radius: var(--radius); background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
 .contact h3 { margin: 0 0 8px; font-size: 20px; }
 .contact p { margin: 0; color: var(--muted); font-size: 16px; }
+/* /privacy, /terms (F-002): разделы — карточки .contact; первая — 40 от заголовка, дальше — 12 */
+.legal { padding-top: 10px; }
+.legal .contact { margin-top: 12px; }
+.legal .contact:first-child { margin-top: 30px; }
+.legal .dots { margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 16px; }
+.legal .dots li::before { content: "• "; }
 @media (max-width: 600px) {
   .page { padding-top: 44px; }
   .thanks { padding: 32px 22px; }
@@ -549,12 +555,16 @@ a.more { font-weight: 600; }
 
 
 
+
+
 <footer>
   <div class="wrap">
     <span>© <span class="js-year">2026</span> Swabbie</span>
     <div class="links">
       <a href="https://github.com/matyunin/poubelle-releases/releases">সব সংস্করণ</a>
       <a href="../../macos/feed.xml">আপডেটের RSS</a>
+      <a href="../../bn/privacy/">Privacy</a>
+      <a href="../../bn/terms/">Terms</a>
     </div>
     <ul class="lang-list" aria-label="ভাষা">
       <li><a href="../../en/thanks/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../../zh-Hans/thanks/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a></li><li><a href="../../hi/thanks/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="../../es/thanks/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../../fr/thanks/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../../bn/thanks/" hreflang="bn" lang="bn" data-lang="bn" aria-current="page">বাংলা</a></li><li><a href="../../pt-BR/thanks/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/thanks/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../../id/thanks/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../../de/thanks/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../../ja/thanks/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../../mr/thanks/" hreflang="mr" lang="mr" data-lang="mr">मराठी</a></li><li><a href="../../vi/thanks/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="../../te/thanks/" hreflang="te" lang="te" data-lang="te">తెలుగు</a></li><li><a href="../../tr/thanks/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../../ta/thanks/" hreflang="ta" lang="ta" data-lang="ta">தமிழ்</a></li><li><a href="../../zh-Hant/thanks/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/thanks/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../../it/thanks/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../../th/thanks/" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="../../pl/thanks/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../../uk/thanks/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="../../nl/thanks/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../../sv/thanks/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../../cs/thanks/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="../../da/thanks/" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="../../fi/thanks/" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="../../nb/thanks/" hreflang="nb" lang="nb" data-lang="nb">Norsk bokmål</a></li>
