@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Локальные настройки Claude Code
+.claude/settings.local.json
+
+# Python (site/build.py)
+__pycache__/
+*.pyc
+.venv/
