@@ -180,8 +180,8 @@
 <li>Widgeter oppdateres igjen etter at du har installert en ny versjon. Før kunne de forbli tomme til du startet Macen på nytt.</li>
 </ul>
       ]]></description>
-      <swabbie:dmg url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.3.1/Swabbie-2.3.1.dmg" length="14812765"/>
-      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.3.1/Swabbie-2.3.1.zip" length="13884529" type="application/octet-stream"
+      <swabbie:dmg url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.1/Swabbie-2.3.1.dmg" length="14812765"/>
+      <enclosure url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.1/Swabbie-2.3.1.zip" length="13884529" type="application/octet-stream"
                  sparkle:edSignature="GAjP8zTq9ciPc6T2s5LEemkTGr6aIebw16PD6oBY0zqiU+EYR4C1D4hFcmgG+zur1CWc1QeKrLYofCgSazDMAg=="/>
     </item>
     <item>
@@ -442,8 +442,8 @@
 <li><b>Hva Swabbie sender.</b> Én gang om dagen sjekker Swabbie nå om fullversjonen er kjøpt, med en anonym ID – aldri noe om filene dine. Alt den sender, står i den nye personvernerklæringen på swabbie.app/privacy.</li>
 </ul>
       ]]></description>
-      <swabbie:dmg url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.3.0/Swabbie-2.3.0.dmg" length="14437369"/>
-      <enclosure url="https://github.com/matyunin/poubelle-releases/releases/download/macos-2.3.0/Swabbie-2.3.0.zip" length="13882881" type="application/octet-stream"
+      <swabbie:dmg url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.0/Swabbie-2.3.0.dmg" length="14437369"/>
+      <enclosure url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.0/Swabbie-2.3.0.zip" length="13882881" type="application/octet-stream"
                  sparkle:edSignature="Gd1GKCmLtz99zn7i4mrtVQaSnZ0rliAN78xLxsc8prxEL7Ban3nN+oo9Wked9YAeEfe5qz/w2sy8YWvPDUFXDg=="/>
     </item>
   </channel>
